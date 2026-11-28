@@ -128,3 +128,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-28T19:20:44+00:00,1029957389,belgium/top_division_1,Basket Willebroek,Basics Melsele,2026-11-28T19:30:00+00:00,total,174.5,1.84,1.86,1640923554,100.0
 2026-11-28T19:20:44+00:00,1028635561,italy/serie_a2,Urania Milano,Tramec Cento,2026-11-28T19:30:00+00:00,total,156.5,1.84,1.8,1641079419,79.4
 2026-11-28T19:20:44+00:00,1028635558,italy/serie_a2,Basket Mestre,IVPC Del Fes Avellino,2026-11-28T19:30:00+00:00,total,159.5,1.8,1.84,1641079647,100.0
+2026-11-28T19:30:59+00:00,1028635558,italy/serie_a2,Basket Mestre,IVPC Del Fes Avellino,2026-11-28T19:36:00+00:00,moneyline,,2.3,1.5,1641079647,100.0
+2026-11-28T19:30:59+00:00,1028635558,italy/serie_a2,Basket Mestre,IVPC Del Fes Avellino,2026-11-28T19:36:00+00:00,spread,3.5,1.83,1.81,1641079647,100.0
