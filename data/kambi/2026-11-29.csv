@@ -37,3 +37,19 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T01:40:56+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,moneyline,,2.6,1.44,,46.1
 2026-11-29T01:40:56+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,spread,4.5,1.86,1.84,,46.1
 2026-11-29T01:40:56+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,total,157.5,1.9,1.8,,46.1
+2026-11-29T01:56:03+00:00,1028289503,fiba_world_cup_qualification_-_europe,Ukraine,Montenegro,2026-11-29T16:30:00+00:00,spread,-7.5,1.86,1.88,,48.1
+2026-11-29T01:56:03+00:00,1028289512,fiba_world_cup_qualification_-_europe,Spain,Greece,2026-11-29T17:00:00+00:00,moneyline,,1.06,8.0,,37.2
+2026-11-29T01:56:03+00:00,1028289512,fiba_world_cup_qualification_-_europe,Spain,Greece,2026-11-29T17:00:00+00:00,spread,-15.5,1.82,1.92,,37.2
+2026-11-29T01:56:03+00:00,1028289512,fiba_world_cup_qualification_-_europe,Spain,Greece,2026-11-29T17:00:00+00:00,total,160.5,1.88,1.82,,37.2
+2026-11-29T01:56:03+00:00,1028289545,fiba_world_cup_qualification_-_europe,Bosnia & Herzegovina,Lithuania,2026-11-29T17:00:00+00:00,moneyline,,3.1,1.34,,44.3
+2026-11-29T01:56:03+00:00,1028289545,fiba_world_cup_qualification_-_europe,Bosnia & Herzegovina,Lithuania,2026-11-29T17:00:00+00:00,spread,6.5,1.85,1.9,,44.3
+2026-11-29T01:56:03+00:00,1028289545,fiba_world_cup_qualification_-_europe,Bosnia & Herzegovina,Lithuania,2026-11-29T17:00:00+00:00,total,166.5,1.81,1.89,,44.3
+2026-11-29T01:56:03+00:00,1030034731,belgium/top_division_1,BC Guco Lier,Bavi Vilvoorde,2026-11-29T13:30:00+00:00,moneyline,,1.02,14.0,1640956006,100.0
+2026-11-29T01:56:03+00:00,1030034731,belgium/top_division_1,BC Guco Lier,Bavi Vilvoorde,2026-11-29T13:30:00+00:00,spread,-20.5,1.82,1.88,1640956006,100.0
+2026-11-29T01:56:03+00:00,1030034731,belgium/top_division_1,BC Guco Lier,Bavi Vilvoorde,2026-11-29T13:30:00+00:00,total,162.5,1.88,1.83,1640956006,100.0
+2026-11-29T01:56:03+00:00,1028911153,eurobasket_qualification,Czech Republic,Belgium,2026-11-29T16:45:00+00:00,moneyline,,1.48,2.48,,36.9
+2026-11-29T01:56:03+00:00,1028911153,eurobasket_qualification,Czech Republic,Belgium,2026-11-29T16:45:00+00:00,spread,-4.5,1.9,1.8,,36.9
+2026-11-29T01:56:03+00:00,1028911153,eurobasket_qualification,Czech Republic,Belgium,2026-11-29T16:45:00+00:00,total,165.5,1.77,1.94,,36.9
+2026-11-29T01:56:03+00:00,1028579693,eurobasket_qualification,Austria,Cyprus,2026-11-29T17:00:00+00:00,moneyline,,1.43,2.63,,37.8
+2026-11-29T01:56:03+00:00,1028579693,eurobasket_qualification,Austria,Cyprus,2026-11-29T17:00:00+00:00,spread,-4.5,1.82,1.88,,37.8
+2026-11-29T01:56:03+00:00,1028579693,eurobasket_qualification,Austria,Cyprus,2026-11-29T17:00:00+00:00,total,151.5,1.85,1.85,,37.8
