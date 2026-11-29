@@ -91,3 +91,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T08:36:23+00:00,1028289249,fiba_world_cup_qualification_-_asia,Lebanon,China,2026-11-29T19:00:00+00:00,total,170.5,1.88,1.82,,36.6
 2026-11-29T08:41:31+00:00,1029444480,fiba_world_cup_qualification_-_asia,Iran,Philippines,2026-11-29T09:00:00+00:00,moneyline,,2.45,1.48,,34.8
 2026-11-29T08:41:31+00:00,1029444480,fiba_world_cup_qualification_-_asia,Iran,Philippines,2026-11-29T09:00:00+00:00,spread,5.5,1.68,2.05,,34.8
+2026-11-29T08:46:39+00:00,1029444480,fiba_world_cup_qualification_-_asia,Iran,Philippines,2026-11-29T09:00:00+00:00,spread,4.5,1.8,1.9,,34.8
+2026-11-29T08:46:39+00:00,1029444480,fiba_world_cup_qualification_-_asia,Iran,Philippines,2026-11-29T09:00:00+00:00,total,150.5,1.88,1.82,,34.8
