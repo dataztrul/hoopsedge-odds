@@ -57,3 +57,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T02:26:43+00:00,1028579693,eurobasket_qualification,Austria,Cyprus,2026-11-29T17:00:00+00:00,spread,-5.5,1.68,2.06,,37.8
 2026-11-29T03:12:02+00:00,1029444479,fiba_world_cup_qualification_-_asia,Syria,New Zealand,2026-11-29T06:00:00+00:00,spread,40.5,1.82,1.88,,0.0
 2026-11-29T03:12:02+00:00,1029444479,fiba_world_cup_qualification_-_asia,Syria,New Zealand,2026-11-29T06:00:00+00:00,total,173.5,1.85,1.85,,0.0
+2026-11-29T03:52:21+00:00,1029444479,fiba_world_cup_qualification_-_asia,Syria,New Zealand,2026-11-29T06:00:00+00:00,spread,41.5,1.82,1.88,,0.0
+2026-11-29T03:52:21+00:00,1029444479,fiba_world_cup_qualification_-_asia,Syria,New Zealand,2026-11-29T06:00:00+00:00,total,173.5,1.94,1.77,,0.0
+2026-11-29T03:52:21+00:00,1028289248,fiba_world_cup_qualification_-_asia,Qatar,Japan,2026-11-29T13:00:00+00:00,spread,18.5,2.1,1.65,,38.3
