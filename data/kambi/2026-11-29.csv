@@ -126,3 +126,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T12:52:35+00:00,1028289506,fiba_world_cup_qualification_-_europe,Georgia,Portugal,2026-11-29T15:30:00+00:00,total,160.5,2.05,1.68,,45.0
 2026-11-29T12:52:35+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,moneyline,,2.33,1.53,,46.1
 2026-11-29T12:52:35+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,spread,3.5,1.84,1.86,,46.1
+2026-11-29T12:57:41+00:00,1028289248,fiba_world_cup_qualification_-_asia,Qatar,Japan,2026-11-29T13:04:00+00:00,spread,22.5,1.91,1.8,,38.3
+2026-11-29T12:57:41+00:00,1028289248,fiba_world_cup_qualification_-_asia,Qatar,Japan,2026-11-29T13:04:00+00:00,total,161.5,1.8,1.9,,38.3
