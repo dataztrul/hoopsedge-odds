@@ -160,3 +160,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T15:31:27+00:00,1028579672,eurobasket_qualification,Romania,Denmark,2026-11-29T16:00:00+00:00,spread,-7.5,1.87,1.83,,41.0
 2026-11-29T15:36:34+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,moneyline,,2.6,1.44,,46.1
 2026-11-29T15:36:34+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,spread,4.5,1.86,1.84,,46.1
+2026-11-29T15:41:40+00:00,1028289548,fiba_world_cup_qualification_-_europe,Turkey,Iceland,2026-11-29T16:00:00+00:00,moneyline,,1.08,6.75,,38.8
+2026-11-29T15:41:40+00:00,1028289548,fiba_world_cup_qualification_-_europe,Turkey,Iceland,2026-11-29T16:00:00+00:00,spread,-13.5,1.79,1.96,,38.8
