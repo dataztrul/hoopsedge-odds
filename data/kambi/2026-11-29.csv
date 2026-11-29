@@ -162,3 +162,12 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T15:36:34+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,spread,4.5,1.86,1.84,,46.1
 2026-11-29T15:41:40+00:00,1028289548,fiba_world_cup_qualification_-_europe,Turkey,Iceland,2026-11-29T16:00:00+00:00,moneyline,,1.08,6.75,,38.8
 2026-11-29T15:41:40+00:00,1028289548,fiba_world_cup_qualification_-_europe,Turkey,Iceland,2026-11-29T16:00:00+00:00,spread,-13.5,1.79,1.96,,38.8
+2026-11-29T15:46:47+00:00,1028289548,fiba_world_cup_qualification_-_europe,Turkey,Iceland,2026-11-29T16:00:00+00:00,moneyline,,1.11,6.0,,38.8
+2026-11-29T15:46:47+00:00,1028289548,fiba_world_cup_qualification_-_europe,Turkey,Iceland,2026-11-29T16:00:00+00:00,spread,-12.5,1.83,1.91,,38.8
+2026-11-29T15:46:47+00:00,1028289548,fiba_world_cup_qualification_-_europe,Turkey,Iceland,2026-11-29T16:00:00+00:00,total,174.5,1.84,1.86,,38.8
+2026-11-29T15:46:47+00:00,1028579672,eurobasket_qualification,Romania,Denmark,2026-11-29T16:00:00+00:00,moneyline,,1.28,3.35,,41.0
+2026-11-29T15:46:47+00:00,1028579672,eurobasket_qualification,Romania,Denmark,2026-11-29T16:00:00+00:00,spread,-7.5,1.84,1.86,,41.0
+2026-11-29T15:46:47+00:00,1028579672,eurobasket_qualification,Romania,Denmark,2026-11-29T16:00:00+00:00,total,165.5,1.68,2.05,,41.0
+2026-11-29T15:46:47+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,spread,4.5,1.87,1.83,,46.1
+2026-11-29T15:46:47+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,total,157.5,2.0,1.72,,46.1
+2026-11-29T15:46:47+00:00,1028635585,italy/serie_a2,Happy Casa Brindisi,Nouva Pallacanestro Vigevano,2026-11-29T16:00:00+00:00,moneyline,,1.23,3.5,1641144316,76.4
