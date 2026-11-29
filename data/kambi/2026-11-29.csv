@@ -171,3 +171,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T15:46:47+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,spread,4.5,1.87,1.83,,46.1
 2026-11-29T15:46:47+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:00:00+00:00,total,157.5,2.0,1.72,,46.1
 2026-11-29T15:46:47+00:00,1028635585,italy/serie_a2,Happy Casa Brindisi,Nouva Pallacanestro Vigevano,2026-11-29T16:00:00+00:00,moneyline,,1.23,3.5,1641144316,76.4
+2026-11-29T15:57:00+00:00,1029566324,fiba_world_cup_qualification_-_americas,Panama,Bahamas,2026-11-29T23:10:00+00:00,moneyline,,1.86,1.84,,25.8
+2026-11-29T15:57:00+00:00,1029566324,fiba_world_cup_qualification_-_americas,Panama,Bahamas,2026-11-29T23:10:00+00:00,spread,-0.5,1.86,1.84,,25.8
+2026-11-29T15:57:00+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:02:00+00:00,moneyline,,2.9,1.36,,46.1
+2026-11-29T15:57:00+00:00,1028289252,fiba_world_cup_qualification_-_asia,Saudi Arabia,South Korea,2026-11-29T16:02:00+00:00,spread,5.5,1.89,1.81,,46.1
