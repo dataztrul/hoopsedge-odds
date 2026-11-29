@@ -108,3 +108,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T11:15:10+00:00,1028579671,eurobasket_qualification,Great Britain,Switzerland,2026-11-29T15:00:00+00:00,moneyline,,1.08,6.5,,44.0
 2026-11-29T11:15:10+00:00,1028579671,eurobasket_qualification,Great Britain,Switzerland,2026-11-29T15:00:00+00:00,spread,-15.5,1.95,1.76,,44.0
 2026-11-29T11:15:10+00:00,1028579671,eurobasket_qualification,Great Britain,Switzerland,2026-11-29T15:00:00+00:00,total,169.5,1.85,1.85,,44.0
+2026-11-29T11:25:24+00:00,1029444478,fiba_world_cup_qualification_-_asia,Jordan,Australia,2026-11-29T12:00:00+00:00,spread,31.5,1.84,1.86,,37.9
+2026-11-29T11:25:24+00:00,1029444478,fiba_world_cup_qualification_-_asia,Jordan,Australia,2026-11-29T12:00:00+00:00,total,175.5,1.95,1.76,,37.9
