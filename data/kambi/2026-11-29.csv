@@ -200,3 +200,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-29T17:23:56+00:00,1029566324,fiba_world_cup_qualification_-_americas,Panama,Bahamas,2026-11-29T23:10:00+00:00,moneyline,,2.02,1.7,,25.8
 2026-11-29T17:23:56+00:00,1029566324,fiba_world_cup_qualification_-_americas,Panama,Bahamas,2026-11-29T23:10:00+00:00,spread,1.5,1.88,1.82,,25.8
 2026-11-29T17:23:56+00:00,1029566324,fiba_world_cup_qualification_-_americas,Panama,Bahamas,2026-11-29T23:10:00+00:00,total,174.5,1.88,1.82,,25.8
+2026-11-29T17:29:02+00:00,1029566324,fiba_world_cup_qualification_-_americas,Panama,Bahamas,2026-11-29T23:10:00+00:00,moneyline,,2.25,1.57,,25.8
+2026-11-29T17:29:02+00:00,1029566324,fiba_world_cup_qualification_-_americas,Panama,Bahamas,2026-11-29T23:10:00+00:00,spread,2.5,1.92,1.79,,25.8
+2026-11-29T17:29:02+00:00,1028584590,fiba_world_cup_qualification_-_americas,Puerto Rico,Uruguay,2026-11-30T00:10:00+00:00,moneyline,,1.46,2.5,,0.0
+2026-11-29T17:29:02+00:00,1028584590,fiba_world_cup_qualification_-_americas,Puerto Rico,Uruguay,2026-11-30T00:10:00+00:00,spread,-3.5,1.74,1.97,,0.0
