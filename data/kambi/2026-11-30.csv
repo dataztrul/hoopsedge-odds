@@ -144,3 +144,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-30T17:00:40+00:00,1028289604,fiba_world_cup_qualification_-_europe,France,Sweden,2026-11-30T19:30:00+00:00,moneyline,,1.01,11.5,,23.0
 2026-11-30T17:00:40+00:00,1028289604,fiba_world_cup_qualification_-_europe,France,Sweden,2026-11-30T19:30:00+00:00,spread,-19.5,1.92,1.82,,23.0
 2026-11-30T17:00:40+00:00,1028289604,fiba_world_cup_qualification_-_europe,France,Sweden,2026-11-30T19:30:00+00:00,total,163.5,1.9,1.8,,23.0
+2026-11-30T17:05:47+00:00,1028562757,euroleague,Anadolu Efes,Valencia Basket Club,2026-12-03T17:30:00+00:00,moneyline,,2.16,1.68,,42.5
+2026-11-30T17:05:47+00:00,1028562757,euroleague,Anadolu Efes,Valencia Basket Club,2026-12-03T17:30:00+00:00,spread,2.5,1.87,1.94,,42.5
+2026-11-30T17:05:47+00:00,1028562757,euroleague,Anadolu Efes,Valencia Basket Club,2026-12-03T17:30:00+00:00,total,178.5,1.86,1.94,,42.5
+2026-11-30T17:05:47+00:00,1028289604,fiba_world_cup_qualification_-_europe,France,Sweden,2026-11-30T19:30:00+00:00,spread,-19.5,1.84,1.9,,23.0
+2026-11-30T17:05:47+00:00,1028289604,fiba_world_cup_qualification_-_europe,France,Sweden,2026-11-30T19:30:00+00:00,total,163.5,1.9,1.81,,23.0
