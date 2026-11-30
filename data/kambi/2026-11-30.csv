@@ -126,3 +126,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-30T15:28:17+00:00,1028289601,fiba_world_cup_qualification_-_europe,Hungary,Slovenia,2026-11-30T17:00:00+00:00,moneyline,,1.91,1.83,,26.9
 2026-11-30T15:28:17+00:00,1028289601,fiba_world_cup_qualification_-_europe,Hungary,Slovenia,2026-11-30T17:00:00+00:00,spread,0.5,1.91,1.83,,26.9
 2026-11-30T15:28:17+00:00,1028289601,fiba_world_cup_qualification_-_europe,Hungary,Slovenia,2026-11-30T17:00:00+00:00,total,169.5,1.85,1.85,,26.9
+2026-11-30T15:38:28+00:00,1028289588,fiba_world_cup_qualification_-_europe,Finland,Estonia,2026-11-30T16:30:00+00:00,moneyline,,1.28,3.5,,36.5
+2026-11-30T15:38:28+00:00,1028289588,fiba_world_cup_qualification_-_europe,Finland,Estonia,2026-11-30T16:30:00+00:00,spread,-7.5,1.86,1.88,,36.5
