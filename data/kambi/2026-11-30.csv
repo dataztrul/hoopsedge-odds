@@ -70,3 +70,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-30T08:01:28+00:00,1029298352,euroleague,Saski Baskonia,Maccabi Tel Aviv,2026-12-03T20:00:00+00:00,total,175.5,1.88,1.92,,0.0
 2026-11-30T08:01:28+00:00,1028584556,fiba_world_cup_qualification_-_americas,Chile,Dominican Republic,2026-11-30T22:40:00+00:00,spread,21.5,1.88,1.82,,0.0
 2026-11-30T08:01:28+00:00,1028584556,fiba_world_cup_qualification_-_americas,Chile,Dominican Republic,2026-11-30T22:40:00+00:00,total,162.5,1.86,1.84,,0.0
+2026-11-30T08:11:34+00:00,1028562750,euroleague,Olympiacos BC,ASVEL Lyon-Villeurbanne,2026-12-04T19:15:00+00:00,moneyline,,1.12,6.25,,0.0
+2026-11-30T08:11:34+00:00,1028562750,euroleague,Olympiacos BC,ASVEL Lyon-Villeurbanne,2026-12-04T19:15:00+00:00,spread,-13.5,1.95,1.85,,0.0
+2026-11-30T08:11:34+00:00,1028562750,euroleague,Olympiacos BC,ASVEL Lyon-Villeurbanne,2026-12-04T19:15:00+00:00,total,170.5,1.91,1.89,,0.0
