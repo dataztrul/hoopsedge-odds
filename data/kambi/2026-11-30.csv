@@ -99,3 +99,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-11-30T11:34:16+00:00,1028289588,fiba_world_cup_qualification_-_europe,Finland,Estonia,2026-11-30T16:30:00+00:00,spread,-8.5,1.83,1.91,,36.5
 2026-11-30T11:44:29+00:00,1028289568,fiba_world_cup_qualification_-_europe,Croatia,Netherlands,2026-11-30T19:00:00+00:00,moneyline,,1.11,5.8,,32.4
 2026-11-30T11:44:29+00:00,1028289568,fiba_world_cup_qualification_-_europe,Croatia,Netherlands,2026-11-30T19:00:00+00:00,spread,-12.5,1.84,1.9,,32.4
+2026-11-30T11:59:45+00:00,1028289588,fiba_world_cup_qualification_-_europe,Finland,Estonia,2026-11-30T16:30:00+00:00,moneyline,,1.28,3.45,,36.5
+2026-11-30T11:59:45+00:00,1028289588,fiba_world_cup_qualification_-_europe,Finland,Estonia,2026-11-30T16:30:00+00:00,spread,-7.5,1.87,1.87,,36.5
