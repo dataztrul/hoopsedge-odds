@@ -40,3 +40,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-01T12:48:31+00:00,1028280624,czech_republic/nbl,Sokol Pisek,BK Opava,2026-12-02T17:00:00+00:00,spread,-7.5,1.63,2.12,1641135978,81.8
 2026-12-01T14:56:26+00:00,1028562762,euroleague,Fenerbahce SK,KK Crvena Zvezda Belgrade,2026-12-03T17:45:00+00:00,moneyline,,1.32,3.4,,29.6
 2026-12-01T14:56:26+00:00,1028562762,euroleague,Fenerbahce SK,KK Crvena Zvezda Belgrade,2026-12-03T17:45:00+00:00,total,162.5,1.95,1.86,,29.6
+2026-12-01T15:01:32+00:00,1028562762,euroleague,Fenerbahce SK,KK Crvena Zvezda Belgrade,2026-12-03T17:45:00+00:00,moneyline,,1.3,3.45,,29.6
+2026-12-01T15:01:32+00:00,1028562762,euroleague,Fenerbahce SK,KK Crvena Zvezda Belgrade,2026-12-03T17:45:00+00:00,spread,-7.5,1.95,1.85,,29.6
+2026-12-01T15:01:32+00:00,1028562762,euroleague,Fenerbahce SK,KK Crvena Zvezda Belgrade,2026-12-03T17:45:00+00:00,total,161.5,1.88,1.92,,29.6
