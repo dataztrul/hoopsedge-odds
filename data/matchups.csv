@@ -3042,77 +3042,77 @@ matchup_id,league_key,pin_league,start,home,away,first_seen,last_seen
 1641007744,greece_a2,Greece - Elite League,2026-11-30T18:30:00+00:00,OS AGE Chalkidas,Panionios BC,2026-11-28T18:14:07+00:00,2026-11-30T18:27:18+00:00
 1641410228,,Romania - Division A Women,2026-12-01T11:00:00+00:00,FCC Baschet Arad,CS Agronomia Bucuresti,2026-11-30T07:21:06+00:00,2026-12-01T10:21:00+00:00
 1641415893,,Portugal - Nacional 2.Division,2026-12-01T11:30:00+00:00,Atletico Clube De Portugal II,BAC B,2026-11-30T13:46:25+00:00,2026-12-01T11:27:30+00:00
-1641413645,,Portugal - Nacional 2.Division,2026-12-01T14:30:00+00:00,NDA Pombal,Escola SLB,2026-11-30T11:13:56+00:00,2026-12-01T13:44:54+00:00
-1641036353,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T15:00:00+00:00,GDESSA Barreiro,Cde Francisco Franco,2026-11-29T15:21:14+00:00,2026-12-01T13:44:54+00:00
-1641055015,,Portugal - Division 1 Women,2026-12-01T15:00:00+00:00,Cf Os Belenenses,Quinta dos Lombos II,2026-11-30T11:29:11+00:00,2026-12-01T13:44:54+00:00
-1641055016,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T15:00:00+00:00,CP Esgueira,CAB Madeira,2026-11-29T15:21:14+00:00,2026-12-01T13:44:54+00:00
-1641423782,,Portugal - Nacional 2.Division,2026-12-01T15:00:00+00:00,CD Jose Regio,Sport Club MUYA,2026-11-30T13:46:25+00:00,2026-12-01T13:44:54+00:00
-1641423783,,Portugal - Nacional 2.Division,2026-12-01T15:00:00+00:00,FC Porto II,Vale de Cambra,2026-11-30T13:46:25+00:00,2026-12-01T13:44:54+00:00
-1641042402,eurocup_w,Europe - Eurocup Women,2026-12-01T15:30:00+00:00,CS Universitatea Cluj,Elitzur Ramla,2026-12-01T09:14:48+00:00,2026-12-01T13:44:54+00:00
-1641057215,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T16:00:00+00:00,AD Sanjoanense,Uniao Sportiva,2026-11-29T16:22:40+00:00,2026-12-01T13:44:54+00:00
-1641057216,nkl,Lithuania - National Basketball League,2026-12-01T16:00:00+00:00,BC Zalgiris Kaunas II,Neptunas-Akvaservis Klaipeda,2026-11-26T00:25:31+00:00,2026-12-01T13:44:54+00:00
-1641413643,,Portugal - Nacional 2.Division,2026-12-01T16:00:00+00:00,Febres Sport Club,Atomicos,2026-11-30T13:46:25+00:00,2026-12-01T13:44:54+00:00
-1641057222,,Israel - National League,2026-12-01T16:30:00+00:00,Hapoel Hevel Modiin,Maccabi Petah Tikva,2026-11-29T16:53:21+00:00,2026-12-01T13:44:54+00:00
-1641079666,,Portugal - Cup,2026-12-01T16:30:00+00:00,GDG Rascunhos Urbanos,FC Gaia,2026-11-30T19:22:50+00:00,2026-12-01T13:44:54+00:00
-1641423780,,Portugal - Nacional 2.Division,2026-12-01T16:30:00+00:00,Limiaurbanus,GD Bolacesto,2026-11-30T13:46:25+00:00,2026-12-01T13:44:54+00:00
-1641423781,,Portugal - Nacional 2.Division,2026-12-01T16:30:00+00:00,Salesianos/Pad Ribeiro,UAA Aroso,2026-11-30T11:13:56+00:00,2026-12-01T13:44:54+00:00
-1641057255,,Israel - National League,2026-12-01T16:45:00+00:00,Elitzur Ashkelon,Maccabi Kiryat Motzkin,2026-11-29T16:53:21+00:00,2026-12-01T13:44:54+00:00
-1641055075,,Israel - National League,2026-12-01T17:00:00+00:00,Maccabi Raanana,AS Ramat Hasharon,2026-11-29T17:23:56+00:00,2026-12-01T13:44:54+00:00
-1641117446,,Portugal - Cup,2026-12-01T17:00:00+00:00,Gdas,AD Sanjoanense,2026-11-30T19:22:50+00:00,2026-12-01T13:44:54+00:00
-1641415891,,Portugal - Nacional 2.Division,2026-12-01T17:00:00+00:00,Naval Remo,ASSSCC,2026-11-30T13:46:25+00:00,2026-12-01T13:44:54+00:00
+1641413645,,Portugal - Nacional 2.Division,2026-12-01T14:30:00+00:00,NDA Pombal,Escola SLB,2026-11-30T11:13:56+00:00,2026-12-01T13:50:00+00:00
+1641036353,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T15:00:00+00:00,GDESSA Barreiro,Cde Francisco Franco,2026-11-29T15:21:14+00:00,2026-12-01T13:50:00+00:00
+1641055015,,Portugal - Division 1 Women,2026-12-01T15:00:00+00:00,Cf Os Belenenses,Quinta dos Lombos II,2026-11-30T11:29:11+00:00,2026-12-01T13:50:00+00:00
+1641055016,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T15:00:00+00:00,CP Esgueira,CAB Madeira,2026-11-29T15:21:14+00:00,2026-12-01T13:50:00+00:00
+1641423782,,Portugal - Nacional 2.Division,2026-12-01T15:00:00+00:00,CD Jose Regio,Sport Club MUYA,2026-11-30T13:46:25+00:00,2026-12-01T13:50:00+00:00
+1641423783,,Portugal - Nacional 2.Division,2026-12-01T15:00:00+00:00,FC Porto II,Vale de Cambra,2026-11-30T13:46:25+00:00,2026-12-01T13:50:00+00:00
+1641042402,eurocup_w,Europe - Eurocup Women,2026-12-01T15:30:00+00:00,CS Universitatea Cluj,Elitzur Ramla,2026-12-01T09:14:48+00:00,2026-12-01T13:50:00+00:00
+1641057215,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T16:00:00+00:00,AD Sanjoanense,Uniao Sportiva,2026-11-29T16:22:40+00:00,2026-12-01T13:50:00+00:00
+1641057216,nkl,Lithuania - National Basketball League,2026-12-01T16:00:00+00:00,BC Zalgiris Kaunas II,Neptunas-Akvaservis Klaipeda,2026-11-26T00:25:31+00:00,2026-12-01T13:50:00+00:00
+1641413643,,Portugal - Nacional 2.Division,2026-12-01T16:00:00+00:00,Febres Sport Club,Atomicos,2026-11-30T13:46:25+00:00,2026-12-01T13:50:00+00:00
+1641057222,,Israel - National League,2026-12-01T16:30:00+00:00,Hapoel Hevel Modiin,Maccabi Petah Tikva,2026-11-29T16:53:21+00:00,2026-12-01T13:50:00+00:00
+1641079666,,Portugal - Cup,2026-12-01T16:30:00+00:00,GDG Rascunhos Urbanos,FC Gaia,2026-11-30T19:22:50+00:00,2026-12-01T13:50:00+00:00
+1641423780,,Portugal - Nacional 2.Division,2026-12-01T16:30:00+00:00,Limiaurbanus,GD Bolacesto,2026-11-30T13:46:25+00:00,2026-12-01T13:50:00+00:00
+1641423781,,Portugal - Nacional 2.Division,2026-12-01T16:30:00+00:00,Salesianos/Pad Ribeiro,UAA Aroso,2026-11-30T11:13:56+00:00,2026-12-01T13:50:00+00:00
+1641057255,,Israel - National League,2026-12-01T16:45:00+00:00,Elitzur Ashkelon,Maccabi Kiryat Motzkin,2026-11-29T16:53:21+00:00,2026-12-01T13:50:00+00:00
+1641055075,,Israel - National League,2026-12-01T17:00:00+00:00,Maccabi Raanana,AS Ramat Hasharon,2026-11-29T17:23:56+00:00,2026-12-01T13:50:00+00:00
+1641117446,,Portugal - Cup,2026-12-01T17:00:00+00:00,Gdas,AD Sanjoanense,2026-11-30T19:22:50+00:00,2026-12-01T13:50:00+00:00
+1641415891,,Portugal - Nacional 2.Division,2026-12-01T17:00:00+00:00,Naval Remo,ASSSCC,2026-11-30T13:46:25+00:00,2026-12-01T13:50:00+00:00
 1641057267,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T17:30:00+00:00,Quinta Dos Lombos,GDRAR REMAX Évora,2026-11-30T20:23:18+00:00,2026-12-01T08:04:01+00:00
-1641059650,eurocup_w,Europe - Eurocup Women,2026-12-01T17:30:00+00:00,Montana 2003 BC,SBS Ostrava,2026-12-01T09:24:55+00:00,2026-12-01T13:44:54+00:00
-1641429351,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T17:30:00+00:00,Quinta Dos Lombos,GDR Andre Resende,2026-12-01T08:14:09+00:00,2026-12-01T13:44:54+00:00
-1641055076,,Israel - National League,2026-12-01T17:45:00+00:00,Ironi Nahariya,Elitzur Netanya,2026-11-29T17:54:25+00:00,2026-12-01T13:44:54+00:00
-1641415890,,Portugal - Nacional 2.Division,2026-12-01T18:00:00+00:00,Acr Vigorosa,GDB Leca,2026-11-30T13:46:25+00:00,2026-12-01T13:44:54+00:00
-1641057288,cz_1liga,Czech Republic - 1. Liga,2026-12-01T18:30:00+00:00,Basketbal Olomouc,BK Pardubice II,2026-11-29T18:55:36+00:00,2026-12-01T13:44:54+00:00
-1641413644,,Portugal - Nacional 2.Division,2026-12-01T18:30:00+00:00,CD Gumiraes,SC Conimbricense,2026-11-30T11:13:56+00:00,2026-12-01T13:44:54+00:00
-1641415889,,Portugal - Nacional 2.Division,2026-12-01T18:30:00+00:00,AD Sanjoanense B,GRIB,2026-11-30T13:46:25+00:00,2026-12-01T13:44:54+00:00
-1641415892,,Portugal - Nacional 2.Division,2026-12-01T18:30:00+00:00,NCR Valongo,Maia Basket U23,2026-11-30T11:13:56+00:00,2026-12-01T13:44:54+00:00
-1641079680,,Portugal - Taca De Portugal Women,2026-12-01T18:45:00+00:00,Braga,GD Gafanha,2026-11-30T18:52:34+00:00,2026-12-01T13:44:54+00:00
-1641057308,,Iceland - Premier League Women,2026-12-01T19:15:00+00:00,UMF Njardvik,Stjarnan FC,2026-11-29T19:41:11+00:00,2026-12-01T13:44:54+00:00
-1641065488,,Iceland - Premier League Women,2026-12-01T19:15:00+00:00,KR Reykjavik,Fjolnir Reykjavik,2026-11-29T19:41:11+00:00,2026-12-01T13:44:54+00:00
-1641065489,,Iceland - Premier League Women,2026-12-01T19:15:00+00:00,Armann,Keflavik,2026-11-29T19:41:11+00:00,2026-12-01T13:44:54+00:00
-1641117473,vtb,Europe - VTB United League,2026-12-02T14:00:00+00:00,Parma Perm,BC Enisey,2026-11-30T14:16:59+00:00,2026-12-01T13:44:54+00:00
-1641117512,eurocup_w,Europe - Eurocup Women,2026-12-02T16:00:00+00:00,MGS Panserraikos,Porta XI Ensino,2026-12-01T12:58:38+00:00,2026-12-01T13:44:54+00:00
-1641120730,sk_extraliga,Slovakia - Extraliga,2026-12-02T16:00:00+00:00,Inter Basket,MBK Handlova,2026-11-30T16:19:53+00:00,2026-12-01T13:44:54+00:00
-1641120745,finland_w,Finland - Korisliiga Women,2026-12-02T16:30:00+00:00,Torpan Pojat,Tampereen Pyrinto,2026-11-30T17:05:47+00:00,2026-12-01T13:44:54+00:00
-1641124027,finland,Finland - Korisliiga,2026-12-02T16:30:00+00:00,Salon Vilpas Vikings,Kataja Basket Joensuu,2026-11-30T17:05:47+00:00,2026-12-01T13:44:54+00:00
-1641120756,sk_extraliga,Slovakia - Extraliga,2026-12-02T17:00:00+00:00,BC Prievidza,BC Slovan Bratislava,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641120757,slovenia,Slovenia - 1. SKL,2026-12-02T17:00:00+00:00,Tajfun Sentjur,KK Krka Novo Mesto,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641124042,eurocup_w,Europe - Eurocup Women,2026-12-02T17:00:00+00:00,Valosun KP Brno,Magnolia Basket,2026-12-01T11:27:30+00:00,2026-12-01T13:44:54+00:00
+1641059650,eurocup_w,Europe - Eurocup Women,2026-12-01T17:30:00+00:00,Montana 2003 BC,SBS Ostrava,2026-12-01T09:24:55+00:00,2026-12-01T13:50:00+00:00
+1641429351,pt_liga_w,Portugal - Liga Feminina de Basquetebol,2026-12-01T17:30:00+00:00,Quinta Dos Lombos,GDR Andre Resende,2026-12-01T08:14:09+00:00,2026-12-01T13:50:00+00:00
+1641055076,,Israel - National League,2026-12-01T17:45:00+00:00,Ironi Nahariya,Elitzur Netanya,2026-11-29T17:54:25+00:00,2026-12-01T13:50:00+00:00
+1641415890,,Portugal - Nacional 2.Division,2026-12-01T18:00:00+00:00,Acr Vigorosa,GDB Leca,2026-11-30T13:46:25+00:00,2026-12-01T13:50:00+00:00
+1641057288,cz_1liga,Czech Republic - 1. Liga,2026-12-01T18:30:00+00:00,Basketbal Olomouc,BK Pardubice II,2026-11-29T18:55:36+00:00,2026-12-01T13:50:00+00:00
+1641413644,,Portugal - Nacional 2.Division,2026-12-01T18:30:00+00:00,CD Gumiraes,SC Conimbricense,2026-11-30T11:13:56+00:00,2026-12-01T13:50:00+00:00
+1641415889,,Portugal - Nacional 2.Division,2026-12-01T18:30:00+00:00,AD Sanjoanense B,GRIB,2026-11-30T13:46:25+00:00,2026-12-01T13:50:00+00:00
+1641415892,,Portugal - Nacional 2.Division,2026-12-01T18:30:00+00:00,NCR Valongo,Maia Basket U23,2026-11-30T11:13:56+00:00,2026-12-01T13:50:00+00:00
+1641079680,,Portugal - Taca De Portugal Women,2026-12-01T18:45:00+00:00,Braga,GD Gafanha,2026-11-30T18:52:34+00:00,2026-12-01T13:50:00+00:00
+1641057308,,Iceland - Premier League Women,2026-12-01T19:15:00+00:00,UMF Njardvik,Stjarnan FC,2026-11-29T19:41:11+00:00,2026-12-01T13:50:00+00:00
+1641065488,,Iceland - Premier League Women,2026-12-01T19:15:00+00:00,KR Reykjavik,Fjolnir Reykjavik,2026-11-29T19:41:11+00:00,2026-12-01T13:50:00+00:00
+1641065489,,Iceland - Premier League Women,2026-12-01T19:15:00+00:00,Armann,Keflavik,2026-11-29T19:41:11+00:00,2026-12-01T13:50:00+00:00
+1641117473,vtb,Europe - VTB United League,2026-12-02T14:00:00+00:00,Parma Perm,BC Enisey,2026-11-30T14:16:59+00:00,2026-12-01T13:50:00+00:00
+1641117512,eurocup_w,Europe - Eurocup Women,2026-12-02T16:00:00+00:00,MGS Panserraikos,Porta XI Ensino,2026-12-01T12:58:38+00:00,2026-12-01T13:50:00+00:00
+1641120730,sk_extraliga,Slovakia - Extraliga,2026-12-02T16:00:00+00:00,Inter Basket,MBK Handlova,2026-11-30T16:19:53+00:00,2026-12-01T13:50:00+00:00
+1641120745,finland_w,Finland - Korisliiga Women,2026-12-02T16:30:00+00:00,Torpan Pojat,Tampereen Pyrinto,2026-11-30T17:05:47+00:00,2026-12-01T13:50:00+00:00
+1641124027,finland,Finland - Korisliiga,2026-12-02T16:30:00+00:00,Salon Vilpas Vikings,Kataja Basket Joensuu,2026-11-30T17:05:47+00:00,2026-12-01T13:50:00+00:00
+1641120756,sk_extraliga,Slovakia - Extraliga,2026-12-02T17:00:00+00:00,BC Prievidza,BC Slovan Bratislava,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641120757,slovenia,Slovenia - 1. SKL,2026-12-02T17:00:00+00:00,Tajfun Sentjur,KK Krka Novo Mesto,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641124042,eurocup_w,Europe - Eurocup Women,2026-12-02T17:00:00+00:00,Valosun KP Brno,Magnolia Basket,2026-12-01T11:27:30+00:00,2026-12-01T13:50:00+00:00
 1641124043,eurocup_w,Europe - Eurocup Women,2026-12-02T17:00:00+00:00,DVTK Miskolc,Cb Jairis,2026-12-01T10:41:27+00:00,2026-12-01T11:07:00+00:00
-1641124052,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:00:00+00:00,Rigas Zelli,KK Parnu,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641135968,czech_w,Czech Republic - ZBL Women,2026-12-02T17:00:00+00:00,Sokol Hradec Kralove,Levharti Chomutov,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641135969,eurocup_w,Europe - Eurocup Women,2026-12-02T17:00:00+00:00,Sopron Basket,SL Benfica,2026-12-01T12:28:18+00:00,2026-12-01T13:44:54+00:00
-1641135970,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:00:00+00:00,BC Tartu,Keila,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641135977,,Israel - National League,2026-12-02T17:00:00+00:00,Hapoel Haifa BC,Maccabi Rehovot,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641135978,czech,Czech Republic - NBL,2026-12-02T17:00:00+00:00,Srsni Pisek,BK Opava,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641136527,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:00:00+00:00,BK Liepaja,Latvijas Universitate,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641135990,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:30:00+00:00,Keila Korvpallikool,BC Kalev/Cramo,2026-11-30T18:01:42+00:00,2026-12-01T13:44:54+00:00
-1641136543,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:30:00+00:00,VEF Riga,BK Ventspils,2026-11-30T18:01:42+00:00,2026-12-01T13:44:54+00:00
-1641136550,denmark,Denmark - Basketligaen,2026-12-02T17:30:00+00:00,Bakken Bears,Vejen,2026-11-30T18:01:42+00:00,2026-12-01T13:44:54+00:00
-1641136005,eurocup_w,Europe - Eurocup Women,2026-12-02T18:00:00+00:00,Castelnuovo Scrivia,Landerneau Bretagne Basket,2026-12-01T12:48:31+00:00,2026-12-01T13:44:54+00:00
-1641136006,no_blno,Norway - BLNO,2026-12-02T18:00:00+00:00,Kongsberg Miners,Ammerud Basket,2026-11-30T18:17:07+00:00,2026-12-01T13:44:54+00:00
-1641139795,eurocup_w,Europe - Eurocup Women,2026-12-02T18:00:00+00:00,Saarlouis Royals,Student Nis,2026-12-01T12:28:18+00:00,2026-12-01T13:44:54+00:00
-1641139799,si_skl_w,Slovenia - 1.SKL Women,2026-12-02T18:00:00+00:00,ZKD Jezica,Triglav,2026-11-30T18:17:07+00:00,2026-12-01T13:44:54+00:00
-1641139801,,Iceland - Premier League Women,2026-12-02T18:00:00+00:00,Haukar,UMF Tindastoll,2026-11-30T18:17:07+00:00,2026-12-01T13:44:54+00:00
-1641136017,sweden,Sweden - Basketligan,2026-12-02T18:04:00+00:00,Hogsbo Basket,Umea Basket,2026-11-30T18:17:07+00:00,2026-12-01T13:44:54+00:00
-1641136572,eurocup_w,Europe - Eurocup Women,2026-12-02T18:30:00+00:00,Reyer Venezia Mestre,TTT Riga,2026-12-01T11:12:10+00:00,2026-12-01T13:44:54+00:00
-1641139804,eurocup_w,Europe - Eurocup Women,2026-12-02T18:30:00+00:00,Alba Berlin,Polisportiva A Galli San Giovanni Valdarno,2026-12-01T10:56:47+00:00,2026-12-01T13:44:54+00:00
-1641136030,eurocup_w,Europe - Eurocup Women,2026-12-02T19:00:00+00:00,ESB Villeneuve d´Ascq,Besiktas JK,2026-12-01T11:47:49+00:00,2026-12-01T13:44:54+00:00
-1641136580,eurocup_w,Europe - Eurocup Women,2026-12-02T19:00:00+00:00,Spar Citylift Girona,Stars Keltern,2026-12-01T11:57:56+00:00,2026-12-01T13:44:54+00:00
-1641139820,dk_kvinde_w,Denmark - Kvindebasketligaen,2026-12-02T19:00:00+00:00,SISU,BK Amager,2026-11-30T19:22:50+00:00,2026-12-01T13:44:54+00:00
-1641139821,fiba_europe_cup,FIBA - Europe Cup,2026-12-02T19:00:00+00:00,Manchester Basketball,Bashkimi,2026-12-01T09:45:08+00:00,2026-12-01T13:44:54+00:00
-1641415846,denmark,Denmark - Basketligaen,2026-12-02T19:00:00+00:00,Gladsaxe BK,Horsens IC,2026-11-30T19:22:50+00:00,2026-12-01T13:44:54+00:00
-1641136032,eurocup_w,Europe - Eurocup Women,2026-12-02T19:15:00+00:00,Ferrol,Sleza Wroclaw,2026-12-01T12:48:31+00:00,2026-12-01T13:44:54+00:00
-1641136590,,Iceland - Premier League Women,2026-12-02T19:15:00+00:00,Valur Reykjavik,UMF Grindavik,2026-11-30T19:38:00+00:00,2026-12-01T13:44:54+00:00
-1641136593,eurocup_w,Europe - Eurocup Women,2026-12-02T19:30:00+00:00,CB Avenida,BC Namur Capitale,2026-12-01T11:47:49+00:00,2026-12-01T13:44:54+00:00
-1641139826,uk_slb,British - SLB,2026-12-02T19:30:00+00:00,London Lions,Caledonia Gladiators,2026-11-29T19:56:23+00:00,2026-12-01T13:44:54+00:00
-1641136600,si_skl_w,Slovenia - 1.SKL Women,2026-12-02T20:00:00+00:00,ZKD Ilirija,Domel,2026-11-30T20:23:18+00:00,2026-12-01T13:44:54+00:00
-1641189753,nkl,Lithuania - National Basketball League,2026-12-03T16:00:00+00:00,BC Silute,BC Telsiai,2026-11-30T16:19:53+00:00,2026-12-01T13:44:54+00:00
-1641189756,nkl,Lithuania - National Basketball League,2026-12-03T16:05:00+00:00,Vytis-VDU Sakiai,Mazeikiai M Basket,2026-11-30T16:19:53+00:00,2026-12-01T13:44:54+00:00
-1641177763,nkl,Lithuania - National Basketball League,2026-12-03T17:00:00+00:00,Plunge Olimpas,Alytaus Patriotai,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641189777,nkl,Lithuania - National Basketball League,2026-12-03T17:00:00+00:00,BC Jurbarkas-Karys,Omega-Tauras,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641189779,nkl,Lithuania - National Basketball League,2026-12-03T17:00:00+00:00,Ukmerges Stekas,Vilkaviskis,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
-1641196285,nkl,Lithuania - National Basketball League,2026-12-03T17:00:00+00:00,BC Olimpas Palanga,Kretingos Kretinga,2026-11-30T17:15:52+00:00,2026-12-01T13:44:54+00:00
+1641124052,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:00:00+00:00,Rigas Zelli,KK Parnu,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641135968,czech_w,Czech Republic - ZBL Women,2026-12-02T17:00:00+00:00,Sokol Hradec Kralove,Levharti Chomutov,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641135969,eurocup_w,Europe - Eurocup Women,2026-12-02T17:00:00+00:00,Sopron Basket,SL Benfica,2026-12-01T12:28:18+00:00,2026-12-01T13:50:00+00:00
+1641135970,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:00:00+00:00,BC Tartu,Keila,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641135977,,Israel - National League,2026-12-02T17:00:00+00:00,Hapoel Haifa BC,Maccabi Rehovot,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641135978,czech,Czech Republic - NBL,2026-12-02T17:00:00+00:00,Srsni Pisek,BK Opava,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641136527,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:00:00+00:00,BK Liepaja,Latvijas Universitate,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641135990,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:30:00+00:00,Keila Korvpallikool,BC Kalev/Cramo,2026-11-30T18:01:42+00:00,2026-12-01T13:50:00+00:00
+1641136543,lat_est,Estonian - Latvian Basketball League,2026-12-02T17:30:00+00:00,VEF Riga,BK Ventspils,2026-11-30T18:01:42+00:00,2026-12-01T13:50:00+00:00
+1641136550,denmark,Denmark - Basketligaen,2026-12-02T17:30:00+00:00,Bakken Bears,Vejen,2026-11-30T18:01:42+00:00,2026-12-01T13:50:00+00:00
+1641136005,eurocup_w,Europe - Eurocup Women,2026-12-02T18:00:00+00:00,Castelnuovo Scrivia,Landerneau Bretagne Basket,2026-12-01T12:48:31+00:00,2026-12-01T13:50:00+00:00
+1641136006,no_blno,Norway - BLNO,2026-12-02T18:00:00+00:00,Kongsberg Miners,Ammerud Basket,2026-11-30T18:17:07+00:00,2026-12-01T13:50:00+00:00
+1641139795,eurocup_w,Europe - Eurocup Women,2026-12-02T18:00:00+00:00,Saarlouis Royals,Student Nis,2026-12-01T12:28:18+00:00,2026-12-01T13:50:00+00:00
+1641139799,si_skl_w,Slovenia - 1.SKL Women,2026-12-02T18:00:00+00:00,ZKD Jezica,Triglav,2026-11-30T18:17:07+00:00,2026-12-01T13:50:00+00:00
+1641139801,,Iceland - Premier League Women,2026-12-02T18:00:00+00:00,Haukar,UMF Tindastoll,2026-11-30T18:17:07+00:00,2026-12-01T13:50:00+00:00
+1641136017,sweden,Sweden - Basketligan,2026-12-02T18:04:00+00:00,Hogsbo Basket,Umea Basket,2026-11-30T18:17:07+00:00,2026-12-01T13:50:00+00:00
+1641136572,eurocup_w,Europe - Eurocup Women,2026-12-02T18:30:00+00:00,Reyer Venezia Mestre,TTT Riga,2026-12-01T11:12:10+00:00,2026-12-01T13:50:00+00:00
+1641139804,eurocup_w,Europe - Eurocup Women,2026-12-02T18:30:00+00:00,Alba Berlin,Polisportiva A Galli San Giovanni Valdarno,2026-12-01T10:56:47+00:00,2026-12-01T13:50:00+00:00
+1641136030,eurocup_w,Europe - Eurocup Women,2026-12-02T19:00:00+00:00,ESB Villeneuve d´Ascq,Besiktas JK,2026-12-01T11:47:49+00:00,2026-12-01T13:50:00+00:00
+1641136580,eurocup_w,Europe - Eurocup Women,2026-12-02T19:00:00+00:00,Spar Citylift Girona,Stars Keltern,2026-12-01T11:57:56+00:00,2026-12-01T13:50:00+00:00
+1641139820,dk_kvinde_w,Denmark - Kvindebasketligaen,2026-12-02T19:00:00+00:00,SISU,BK Amager,2026-11-30T19:22:50+00:00,2026-12-01T13:50:00+00:00
+1641139821,fiba_europe_cup,FIBA - Europe Cup,2026-12-02T19:00:00+00:00,Manchester Basketball,Bashkimi,2026-12-01T09:45:08+00:00,2026-12-01T13:50:00+00:00
+1641415846,denmark,Denmark - Basketligaen,2026-12-02T19:00:00+00:00,Gladsaxe BK,Horsens IC,2026-11-30T19:22:50+00:00,2026-12-01T13:50:00+00:00
+1641136032,eurocup_w,Europe - Eurocup Women,2026-12-02T19:15:00+00:00,Ferrol,Sleza Wroclaw,2026-12-01T12:48:31+00:00,2026-12-01T13:50:00+00:00
+1641136590,,Iceland - Premier League Women,2026-12-02T19:15:00+00:00,Valur Reykjavik,UMF Grindavik,2026-11-30T19:38:00+00:00,2026-12-01T13:50:00+00:00
+1641136593,eurocup_w,Europe - Eurocup Women,2026-12-02T19:30:00+00:00,CB Avenida,BC Namur Capitale,2026-12-01T11:47:49+00:00,2026-12-01T13:50:00+00:00
+1641139826,uk_slb,British - SLB,2026-12-02T19:30:00+00:00,London Lions,Caledonia Gladiators,2026-11-29T19:56:23+00:00,2026-12-01T13:50:00+00:00
+1641136600,si_skl_w,Slovenia - 1.SKL Women,2026-12-02T20:00:00+00:00,ZKD Ilirija,Domel,2026-11-30T20:23:18+00:00,2026-12-01T13:50:00+00:00
+1641189753,nkl,Lithuania - National Basketball League,2026-12-03T16:00:00+00:00,BC Silute,BC Telsiai,2026-11-30T16:19:53+00:00,2026-12-01T13:50:00+00:00
+1641189756,nkl,Lithuania - National Basketball League,2026-12-03T16:05:00+00:00,Vytis-VDU Sakiai,Mazeikiai M Basket,2026-11-30T16:19:53+00:00,2026-12-01T13:50:00+00:00
+1641177763,nkl,Lithuania - National Basketball League,2026-12-03T17:00:00+00:00,Plunge Olimpas,Alytaus Patriotai,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641189777,nkl,Lithuania - National Basketball League,2026-12-03T17:00:00+00:00,BC Jurbarkas-Karys,Omega-Tauras,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641189779,nkl,Lithuania - National Basketball League,2026-12-03T17:00:00+00:00,Ukmerges Stekas,Vilkaviskis,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
+1641196285,nkl,Lithuania - National Basketball League,2026-12-03T17:00:00+00:00,BC Olimpas Palanga,Kretingos Kretinga,2026-11-30T17:15:52+00:00,2026-12-01T13:50:00+00:00
