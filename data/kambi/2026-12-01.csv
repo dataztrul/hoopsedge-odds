@@ -36,3 +36,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-01T11:01:53+00:00,1028300971,denmark/basketligaen,Bakken Bears,BK Vejen,2026-12-02T17:30:00+00:00,total,179.5,1.77,1.93,1641136550,100.0
 2026-12-01T12:08:02+00:00,1028300971,denmark/basketligaen,Bakken Bears,BK Vejen,2026-12-02T17:30:00+00:00,spread,-37.5,1.8,1.9,1641136550,100.0
 2026-12-01T12:08:02+00:00,1028300971,denmark/basketligaen,Bakken Bears,BK Vejen,2026-12-02T17:30:00+00:00,total,179.5,1.76,1.95,1641136550,100.0
+2026-12-01T12:48:31+00:00,1028280624,czech_republic/nbl,Sokol Pisek,BK Opava,2026-12-02T17:00:00+00:00,moneyline,,1.2,4.0,1641135978,81.8
+2026-12-01T12:48:31+00:00,1028280624,czech_republic/nbl,Sokol Pisek,BK Opava,2026-12-02T17:00:00+00:00,spread,-7.5,1.63,2.12,1641135978,81.8
