@@ -190,3 +190,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-02T16:51:20+00:00,1028280624,czech_republic/nbl,Sokol Pisek,BK Opava,2026-12-02T17:00:00+00:00,total,177.5,1.9,1.8,1641135978,81.8
 2026-12-02T16:51:20+00:00,1029286067,eurocup__w_,Valosun KP Brno (W),Magnolia Basket Campobasso (W),2026-12-02T17:00:00+00:00,moneyline,,19.0,1.01,1641124042,100.0
 2026-12-02T16:51:20+00:00,1029286067,eurocup__w_,Valosun KP Brno (W),Magnolia Basket Campobasso (W),2026-12-02T17:00:00+00:00,spread,21.5,1.87,1.83,1641124042,100.0
+2026-12-02T16:56:30+00:00,1030066491,eurocup__w_,UE Sopron (W),SL Benfica (W),2026-12-02T17:00:00+00:00,moneyline,,1.04,9.5,1641135969,100.0
+2026-12-02T16:56:30+00:00,1030066491,eurocup__w_,UE Sopron (W),SL Benfica (W),2026-12-02T17:00:00+00:00,spread,-15.5,1.68,2.04,1641135969,100.0
+2026-12-02T16:56:30+00:00,1029331112,euroleague__w_,ZKK Crvena Zvezda (W),Galatasaray S.K. (W),2026-12-02T17:00:00+00:00,total,146.5,1.76,1.95,1641124044,100.0
+2026-12-02T16:56:30+00:00,1029913555,slovakia/extraliga,BK Inter Incheba Bratislava,MBK Handlová,2026-12-02T17:00:00+00:00,moneyline,,3.65,1.24,1641120730,100.0
+2026-12-02T16:56:30+00:00,1029913555,slovakia/extraliga,BK Inter Incheba Bratislava,MBK Handlová,2026-12-02T17:00:00+00:00,spread,9.5,1.7,2.02,1641120730,100.0
