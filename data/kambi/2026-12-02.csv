@@ -202,3 +202,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-02T17:22:22+00:00,1028902621,bulgaria/nbl,Academic Bultex 99 Plovdiv,Lokomotiv Plovdiv 1926,2026-12-03T17:00:00+00:00,spread,5.5,1.88,1.82,1641196284,100.0
 2026-12-02T17:22:22+00:00,1028902621,bulgaria/nbl,Academic Bultex 99 Plovdiv,Lokomotiv Plovdiv 1926,2026-12-03T17:00:00+00:00,total,166.5,1.85,1.85,1641196284,100.0
 2026-12-02T17:27:32+00:00,1027960413,sweden/basketligan,Högsbo Basket,Umeå BSKT,2026-12-02T18:04:00+00:00,total,169.5,2.14,1.63,1641136017,100.0
+2026-12-02T17:37:52+00:00,1029344070,eurocup__w_,Eco Program Castelnuovo S. (W),Landerneau Bretagne Basket (W),2026-12-02T18:00:00+00:00,moneyline,,1.5,2.4,1641136005,86.7
+2026-12-02T17:37:52+00:00,1029344070,eurocup__w_,Eco Program Castelnuovo S. (W),Landerneau Bretagne Basket (W),2026-12-02T18:00:00+00:00,spread,-2.5,1.7,2.02,1641136005,86.7
