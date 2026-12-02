@@ -207,3 +207,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-02T17:43:02+00:00,1029345188,eurocup__w_,Saarlouis Royals (W),UZKK Student (W),2026-12-02T18:00:00+00:00,moneyline,,1.16,4.6,1641139795,88.9
 2026-12-02T17:43:02+00:00,1029345188,eurocup__w_,Saarlouis Royals (W),UZKK Student (W),2026-12-02T18:00:00+00:00,spread,-9.5,1.73,1.98,1641139795,88.9
 2026-12-02T17:43:02+00:00,1029345188,eurocup__w_,Saarlouis Royals (W),UZKK Student (W),2026-12-02T18:00:00+00:00,total,152.5,1.85,1.85,1641139795,88.9
+2026-12-02T17:48:13+00:00,1027960413,sweden/basketligan,Högsbo Basket,Umeå BSKT,2026-12-02T18:04:00+00:00,spread,-5.5,1.91,1.79,1641136017,100.0
+2026-12-02T17:48:13+00:00,1027960413,sweden/basketligan,Högsbo Basket,Umeå BSKT,2026-12-02T18:04:00+00:00,total,166.5,1.85,1.85,1641136017,100.0
+2026-12-02T17:48:13+00:00,1029344070,eurocup__w_,Eco Program Castelnuovo S. (W),Landerneau Bretagne Basket (W),2026-12-02T18:00:00+00:00,spread,-3.5,1.83,1.87,1641136005,86.7
+2026-12-02T17:48:13+00:00,1029345188,eurocup__w_,Saarlouis Royals (W),UZKK Student (W),2026-12-02T18:00:00+00:00,moneyline,,1.13,5.1,1641139795,88.9
+2026-12-02T17:48:13+00:00,1029345188,eurocup__w_,Saarlouis Royals (W),UZKK Student (W),2026-12-02T18:00:00+00:00,spread,-9.5,1.61,2.17,1641139795,88.9
+2026-12-02T17:48:13+00:00,1029331275,euroleague__w_,Flammes Carolo Basket (W),Fenerbahçe Beko (W),2026-12-02T18:00:00+00:00,spread,10.5,1.88,1.82,1641136018,100.0
+2026-12-02T17:48:13+00:00,1029331275,euroleague__w_,Flammes Carolo Basket (W),Fenerbahçe Beko (W),2026-12-02T18:00:00+00:00,total,150.5,1.88,1.82,1641136018,100.0
