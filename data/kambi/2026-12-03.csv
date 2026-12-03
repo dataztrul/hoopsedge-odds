@@ -306,3 +306,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T17:03:09+00:00,1029286079,eurocup__w_,AZS Poznan (W),Elfic Fribourg (W),2026-12-03T17:30:00+00:00,moneyline,,1.03,12.0,1641196294,100.0
 2026-12-03T17:03:09+00:00,1029286079,eurocup__w_,AZS Poznan (W),Elfic Fribourg (W),2026-12-03T17:30:00+00:00,spread,-17.5,1.67,2.08,1641196294,100.0
 2026-12-03T17:03:09+00:00,1029286079,eurocup__w_,AZS Poznan (W),Elfic Fribourg (W),2026-12-03T17:30:00+00:00,total,147.5,1.84,1.86,1641196294,100.0
+2026-12-03T17:13:30+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,moneyline,,2.17,1.68,1641139833,94.4
+2026-12-03T17:13:30+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,spread,2.5,1.87,1.93,1641139833,94.4
+2026-12-03T17:13:30+00:00,1028562728,euroleague,Real Madrid Baloncesto,FC Barcelona,2026-12-03T19:45:00+00:00,moneyline,,1.25,3.95,1641136050,100.0
+2026-12-03T17:13:30+00:00,1028562728,euroleague,Real Madrid Baloncesto,FC Barcelona,2026-12-03T19:45:00+00:00,spread,-8.5,1.85,1.95,1641136050,100.0
+2026-12-03T17:13:30+00:00,1028646406,germany/bbl,Skyliners Frankfurt,Würzburg Baskets,2026-12-03T17:30:00+00:00,total,166.5,1.86,1.84,1641189783,100.0
