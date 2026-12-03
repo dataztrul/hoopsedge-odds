@@ -387,3 +387,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T19:12:31+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:19:00+00:00,spread,9.5,1.82,1.88,1641196318,98.0
 2026-12-03T19:12:31+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:19:00+00:00,total,192.5,1.85,1.85,1641196318,98.0
 2026-12-03T19:33:08+00:00,1028562728,euroleague,Real Madrid Baloncesto,FC Barcelona,2026-12-03T19:45:00+00:00,spread,-8.5,1.86,1.94,1641136050,100.0
+2026-12-03T19:43:59+00:00,1028562702,euroleague,Virtus Bologna,Partizan Belgrade,2026-12-03T20:00:00+00:00,moneyline,,1.78,2.04,1641136052,100.0
+2026-12-03T19:43:59+00:00,1028562702,euroleague,Virtus Bologna,Partizan Belgrade,2026-12-03T20:00:00+00:00,total,167.5,1.89,1.91,1641136052,100.0
