@@ -184,3 +184,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T10:12:32+00:00,1028562757,euroleague,Anadolu Efes,Valencia Basket Club,2026-12-03T17:30:00+00:00,total,180.5,1.91,1.89,1641144364,100.0
 2026-12-03T10:12:32+00:00,1027960356,sweden/basketligan,KFUM Nässjö,Högsbo Basket,2026-12-04T18:04:00+00:00,moneyline,,1.43,2.63,1641268459,100.0
 2026-12-03T10:12:32+00:00,1027960356,sweden/basketligan,KFUM Nässjö,Högsbo Basket,2026-12-04T18:04:00+00:00,spread,-4.5,1.8,1.91,1641268459,100.0
+2026-12-03T10:22:42+00:00,1028562757,euroleague,Anadolu Efes,Valencia Basket Club,2026-12-03T17:30:00+00:00,moneyline,,1.79,2.02,1641144364,100.0
+2026-12-03T10:22:42+00:00,1028562757,euroleague,Anadolu Efes,Valencia Basket Club,2026-12-03T17:30:00+00:00,spread,-1.5,1.91,1.89,1641144364,100.0
+2026-12-03T10:22:42+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,moneyline,,1.77,2.05,1641139833,94.4
+2026-12-03T10:22:42+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,spread,-1.5,1.88,1.92,1641139833,94.4
+2026-12-03T10:22:42+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,total,185.5,1.92,1.88,1641139833,94.4
