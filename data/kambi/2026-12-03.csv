@@ -403,3 +403,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T22:10:50+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,moneyline,,1.74,1.95,1641284168,90.0
 2026-12-03T22:10:50+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,spread,-1.5,1.87,1.82,1641284168,90.0
 2026-12-03T22:10:50+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,total,162.5,1.78,1.9,1641284168,90.0
+2026-12-03T22:25:59+00:00,1029875883,brazil/nbb,Minas Tênis Clube,Cruzeiro Basquete,2026-12-03T22:30:00+00:00,moneyline,,1.07,6.75,,37.0
+2026-12-03T22:25:59+00:00,1029875883,brazil/nbb,Minas Tênis Clube,Cruzeiro Basquete,2026-12-03T22:30:00+00:00,spread,-14.5,1.87,1.83,,37.0
+2026-12-03T22:25:59+00:00,1029875883,brazil/nbb,Minas Tênis Clube,Cruzeiro Basquete,2026-12-03T22:30:00+00:00,total,159.5,1.91,1.79,,37.0
+2026-12-03T22:25:59+00:00,1029005616,brazil/nbb,CA Paulistano,AERC Osasco,2026-12-03T22:32:00+00:00,spread,-10.5,1.89,1.81,,41.7
+2026-12-03T22:25:59+00:00,1029005616,brazil/nbb,CA Paulistano,AERC Osasco,2026-12-03T22:32:00+00:00,total,153.5,1.83,1.87,,41.7
