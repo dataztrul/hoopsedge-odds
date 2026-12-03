@@ -400,3 +400,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T20:24:46+00:00,1030026439,belgium/top_division_1,United Basket Woluwe,Bavi Vilvoorde,2026-12-04T20:00:00+00:00,moneyline,,1.64,2.12,1641284187,100.0
 2026-12-03T20:24:46+00:00,1030026439,belgium/top_division_1,United Basket Woluwe,Bavi Vilvoorde,2026-12-04T20:00:00+00:00,spread,-2.5,1.86,1.84,1641284187,100.0
 2026-12-03T20:24:46+00:00,1030026439,belgium/top_division_1,United Basket Woluwe,Bavi Vilvoorde,2026-12-04T20:00:00+00:00,total,162.5,1.83,1.87,1641284187,100.0
+2026-12-03T22:10:50+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,moneyline,,1.74,1.95,1641284168,90.0
+2026-12-03T22:10:50+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,spread,-1.5,1.87,1.82,1641284168,90.0
+2026-12-03T22:10:50+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,total,162.5,1.78,1.9,1641284168,90.0
