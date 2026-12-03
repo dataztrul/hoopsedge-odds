@@ -143,3 +143,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T08:15:25+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,moneyline,,3.45,1.26,1641196318,98.0
 2026-12-03T08:15:25+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,spread,8.5,1.84,1.86,1641196318,98.0
 2026-12-03T08:15:25+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,total,191.5,1.88,1.82,1641196318,98.0
+2026-12-03T08:30:37+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,total,185.5,1.93,1.87,1641139833,94.4
+2026-12-03T08:30:37+00:00,1029600280,denmark/basketligaen,EBAA,Svendborg Rabbits,2026-12-03T17:30:00+00:00,spread,20.5,1.83,1.87,,67.6
+2026-12-03T08:30:37+00:00,1029600280,denmark/basketligaen,EBAA,Svendborg Rabbits,2026-12-03T17:30:00+00:00,total,167.5,1.86,1.84,,67.6
