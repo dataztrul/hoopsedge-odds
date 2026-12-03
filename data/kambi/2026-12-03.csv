@@ -34,3 +34,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T02:11:06+00:00,1029345157,eurocup__w_,Chartres (W),Ružomberok (W),2026-12-03T18:00:00+00:00,moneyline,,1.01,21.0,1641177775,100.0
 2026-12-03T02:11:06+00:00,1029345157,eurocup__w_,Chartres (W),Ružomberok (W),2026-12-03T18:00:00+00:00,spread,-23.5,1.92,1.78,1641177775,100.0
 2026-12-03T02:11:06+00:00,1029345157,eurocup__w_,Chartres (W),Ružomberok (W),2026-12-03T18:00:00+00:00,total,143.5,1.86,1.84,1641177775,100.0
+2026-12-03T02:26:14+00:00,1029286072,eurocup__w_,Elitzur Ramla (W),Universitatea Cluj-Napoca (W),2026-12-03T15:30:00+00:00,spread,-38.5,1.84,1.86,1641177728,100.0
+2026-12-03T02:26:14+00:00,1029286072,eurocup__w_,Elitzur Ramla (W),Universitatea Cluj-Napoca (W),2026-12-03T15:30:00+00:00,total,147.5,1.9,1.81,1641177728,100.0
+2026-12-03T02:26:14+00:00,1029490661,eurocup__w_,ZK Brod na Savi (W),Panathlitikos SF Sykeon (W),2026-12-03T19:00:00+00:00,moneyline,,2.1,1.65,1641196316,98.4
+2026-12-03T02:26:14+00:00,1029490661,eurocup__w_,ZK Brod na Savi (W),Panathlitikos SF Sykeon (W),2026-12-03T19:00:00+00:00,spread,1.5,1.94,1.77,1641196316,98.4
+2026-12-03T02:26:14+00:00,1029490661,eurocup__w_,ZK Brod na Savi (W),Panathlitikos SF Sykeon (W),2026-12-03T19:00:00+00:00,total,142.5,1.84,1.86,1641196316,98.4
+2026-12-03T02:26:14+00:00,1029344135,eurocup__w_,Basket Lattes Montpellier (W),AZS Gorzów (W),2026-12-03T19:00:00+00:00,moneyline,,1.54,2.3,1641197358,100.0
+2026-12-03T02:26:14+00:00,1029344135,eurocup__w_,Basket Lattes Montpellier (W),AZS Gorzów (W),2026-12-03T19:00:00+00:00,spread,-3.5,1.87,1.83,1641197358,100.0
+2026-12-03T02:26:14+00:00,1029344135,eurocup__w_,Basket Lattes Montpellier (W),AZS Gorzów (W),2026-12-03T19:00:00+00:00,total,156.5,1.82,1.88,1641197358,100.0
