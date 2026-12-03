@@ -84,3 +84,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T05:43:40+00:00,1028562731,euroleague,Besiktas,Panathinaikos,2026-12-04T17:00:00+00:00,total,166.5,1.92,1.88,,39.4
 2026-12-03T05:43:40+00:00,1028562746,euroleague,Žalgiris Kaunas,BC Dubai,2026-12-04T18:00:00+00:00,spread,-4.5,1.93,1.87,,42.2
 2026-12-03T05:43:40+00:00,1028562746,euroleague,Žalgiris Kaunas,BC Dubai,2026-12-04T18:00:00+00:00,total,174.5,1.88,1.91,,42.2
+2026-12-03T05:58:50+00:00,1029298352,euroleague,Saski Baskonia,Maccabi Tel Aviv,2026-12-03T20:00:00+00:00,total,175.5,1.9,1.9,1641120666,86.4
+2026-12-03T05:58:50+00:00,1028562746,euroleague,Žalgiris Kaunas,BC Dubai,2026-12-04T18:00:00+00:00,moneyline,,1.5,2.55,,42.2
+2026-12-03T05:58:50+00:00,1028562746,euroleague,Žalgiris Kaunas,BC Dubai,2026-12-04T18:00:00+00:00,total,174.5,1.89,1.91,,42.2
+2026-12-03T05:58:50+00:00,1030002849,eurocup__w_,Helmi Basket HBA (W),Imperial AEL Limassol (W),2026-12-03T16:30:00+00:00,moneyline,,1.11,5.5,1641169612,76.3
+2026-12-03T05:58:50+00:00,1030002849,eurocup__w_,Helmi Basket HBA (W),Imperial AEL Limassol (W),2026-12-03T16:30:00+00:00,spread,-11.5,1.75,1.97,1641169612,76.3
