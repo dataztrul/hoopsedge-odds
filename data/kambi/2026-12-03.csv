@@ -208,3 +208,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T11:23:42+00:00,1028562728,euroleague,Real Madrid Baloncesto,FC Barcelona,2026-12-03T19:45:00+00:00,spread,-9.5,1.96,1.85,1641136050,100.0
 2026-12-03T11:23:42+00:00,1028562728,euroleague,Real Madrid Baloncesto,FC Barcelona,2026-12-03T19:45:00+00:00,total,182.5,1.89,1.91,1641136050,100.0
 2026-12-03T11:33:51+00:00,1029298352,euroleague,Saski Baskonia,Maccabi Tel Aviv,2026-12-03T20:00:00+00:00,total,175.5,1.9,1.9,1641120666,86.4
+2026-12-03T11:44:01+00:00,1029875883,brazil/nbb,Minas Tênis Clube,Cruzeiro Basquete,2026-12-03T22:30:00+00:00,spread,-13.5,1.9,1.8,,37.0
+2026-12-03T11:44:01+00:00,1029875883,brazil/nbb,Minas Tênis Clube,Cruzeiro Basquete,2026-12-03T22:30:00+00:00,total,156.5,1.75,1.96,,37.0
+2026-12-03T11:44:01+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,moneyline,,2.65,1.42,1641196318,98.0
+2026-12-03T11:44:01+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,spread,4.5,1.94,1.77,1641196318,98.0
+2026-12-03T11:44:01+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,total,191.5,1.89,1.81,1641196318,98.0
