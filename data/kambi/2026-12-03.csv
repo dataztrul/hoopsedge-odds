@@ -356,3 +356,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T18:46:42+00:00,1029490661,eurocup__w_,ZK Brod na Savi (W),Panathlitikos SF Sykeon (W),2026-12-03T19:00:00+00:00,spread,2.5,2.1,1.65,1641196316,98.4
 2026-12-03T18:46:42+00:00,1029490661,eurocup__w_,ZK Brod na Savi (W),Panathlitikos SF Sykeon (W),2026-12-03T19:00:00+00:00,total,142.5,1.75,1.97,1641196316,98.4
 2026-12-03T18:46:42+00:00,1029344135,eurocup__w_,Basket Lattes Montpellier (W),AZS Gorzów (W),2026-12-03T19:00:00+00:00,total,157.5,1.91,1.79,1641197358,100.0
+2026-12-03T18:51:52+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,moneyline,,2.16,1.7,1641139833,94.4
+2026-12-03T18:51:52+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,total,188.5,1.91,1.89,1641139833,94.4
+2026-12-03T18:51:52+00:00,1029979703,iceland/urvalsdeild,Armann,Sindri,2026-12-03T19:15:00+00:00,moneyline,,2.5,1.46,1641196317,100.0
+2026-12-03T18:51:52+00:00,1029979703,iceland/urvalsdeild,Armann,Sindri,2026-12-03T19:15:00+00:00,spread,6.5,1.65,2.1,1641196317,100.0
