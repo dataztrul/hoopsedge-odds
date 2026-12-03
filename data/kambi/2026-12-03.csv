@@ -220,3 +220,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T12:04:23+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,moneyline,,4.0,1.2,1641196318,98.0
 2026-12-03T12:04:23+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,spread,9.5,1.89,1.81,1641196318,98.0
 2026-12-03T12:04:23+00:00,1029979704,iceland/urvalsdeild,UMFN Njardvik,Alftanes,2026-12-03T19:15:00+00:00,total,191.5,1.89,1.82,1641196318,98.0
+2026-12-03T12:34:52+00:00,1028927825,aba_league,Basketclubs Vienna,Studentski Centar,2026-12-04T19:30:00+00:00,moneyline,,1.5,2.4,,45.0
+2026-12-03T12:34:52+00:00,1028927825,aba_league,Basketclubs Vienna,Studentski Centar,2026-12-04T19:30:00+00:00,spread,-3.5,1.82,1.88,,45.0
+2026-12-03T12:34:52+00:00,1028927825,aba_league,Basketclubs Vienna,Studentski Centar,2026-12-04T19:30:00+00:00,total,165.5,1.9,1.81,,45.0
+2026-12-03T12:34:52+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,moneyline,,1.75,1.94,1641284168,90.0
+2026-12-03T12:34:52+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,spread,-1.5,1.87,1.81,1641284168,90.0
+2026-12-03T12:34:52+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,total,161.5,1.81,1.87,1641284168,90.0
