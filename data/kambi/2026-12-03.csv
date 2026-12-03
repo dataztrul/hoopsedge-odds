@@ -146,3 +146,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T08:30:37+00:00,1028562725,euroleague,FC Bayern München,Paris Basket,2026-12-03T19:00:00+00:00,total,185.5,1.93,1.87,1641139833,94.4
 2026-12-03T08:30:37+00:00,1029600280,denmark/basketligaen,EBAA,Svendborg Rabbits,2026-12-03T17:30:00+00:00,spread,20.5,1.83,1.87,,67.6
 2026-12-03T08:30:37+00:00,1029600280,denmark/basketligaen,EBAA,Svendborg Rabbits,2026-12-03T17:30:00+00:00,total,167.5,1.86,1.84,,67.6
+2026-12-03T08:45:48+00:00,1029298352,euroleague,Saski Baskonia,Maccabi Tel Aviv,2026-12-03T20:00:00+00:00,moneyline,,1.94,1.86,1641120666,86.4
+2026-12-03T08:45:48+00:00,1029298352,euroleague,Saski Baskonia,Maccabi Tel Aviv,2026-12-03T20:00:00+00:00,spread,0.5,1.94,1.86,1641120666,86.4
+2026-12-03T08:45:48+00:00,1029298352,euroleague,Saski Baskonia,Maccabi Tel Aviv,2026-12-03T20:00:00+00:00,total,175.5,1.9,1.9,1641120666,86.4
+2026-12-03T08:45:48+00:00,1030002849,eurocup__w_,Helmi Basket HBA (W),Imperial AEL Limassol (W),2026-12-03T16:30:00+00:00,moneyline,,1.09,6.25,1641169612,76.3
+2026-12-03T08:45:48+00:00,1030002849,eurocup__w_,Helmi Basket HBA (W),Imperial AEL Limassol (W),2026-12-03T16:30:00+00:00,spread,-11.5,1.62,2.15,1641169612,76.3
