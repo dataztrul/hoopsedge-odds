@@ -134,3 +134,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-03T07:14:41+00:00,1028312659,finland/korisliiga,Kouvot,Helsinki Seagulls,2026-12-04T16:30:00+00:00,total,176.5,1.88,1.82,1641228499,100.0
 2026-12-03T07:29:53+00:00,1029298352,euroleague,Saski Baskonia,Maccabi Tel Aviv,2026-12-03T20:00:00+00:00,moneyline,,1.93,1.87,1641120666,86.4
 2026-12-03T07:29:53+00:00,1029298352,euroleague,Saski Baskonia,Maccabi Tel Aviv,2026-12-03T20:00:00+00:00,spread,0.5,1.93,1.87,1641120666,86.4
+2026-12-03T07:45:04+00:00,1028130369,bnxt_league,Circus Brussels,Donar Groningen,2026-12-04T19:30:00+00:00,moneyline,,1.19,4.0,1641268496,100.0
+2026-12-03T07:45:04+00:00,1028130369,bnxt_league,Circus Brussels,Donar Groningen,2026-12-04T19:30:00+00:00,spread,-9.5,1.88,1.8,1641268496,100.0
+2026-12-03T07:45:04+00:00,1028130369,bnxt_league,Circus Brussels,Donar Groningen,2026-12-04T19:30:00+00:00,total,157.5,1.86,1.82,1641268496,100.0
+2026-12-03T07:45:04+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,moneyline,,2.08,1.65,1641284168,90.0
+2026-12-03T07:45:04+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,spread,2.5,1.8,1.88,1641284168,90.0
+2026-12-03T07:45:04+00:00,1028130388,bnxt_league,CB Liege,ZZ Leiden,2026-12-04T19:30:00+00:00,total,162.5,1.88,1.8,1641284168,90.0
