@@ -427,3 +427,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-04T21:54:13+00:00,1028697301,spain/leb_oro,CB Zamora,Dreamland Gran Canaria,2026-12-05T16:00:00+00:00,moneyline,,5.1,1.11,1641350322,100.0
 2026-12-04T21:54:13+00:00,1028697301,spain/leb_oro,CB Zamora,Dreamland Gran Canaria,2026-12-05T16:00:00+00:00,spread,11.5,1.86,1.79,1641350322,100.0
 2026-12-04T21:54:13+00:00,1028697301,spain/leb_oro,CB Zamora,Dreamland Gran Canaria,2026-12-05T16:00:00+00:00,total,164.5,1.62,2.08,1641350322,100.0
+2026-12-04T22:09:49+00:00,1029396620,turkey/tbl,TED Ankara Kolejliler,Konya Buyuksehir Belediye Spor Kulubu,2026-12-05T12:00:00+00:00,moneyline,,2.02,1.7,1641462827,83.3
+2026-12-04T22:09:49+00:00,1029396620,turkey/tbl,TED Ankara Kolejliler,Konya Buyuksehir Belediye Spor Kulubu,2026-12-05T12:00:00+00:00,spread,1.5,1.88,1.82,1641462827,83.3
+2026-12-04T22:09:49+00:00,1029396620,turkey/tbl,TED Ankara Kolejliler,Konya Buyuksehir Belediye Spor Kulubu,2026-12-05T12:00:00+00:00,total,162.5,1.82,1.88,1641462827,83.3
