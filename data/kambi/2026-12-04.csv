@@ -275,3 +275,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-04T17:33:01+00:00,1029082823,israel/super_league,Ironi Ness Ziona,Hapoel Tel Aviv,2026-12-05T17:15:00+00:00,moneyline,,2.9,1.35,1641369508,100.0
 2026-12-04T17:33:01+00:00,1029082823,israel/super_league,Ironi Ness Ziona,Hapoel Tel Aviv,2026-12-05T17:15:00+00:00,spread,5.5,1.91,1.79,1641369508,100.0
 2026-12-04T17:33:01+00:00,1029082823,israel/super_league,Ironi Ness Ziona,Hapoel Tel Aviv,2026-12-05T17:15:00+00:00,total,162.5,1.83,1.87,1641369508,100.0
+2026-12-04T17:38:15+00:00,1028902610,bulgaria/nbl,BC Beroe Stara Zagora,Cherno More Ticha,2026-12-05T17:00:00+00:00,moneyline,,2.3,1.54,1641358174,82.5
+2026-12-04T17:38:15+00:00,1028902610,bulgaria/nbl,BC Beroe Stara Zagora,Cherno More Ticha,2026-12-05T17:00:00+00:00,spread,3.5,1.85,1.85,1641358174,82.5
+2026-12-04T17:38:15+00:00,1028902610,bulgaria/nbl,BC Beroe Stara Zagora,Cherno More Ticha,2026-12-05T17:00:00+00:00,total,168.5,1.88,1.82,1641358174,82.5
