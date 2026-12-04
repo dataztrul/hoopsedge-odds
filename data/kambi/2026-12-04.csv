@@ -399,3 +399,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-04T19:28:30+00:00,1028803899,united_kingdom/super_league_basketball,Leicester Riders,Sheffield Sharks,2026-12-04T19:32:00+00:00,spread,2.5,1.91,1.79,1641284172,100.0
 2026-12-04T19:44:12+00:00,1028697303,spain/leb_oro,CB Tizona,CD Estela,2026-12-04T19:49:00+00:00,moneyline,,2.38,1.48,1641268505,100.0
 2026-12-04T19:44:12+00:00,1028697303,spain/leb_oro,CB Tizona,CD Estela,2026-12-04T19:49:00+00:00,spread,3.5,1.87,1.78,1641268505,100.0
+2026-12-04T19:49:25+00:00,1030026439,belgium/top_division_1,United Basket Woluwe,Bavi Vilvoorde,2026-12-04T20:00:00+00:00,moneyline,,1.43,2.6,1641284187,100.0
+2026-12-04T19:49:25+00:00,1030026439,belgium/top_division_1,United Basket Woluwe,Bavi Vilvoorde,2026-12-04T20:00:00+00:00,spread,-2.5,1.58,2.2,1641284187,100.0
+2026-12-04T19:49:25+00:00,1028635534,italy/serie_a2,Nouva Pallacanestro Vigevano,Cividale,2026-12-06T17:00:00+00:00,moneyline,,2.1,1.6,1641502079,86.4
+2026-12-04T19:49:25+00:00,1028635534,italy/serie_a2,Nouva Pallacanestro Vigevano,Cividale,2026-12-06T17:00:00+00:00,spread,2.5,1.8,1.84,1641502079,86.4
+2026-12-04T19:49:25+00:00,1028635534,italy/serie_a2,Nouva Pallacanestro Vigevano,Cividale,2026-12-06T17:00:00+00:00,total,151.5,1.83,1.81,1641502079,86.4
+2026-12-04T19:49:25+00:00,1028726953,lithuania/lkl,BC Juventus,BC Lietkabelis,2026-12-05T17:10:00+00:00,moneyline,,1.54,2.3,1641364777,100.0
+2026-12-04T19:49:25+00:00,1028726953,lithuania/lkl,BC Juventus,BC Lietkabelis,2026-12-05T17:10:00+00:00,spread,-2.5,1.74,1.97,1641364777,100.0
+2026-12-04T19:49:25+00:00,1028660315,turkey/super_league,Aliaga Petkim Spor,Bahcesehir Koleji,2026-12-05T12:30:00+00:00,total,169.5,1.76,1.95,1641323733,100.0
