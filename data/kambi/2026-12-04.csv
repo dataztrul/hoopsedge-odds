@@ -182,3 +182,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-04T12:15:31+00:00,1028927831,aba_league,KD Ilirija,Partizan Belgrade,2026-12-05T19:00:00+00:00,moneyline,,5.4,1.12,1641369546,100.0
 2026-12-04T12:15:31+00:00,1028927831,aba_league,KD Ilirija,Partizan Belgrade,2026-12-05T19:00:00+00:00,spread,11.5,1.88,1.82,1641369546,100.0
 2026-12-04T12:15:31+00:00,1028927831,aba_league,KD Ilirija,Partizan Belgrade,2026-12-05T19:00:00+00:00,total,160.5,1.87,1.84,1641369546,100.0
+2026-12-04T12:25:42+00:00,1028475163,france/elite_2,Denain,Hyères-Toulon,2026-12-04T19:00:00+00:00,moneyline,,1.38,2.65,1641254854,100.0
+2026-12-04T12:25:42+00:00,1028475163,france/elite_2,Denain,Hyères-Toulon,2026-12-04T19:00:00+00:00,spread,-6.5,2.02,1.66,1641254854,100.0
