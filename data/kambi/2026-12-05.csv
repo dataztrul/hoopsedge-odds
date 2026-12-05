@@ -19,3 +19,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T02:29:37+00:00,1028646388,germany/bbl,Syntainics MBC,Alba Berlin,2026-12-06T14:00:00+00:00,moneyline,,2.48,1.48,,41.5
 2026-12-05T02:29:37+00:00,1028646388,germany/bbl,Syntainics MBC,Alba Berlin,2026-12-06T14:00:00+00:00,spread,4.5,1.82,1.88,,41.5
 2026-12-05T02:29:37+00:00,1028646388,germany/bbl,Syntainics MBC,Alba Berlin,2026-12-06T14:00:00+00:00,total,168.5,1.85,1.85,,41.5
+2026-12-05T02:44:51+00:00,1028646384,germany/bbl,Phoenix Hagen,Science City Jena,2026-12-06T14:00:00+00:00,moneyline,,1.49,2.45,,40.3
+2026-12-05T02:44:51+00:00,1028646384,germany/bbl,Phoenix Hagen,Science City Jena,2026-12-06T14:00:00+00:00,spread,-4.5,1.91,1.79,,40.3
+2026-12-05T02:44:51+00:00,1028646384,germany/bbl,Phoenix Hagen,Science City Jena,2026-12-06T14:00:00+00:00,total,169.5,1.88,1.82,,40.3
