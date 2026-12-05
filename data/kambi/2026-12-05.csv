@@ -1,0 +1,4 @@
+ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_score
+2026-12-05T00:27:46+00:00,1029932667,uruguay/liga_uruguaya,Larrañaga,Peñarol,2026-12-05T00:30:00+00:00,moneyline,,5.2,1.13,,33.5
+2026-12-05T00:27:46+00:00,1029932667,uruguay/liga_uruguaya,Larrañaga,Peñarol,2026-12-05T00:30:00+00:00,spread,11.5,1.85,1.85,,33.5
+2026-12-05T00:27:46+00:00,1029932667,uruguay/liga_uruguaya,Larrañaga,Peñarol,2026-12-05T00:30:00+00:00,total,167.5,1.85,1.85,,33.5
