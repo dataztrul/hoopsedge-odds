@@ -454,3 +454,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T15:47:59+00:00,1028697301,spain/leb_oro,CB Zamora,Dreamland Gran Canaria,2026-12-05T16:00:00+00:00,total,167.5,1.75,1.89,1641350322,100.0
 2026-12-05T15:53:14+00:00,1027960375,sweden/basketligan,Uppsala Basket,Södertälje Kings,2026-12-05T16:04:00+00:00,spread,8.5,1.81,1.89,1641350318,91.7
 2026-12-05T15:53:14+00:00,1027960375,sweden/basketligan,Uppsala Basket,Södertälje Kings,2026-12-05T16:04:00+00:00,total,158.5,1.84,1.86,1641350318,91.7
+2026-12-05T15:58:30+00:00,1028902628,bulgaria/nbl,Minyor 2015,Spartak-Pleven,2026-12-05T16:02:00+00:00,total,177.5,1.95,1.76,1641350315,100.0
+2026-12-05T15:58:30+00:00,1028312570,finland/korisliiga,Korihait,Lahti Basketball,2026-12-05T16:02:00+00:00,total,175.5,2.04,1.68,1641358118,100.0
