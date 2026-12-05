@@ -13,3 +13,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T02:14:24+00:00,1028130353,bnxt_league,New Heroes Den Bosch,Hubo Limburg United,2026-12-06T14:00:00+00:00,spread,6.5,1.8,1.88,1641396107,100.0
 2026-12-05T02:14:24+00:00,1028130353,bnxt_league,New Heroes Den Bosch,Hubo Limburg United,2026-12-06T14:00:00+00:00,total,166.5,1.84,1.84,1641396107,100.0
 2026-12-05T02:14:24+00:00,1028992844,france/elite,Limoges CSP,Cholet,2026-12-05T18:00:00+00:00,total,168.5,1.83,1.87,1641369527,100.0
+2026-12-05T02:29:37+00:00,1028646383,germany/bbl,EWE Baskets Oldenburg,Gladiators Trier,2026-12-06T14:00:00+00:00,moneyline,,2.85,1.37,,44.3
+2026-12-05T02:29:37+00:00,1028646383,germany/bbl,EWE Baskets Oldenburg,Gladiators Trier,2026-12-06T14:00:00+00:00,spread,6.5,1.78,1.93,,44.3
+2026-12-05T02:29:37+00:00,1028646383,germany/bbl,EWE Baskets Oldenburg,Gladiators Trier,2026-12-06T14:00:00+00:00,total,171.5,1.91,1.8,,44.3
+2026-12-05T02:29:37+00:00,1028646388,germany/bbl,Syntainics MBC,Alba Berlin,2026-12-06T14:00:00+00:00,moneyline,,2.48,1.48,,41.5
+2026-12-05T02:29:37+00:00,1028646388,germany/bbl,Syntainics MBC,Alba Berlin,2026-12-06T14:00:00+00:00,spread,4.5,1.82,1.88,,41.5
+2026-12-05T02:29:37+00:00,1028646388,germany/bbl,Syntainics MBC,Alba Berlin,2026-12-06T14:00:00+00:00,total,168.5,1.85,1.85,,41.5
