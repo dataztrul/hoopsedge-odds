@@ -328,3 +328,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T13:03:57+00:00,1029153093,greece/gbl,PAOK Thessaloniki BC,ASP Promitheas,2026-12-05T14:00:00+00:00,total,166.5,1.9,1.81,1641331811,91.9
 2026-12-05T13:09:15+00:00,1028646501,germany/bbl,BV Chemnitz 99,Rostock Seawolves,2026-12-05T15:00:00+00:00,moneyline,,1.58,2.2,1641344083,100.0
 2026-12-05T13:09:15+00:00,1028646501,germany/bbl,BV Chemnitz 99,Rostock Seawolves,2026-12-05T15:00:00+00:00,spread,-2.5,1.8,1.91,1641344083,100.0
+2026-12-05T13:19:49+00:00,1029396612,turkey/tbl,Cedi Osman Basketbol,Demir İnşaat Büyükçekmece,2026-12-05T13:30:00+00:00,spread,3.5,1.89,1.82,1641331792,78.2
+2026-12-05T13:19:49+00:00,1029396612,turkey/tbl,Cedi Osman Basketbol,Demir İnşaat Büyükçekmece,2026-12-05T13:30:00+00:00,total,156.5,1.86,1.84,1641331792,78.2
