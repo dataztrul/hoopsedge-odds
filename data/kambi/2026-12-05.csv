@@ -297,3 +297,19 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T12:00:31+00:00,1029153104,greece/gbl,AEK B.C.,Kolossos Rhodes,2026-12-05T15:00:00+00:00,moneyline,,1.62,2.23,1641346606,80.0
 2026-12-05T12:00:31+00:00,1029153104,greece/gbl,AEK B.C.,Kolossos Rhodes,2026-12-05T15:00:00+00:00,spread,-2.5,1.82,1.86,1641346606,80.0
 2026-12-05T12:00:31+00:00,1029396620,turkey/tbl,TED Ankara Kolejliler,Konya Buyuksehir Belediye Spor Kulubu,2026-12-05T12:06:00+00:00,total,162.5,1.82,1.88,1641462827,83.3
+2026-12-05T12:05:47+00:00,1028635007,italy/lega_a,Milano,Givova Scafati,2026-12-06T16:30:00+00:00,moneyline,,1.06,8.0,1641402047,100.0
+2026-12-05T12:05:47+00:00,1028635007,italy/lega_a,Milano,Givova Scafati,2026-12-06T16:30:00+00:00,spread,-15.5,1.85,1.91,1641402047,100.0
+2026-12-05T12:05:47+00:00,1028635007,italy/lega_a,Milano,Givova Scafati,2026-12-06T16:30:00+00:00,total,168.5,1.88,1.82,1641402047,100.0
+2026-12-05T12:05:47+00:00,1028750465,spain/liga_acb,Club Basquet Girona 2014,FC Barcelona,2026-12-06T11:00:00+00:00,moneyline,,3.8,1.25,1641388594,100.0
+2026-12-05T12:05:47+00:00,1028750465,spain/liga_acb,Club Basquet Girona 2014,FC Barcelona,2026-12-06T11:00:00+00:00,spread,8.5,1.91,1.85,1641388594,100.0
+2026-12-05T12:05:47+00:00,1028750465,spain/liga_acb,Club Basquet Girona 2014,FC Barcelona,2026-12-06T11:00:00+00:00,total,181.5,1.84,1.86,1641388594,100.0
+2026-12-05T12:05:47+00:00,1028750483,spain/liga_acb,BAXI Manresa,Leyma Coruña,2026-12-06T11:00:00+00:00,moneyline,,1.47,2.6,1641392621,86.8
+2026-12-05T12:05:47+00:00,1028750483,spain/liga_acb,BAXI Manresa,Leyma Coruña,2026-12-06T11:00:00+00:00,spread,-4.5,1.85,1.91,1641392621,86.8
+2026-12-05T12:05:47+00:00,1028750483,spain/liga_acb,BAXI Manresa,Leyma Coruña,2026-12-06T11:00:00+00:00,total,190.5,1.87,1.83,1641392621,86.8
+2026-12-05T12:05:47+00:00,1028750471,spain/liga_acb,Real Madrid Baloncesto,MoraBanc Andorra,2026-12-06T11:30:00+00:00,moneyline,,1.05,8.5,1641388423,100.0
+2026-12-05T12:05:47+00:00,1028750471,spain/liga_acb,Real Madrid Baloncesto,MoraBanc Andorra,2026-12-06T11:30:00+00:00,spread,-17.5,1.88,1.88,1641388423,100.0
+2026-12-05T12:05:47+00:00,1028750471,spain/liga_acb,Real Madrid Baloncesto,MoraBanc Andorra,2026-12-06T11:30:00+00:00,total,185.5,1.87,1.83,1641388423,100.0
+2026-12-05T12:05:47+00:00,1028750469,spain/liga_acb,San Pablo Burgos,Joventut Badalona,2026-12-06T16:00:00+00:00,moneyline,,2.48,1.52,1641403900,100.0
+2026-12-05T12:05:47+00:00,1028750469,spain/liga_acb,San Pablo Burgos,Joventut Badalona,2026-12-06T16:00:00+00:00,spread,4.5,1.83,1.94,1641403900,100.0
+2026-12-05T12:05:47+00:00,1028750469,spain/liga_acb,San Pablo Burgos,Joventut Badalona,2026-12-06T16:00:00+00:00,total,178.5,1.94,1.77,1641403900,100.0
+2026-12-05T12:05:47+00:00,1028660313,turkey/super_league,Tofaş,Galatasaray S.K.,2026-12-05T17:30:00+00:00,total,171.5,1.93,1.77,1641364782,100.0
