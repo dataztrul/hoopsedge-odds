@@ -263,3 +263,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T11:39:23+00:00,1028992835,france/elite,EB Pau-Lacq-Orthez,Paris Basket,2026-12-06T18:00:00+00:00,moneyline,,4.5,1.19,,42.0
 2026-12-05T11:39:23+00:00,1028992835,france/elite,EB Pau-Lacq-Orthez,Paris Basket,2026-12-06T18:00:00+00:00,spread,10.5,1.85,1.9,,42.0
 2026-12-05T11:39:23+00:00,1028992835,france/elite,EB Pau-Lacq-Orthez,Paris Basket,2026-12-06T18:00:00+00:00,total,178.5,1.75,1.96,,42.0
+2026-12-05T11:44:40+00:00,1028646388,germany/bbl,Syntainics MBC,Alba Berlin,2026-12-06T14:00:00+00:00,total,168.5,1.75,1.96,,42.1
+2026-12-05T11:44:40+00:00,1028646384,germany/bbl,Phoenix Hagen,Science City Jena,2026-12-06T14:00:00+00:00,total,169.5,1.77,1.94,,46.4
