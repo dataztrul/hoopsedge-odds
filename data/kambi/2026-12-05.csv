@@ -2,3 +2,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T00:27:46+00:00,1029932667,uruguay/liga_uruguaya,Larrañaga,Peñarol,2026-12-05T00:30:00+00:00,moneyline,,5.2,1.13,,33.5
 2026-12-05T00:27:46+00:00,1029932667,uruguay/liga_uruguaya,Larrañaga,Peñarol,2026-12-05T00:30:00+00:00,spread,11.5,1.85,1.85,,33.5
 2026-12-05T00:27:46+00:00,1029932667,uruguay/liga_uruguaya,Larrañaga,Peñarol,2026-12-05T00:30:00+00:00,total,167.5,1.85,1.85,,33.5
+2026-12-05T00:43:00+00:00,1029153115,greece/gbl,AO Mykonos BC,Panathinaikos,2026-12-06T12:00:00+00:00,moneyline,,9.0,1.05,1641392644,100.0
+2026-12-05T00:43:00+00:00,1029153115,greece/gbl,AO Mykonos BC,Panathinaikos,2026-12-06T12:00:00+00:00,spread,17.5,1.79,1.9,1641392644,100.0
+2026-12-05T00:43:00+00:00,1029153115,greece/gbl,AO Mykonos BC,Panathinaikos,2026-12-06T12:00:00+00:00,total,162.5,1.81,1.89,1641392644,100.0
