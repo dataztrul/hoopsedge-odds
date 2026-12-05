@@ -484,3 +484,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T16:35:17+00:00,1028992863,france/elite,Boulazac,Nancy SLUC,2026-12-05T17:30:00+00:00,spread,-1.5,1.95,1.82,1641366471,100.0
 2026-12-05T16:35:17+00:00,1030001690,germany/pro_a,Kirchheim Knights,RheinStars Köln,2026-12-05T17:00:00+00:00,moneyline,,1.05,8.0,1641624656,98.4
 2026-12-05T16:35:17+00:00,1030001690,germany/pro_a,Kirchheim Knights,RheinStars Köln,2026-12-05T17:00:00+00:00,spread,-16.5,1.84,1.86,1641624656,98.4
+2026-12-05T16:40:32+00:00,1028927674,aba_league,Široki WWin,FMP Beograd,2026-12-05T17:00:00+00:00,moneyline,,1.68,2.05,1641358164,100.0
+2026-12-05T16:40:32+00:00,1028927674,aba_league,Široki WWin,FMP Beograd,2026-12-05T17:00:00+00:00,spread,-1.5,1.81,1.89,1641358164,100.0
+2026-12-05T16:40:32+00:00,1028992841,france/elite,Saint-Quentin,Nanterre,2026-12-05T17:00:00+00:00,moneyline,,3.05,1.36,1641358158,100.0
+2026-12-05T16:40:32+00:00,1028992841,france/elite,Saint-Quentin,Nanterre,2026-12-05T17:00:00+00:00,spread,6.5,1.85,1.91,1641358158,100.0
