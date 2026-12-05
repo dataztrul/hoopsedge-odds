@@ -606,3 +606,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-05T18:51:57+00:00,1030001686,germany/pro_a,Crailsheim Merlins,BG Göttingen,2026-12-05T19:00:00+00:00,total,157.5,1.76,1.95,1641374510,100.0
 2026-12-05T18:57:14+00:00,1028927831,aba_league,KD Ilirija,Partizan Belgrade,2026-12-05T19:02:00+00:00,moneyline,,6.1,1.09,1641369546,100.0
 2026-12-05T18:57:14+00:00,1028927831,aba_league,KD Ilirija,Partizan Belgrade,2026-12-05T19:02:00+00:00,spread,12.5,1.91,1.8,1641369546,100.0
+2026-12-05T19:02:29+00:00,1028130378,bnxt_league,Mons-Hainaut,BC Oostende,2026-12-05T19:30:00+00:00,spread,17.5,1.86,1.82,1641369558,100.0
+2026-12-05T19:02:29+00:00,1028130378,bnxt_league,Mons-Hainaut,BC Oostende,2026-12-05T19:30:00+00:00,total,155.5,1.83,1.85,1641369558,100.0
