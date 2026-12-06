@@ -211,3 +211,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-06T14:36:49+00:00,1028726955,lithuania/lkl,Žalgiris Kaunas,BC Rytas Vilnius,2026-12-06T14:50:00+00:00,moneyline,,1.11,5.5,1641401963,100.0
 2026-12-06T14:36:49+00:00,1028726955,lithuania/lkl,Žalgiris Kaunas,BC Rytas Vilnius,2026-12-06T14:50:00+00:00,spread,-12.5,1.82,1.89,1641401963,100.0
 2026-12-06T14:36:49+00:00,1028726955,lithuania/lkl,Žalgiris Kaunas,BC Rytas Vilnius,2026-12-06T14:50:00+00:00,total,175.5,1.83,1.87,1641401963,100.0
+2026-12-06T14:42:03+00:00,1028660309,turkey/super_league,Manisa Buyuksehir Belediye,Cayirova Belediyesi,2026-12-06T15:00:00+00:00,moneyline,,1.78,1.93,,56.2
+2026-12-06T14:42:03+00:00,1028660309,turkey/super_league,Manisa Buyuksehir Belediye,Cayirova Belediyesi,2026-12-06T15:00:00+00:00,spread,0.5,1.78,1.93,,56.2
