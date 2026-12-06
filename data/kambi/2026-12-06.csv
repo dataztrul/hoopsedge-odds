@@ -341,3 +341,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-06T18:56:31+00:00,1028927823,aba_league,KK Bosna,Universitatea Cluj-Napoca,2026-12-06T19:00:00+00:00,total,174.5,1.87,1.84,1641408490,100.0
 2026-12-06T18:56:31+00:00,1030124781,germany/bbl,Ulm Basketball,Bamberg Baskets,2026-12-07T19:00:00+00:00,moneyline,,1.5,2.4,1641440958,89.3
 2026-12-06T18:56:31+00:00,1030124781,germany/bbl,Ulm Basketball,Bamberg Baskets,2026-12-07T19:00:00+00:00,spread,-3.5,1.81,1.89,1641440958,89.3
+2026-12-06T21:23:43+00:00,1029082684,israel/super_league,Hapoel Eilat B.C,Hapoel Tel Aviv,2026-12-07T16:30:00+00:00,moneyline,,4.2,1.18,1641429363,100.0
+2026-12-06T21:23:43+00:00,1029082684,israel/super_league,Hapoel Eilat B.C,Hapoel Tel Aviv,2026-12-07T16:30:00+00:00,spread,10.5,1.81,1.9,1641429363,100.0
+2026-12-06T21:23:43+00:00,1029082684,israel/super_league,Hapoel Eilat B.C,Hapoel Tel Aviv,2026-12-07T16:30:00+00:00,total,168.5,1.84,1.86,1641429363,100.0
+2026-12-06T21:23:43+00:00,1029082821,israel/super_league,Maccabi Ashdod,Maccabi Tel Aviv,2026-12-07T18:55:00+00:00,moneyline,,4.8,1.14,1641438270,100.0
+2026-12-06T21:23:43+00:00,1029082821,israel/super_league,Maccabi Ashdod,Maccabi Tel Aviv,2026-12-07T18:55:00+00:00,spread,11.5,1.83,1.87,1641438270,100.0
+2026-12-06T21:23:43+00:00,1029082821,israel/super_league,Maccabi Ashdod,Maccabi Tel Aviv,2026-12-07T18:55:00+00:00,total,166.5,1.72,2.0,1641438270,100.0
