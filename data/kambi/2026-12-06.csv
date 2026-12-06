@@ -22,3 +22,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-06T06:27:18+00:00,1028927818,aba_league,Zadar,Mega Bemax,2026-12-07T18:00:00+00:00,total,166.5,1.81,1.89,1641442210,84.8
 2026-12-06T06:37:30+00:00,1028927818,aba_league,Zadar,Mega Bemax,2026-12-07T18:00:00+00:00,moneyline,,1.33,3.05,1641442210,84.8
 2026-12-06T06:37:30+00:00,1028927818,aba_league,Zadar,Mega Bemax,2026-12-07T18:00:00+00:00,spread,-5.5,1.75,1.97,1641442210,84.8
+2026-12-06T06:47:41+00:00,1028130353,bnxt_league,New Heroes Den Bosch,Hubo Limburg United,2026-12-06T14:00:00+00:00,total,171.5,1.72,1.98,1641396107,100.0
+2026-12-06T06:47:41+00:00,1029396611,turkey/tbl,Darüşşafaka,Gaziantep Basketbol,2026-12-06T13:30:00+00:00,moneyline,,4.3,1.18,1641395960,100.0
+2026-12-06T06:47:41+00:00,1029396611,turkey/tbl,Darüşşafaka,Gaziantep Basketbol,2026-12-06T13:30:00+00:00,spread,9.5,1.91,1.8,1641395960,100.0
+2026-12-06T06:47:41+00:00,1029396611,turkey/tbl,Darüşşafaka,Gaziantep Basketbol,2026-12-06T13:30:00+00:00,total,155.5,1.76,1.95,1641395960,100.0
