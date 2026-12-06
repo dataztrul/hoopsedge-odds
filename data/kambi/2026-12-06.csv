@@ -221,3 +221,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-06T14:52:31+00:00,1028660309,turkey/super_league,Manisa Buyuksehir Belediye,Cayirova Belediyesi,2026-12-06T15:00:00+00:00,moneyline,,1.77,1.94,,56.2
 2026-12-06T14:52:31+00:00,1028660309,turkey/super_league,Manisa Buyuksehir Belediye,Cayirova Belediyesi,2026-12-06T15:00:00+00:00,spread,-1.5,1.89,1.81,,56.2
 2026-12-06T14:52:31+00:00,1028660309,turkey/super_league,Manisa Buyuksehir Belediye,Cayirova Belediyesi,2026-12-06T15:00:00+00:00,total,172.5,1.88,1.82,,56.2
+2026-12-06T15:02:57+00:00,1028646381,germany/bbl,Basketball Löwen Braunschweig,Skyliners Frankfurt,2026-12-06T15:30:00+00:00,moneyline,,2.75,1.38,1641402003,100.0
+2026-12-06T15:02:57+00:00,1028646381,germany/bbl,Basketball Löwen Braunschweig,Skyliners Frankfurt,2026-12-06T15:30:00+00:00,spread,3.5,2.15,1.62,1641402003,100.0
+2026-12-06T15:02:57+00:00,1029153125,greece/gbl,Doxa Lefkadas,Olympiacos BC,2026-12-06T15:30:00+00:00,moneyline,,8.0,1.06,1641403874,95.0
+2026-12-06T15:02:57+00:00,1029153125,greece/gbl,Doxa Lefkadas,Olympiacos BC,2026-12-06T15:30:00+00:00,spread,17.5,1.64,2.1,1641403874,95.0
+2026-12-06T15:02:57+00:00,1029153125,greece/gbl,Doxa Lefkadas,Olympiacos BC,2026-12-06T15:30:00+00:00,total,162.5,1.89,1.81,1641403874,95.0
+2026-12-06T15:02:57+00:00,1029288183,united_kingdom/super_league_basketball,Cheshire Phoenix,Liverpool,2026-12-06T17:30:00+00:00,total,179.5,1.66,2.08,1641403947,100.0
