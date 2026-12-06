@@ -315,3 +315,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-06T17:13:15+00:00,1029288183,united_kingdom/super_league_basketball,Cheshire Phoenix,Liverpool,2026-12-06T17:30:00+00:00,total,182.5,1.89,1.81,1641403947,100.0
 2026-12-06T17:18:24+00:00,1028697302,spain/leb_oro,Movistar Estudiantes,CDE Albacete Basket,2026-12-06T17:30:00+00:00,spread,-17.5,1.77,1.87,1641403950,100.0
 2026-12-06T17:33:53+00:00,1029082824,israel/super_league,Bnei Herzliya,Hapoel Jerusalem,2026-12-06T18:15:00+00:00,total,166.5,1.98,1.73,1641408481,100.0
+2026-12-06T17:44:09+00:00,1028927821,aba_league,KK Spartak Subotica,BC Dubai,2026-12-06T18:00:00+00:00,spread,8.5,1.8,1.9,1641409739,100.0
+2026-12-06T17:44:09+00:00,1028927821,aba_league,KK Spartak Subotica,BC Dubai,2026-12-06T18:00:00+00:00,total,165.5,1.86,1.84,1641409739,100.0
+2026-12-06T17:44:09+00:00,1028635247,italy/lega_a,APU Old Wild West Udine,Allianz Trieste,2026-12-06T18:00:00+00:00,moneyline,,1.67,2.15,1641409741,100.0
+2026-12-06T17:44:09+00:00,1028635247,italy/lega_a,APU Old Wild West Udine,Allianz Trieste,2026-12-06T18:00:00+00:00,spread,-1.5,1.78,1.98,1641409741,100.0
+2026-12-06T17:44:09+00:00,1028635247,italy/lega_a,APU Old Wild West Udine,Allianz Trieste,2026-12-06T18:00:00+00:00,total,174.5,1.84,1.86,1641409741,100.0
