@@ -33,3 +33,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-06T07:49:33+00:00,1029396610,turkey/tbl,Harem Spor Kulübü,Mersin Spor,2026-12-06T13:30:00+00:00,total,158.5,1.63,2.14,1641462833,88.1
 2026-12-06T07:59:46+00:00,1028697311,spain/leb_oro,Lucentum Alicante,Chocolates Trapa Palencia,2026-12-06T11:15:00+00:00,moneyline,,1.7,1.97,1641392632,71.1
 2026-12-06T07:59:46+00:00,1028697311,spain/leb_oro,Lucentum Alicante,Chocolates Trapa Palencia,2026-12-06T11:15:00+00:00,spread,0.5,1.7,1.97,1641392632,71.1
+2026-12-06T08:09:58+00:00,1029396611,turkey/tbl,Darüşşafaka,Gaziantep Basketbol,2026-12-06T13:30:00+00:00,moneyline,,4.8,1.14,1641395960,100.0
+2026-12-06T08:09:58+00:00,1029396611,turkey/tbl,Darüşşafaka,Gaziantep Basketbol,2026-12-06T13:30:00+00:00,spread,10.5,1.94,1.77,1641395960,100.0
