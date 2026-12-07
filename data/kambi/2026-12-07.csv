@@ -101,3 +101,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-07T11:48:39+00:00,1028405452,eurocup,Le Mans BC,Bertram Tortona,2026-12-08T19:00:00+00:00,moneyline,,1.47,2.55,,42.9
 2026-12-07T11:48:39+00:00,1028405452,eurocup,Le Mans BC,Bertram Tortona,2026-12-08T19:00:00+00:00,spread,-4.5,1.9,1.86,,42.9
 2026-12-07T11:48:39+00:00,1028405452,eurocup,Le Mans BC,Bertram Tortona,2026-12-08T19:00:00+00:00,total,167.5,1.83,1.87,,42.9
+2026-12-07T11:53:50+00:00,1028562786,euroleague,Panathinaikos,Olympiacos BC,2026-12-11T19:15:00+00:00,moneyline,,1.57,2.4,,0.0
+2026-12-07T11:53:50+00:00,1028562786,euroleague,Panathinaikos,Olympiacos BC,2026-12-11T19:15:00+00:00,spread,-3.5,1.9,1.9,,0.0
+2026-12-07T11:53:50+00:00,1028562786,euroleague,Panathinaikos,Olympiacos BC,2026-12-11T19:15:00+00:00,total,165.5,1.9,1.9,,0.0
+2026-12-07T11:53:50+00:00,1028475251,france/elite_2,Aix-Maurienne,Vichy,2026-12-08T19:00:00+00:00,moneyline,,1.86,1.78,1641502030,100.0
+2026-12-07T11:53:50+00:00,1028475251,france/elite_2,Aix-Maurienne,Vichy,2026-12-08T19:00:00+00:00,spread,-0.5,1.86,1.78,1641502030,100.0
+2026-12-07T11:53:50+00:00,1028475251,france/elite_2,Aix-Maurienne,Vichy,2026-12-08T19:00:00+00:00,total,164.5,1.8,1.84,1641502030,100.0
