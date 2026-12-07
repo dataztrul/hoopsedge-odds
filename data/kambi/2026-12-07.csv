@@ -79,3 +79,15 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-07T11:27:55+00:00,1028562714,euroleague,Hapoel Tel Aviv,ASVEL Lyon-Villeurbanne,2026-12-10T18:45:00+00:00,moneyline,,1.22,4.3,,0.0
 2026-12-07T11:27:55+00:00,1028562714,euroleague,Hapoel Tel Aviv,ASVEL Lyon-Villeurbanne,2026-12-10T18:45:00+00:00,spread,-9.5,1.85,1.95,,0.0
 2026-12-07T11:27:55+00:00,1028562714,euroleague,Hapoel Tel Aviv,ASVEL Lyon-Villeurbanne,2026-12-10T18:45:00+00:00,total,179.5,1.91,1.89,,0.0
+2026-12-07T11:43:28+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,moneyline,,1.38,3.0,,0.0
+2026-12-07T11:43:28+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,spread,-6.5,1.94,1.86,,0.0
+2026-12-07T11:43:28+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,total,177.5,1.87,1.93,,0.0
+2026-12-07T11:43:28+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,moneyline,,2.5,1.53,,0.0
+2026-12-07T11:43:28+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,spread,4.5,1.84,1.96,,0.0
+2026-12-07T11:43:28+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,total,185.5,1.87,1.93,,0.0
+2026-12-07T11:43:28+00:00,1028475251,france/elite_2,Aix-Maurienne,Vichy,2026-12-08T19:00:00+00:00,moneyline,,2.04,1.64,1641502030,100.0
+2026-12-07T11:43:28+00:00,1028475251,france/elite_2,Aix-Maurienne,Vichy,2026-12-08T19:00:00+00:00,spread,1.5,1.89,1.76,1641502030,100.0
+2026-12-07T11:43:28+00:00,1028475251,france/elite_2,Aix-Maurienne,Vichy,2026-12-08T19:00:00+00:00,total,164.5,1.79,1.85,1641502030,100.0
+2026-12-07T11:43:28+00:00,1030132744,israel/super_league,Ironi Kiryat Ata,Maccabi Rishon Le Zion,2026-12-07T17:00:00+00:00,moneyline,,2.5,1.46,1641438244,84.6
+2026-12-07T11:43:28+00:00,1030132744,israel/super_league,Ironi Kiryat Ata,Maccabi Rishon Le Zion,2026-12-07T17:00:00+00:00,spread,3.5,1.98,1.73,1641438244,84.6
+2026-12-07T11:43:28+00:00,1030132744,israel/super_league,Ironi Kiryat Ata,Maccabi Rishon Le Zion,2026-12-07T17:00:00+00:00,total,170.5,1.9,1.81,1641438244,84.6
