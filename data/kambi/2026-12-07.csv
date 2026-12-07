@@ -112,3 +112,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-07T11:59:02+00:00,1028562697,euroleague,Virtus Bologna,Maccabi Tel Aviv,2026-12-11T19:30:00+00:00,total,175.5,1.91,1.89,,0.0
 2026-12-07T11:59:02+00:00,1028405614,eurocup,Bahcesehir Koleji,Balkan Botevgrad,2026-12-08T16:00:00+00:00,spread,-23.5,1.9,1.86,,42.2
 2026-12-07T11:59:02+00:00,1028405614,eurocup,Bahcesehir Koleji,Balkan Botevgrad,2026-12-08T16:00:00+00:00,total,163.5,1.81,1.89,,42.2
+2026-12-07T12:04:14+00:00,1028405614,eurocup,Bahcesehir Koleji,Balkan Botevgrad,2026-12-08T16:00:00+00:00,spread,-22.5,1.94,1.82,,42.2
+2026-12-07T12:04:14+00:00,1028405614,eurocup,Bahcesehir Koleji,Balkan Botevgrad,2026-12-08T16:00:00+00:00,total,163.5,1.82,1.88,,42.2
