@@ -91,3 +91,13 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-07T11:43:28+00:00,1030132744,israel/super_league,Ironi Kiryat Ata,Maccabi Rishon Le Zion,2026-12-07T17:00:00+00:00,moneyline,,2.5,1.46,1641438244,84.6
 2026-12-07T11:43:28+00:00,1030132744,israel/super_league,Ironi Kiryat Ata,Maccabi Rishon Le Zion,2026-12-07T17:00:00+00:00,spread,3.5,1.98,1.73,1641438244,84.6
 2026-12-07T11:43:28+00:00,1030132744,israel/super_league,Ironi Kiryat Ata,Maccabi Rishon Le Zion,2026-12-07T17:00:00+00:00,total,170.5,1.9,1.81,1641438244,84.6
+2026-12-07T11:48:39+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,moneyline,,1.34,3.25,,0.0
+2026-12-07T11:48:39+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,spread,-6.5,1.86,1.94,,0.0
+2026-12-07T11:48:39+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,total,176.5,1.93,1.87,,0.0
+2026-12-07T11:48:39+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,total,176.5,1.9,1.9,,0.0
+2026-12-07T11:48:39+00:00,1028562773,euroleague,BC Dubai,Besiktas,2026-12-11T16:00:00+00:00,moneyline,,1.25,3.95,,0.0
+2026-12-07T11:48:39+00:00,1028562773,euroleague,BC Dubai,Besiktas,2026-12-11T16:00:00+00:00,spread,-8.5,1.87,1.93,,0.0
+2026-12-07T11:48:39+00:00,1028562773,euroleague,BC Dubai,Besiktas,2026-12-11T16:00:00+00:00,total,172.5,1.87,1.93,,0.0
+2026-12-07T11:48:39+00:00,1028405452,eurocup,Le Mans BC,Bertram Tortona,2026-12-08T19:00:00+00:00,moneyline,,1.47,2.55,,42.9
+2026-12-07T11:48:39+00:00,1028405452,eurocup,Le Mans BC,Bertram Tortona,2026-12-08T19:00:00+00:00,spread,-4.5,1.9,1.86,,42.9
+2026-12-07T11:48:39+00:00,1028405452,eurocup,Le Mans BC,Bertram Tortona,2026-12-08T19:00:00+00:00,total,167.5,1.83,1.87,,42.9
