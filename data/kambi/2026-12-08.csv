@@ -249,3 +249,13 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-08T12:35:16+00:00,1028750459,spain/liga_acb,MoraBanc Andorra,Casademont Zaragoza,2026-12-09T19:00:00+00:00,total,182.5,1.84,1.86,1641561892,100.0
 2026-12-08T12:45:28+00:00,1028293041,austria/obl,Xion Dukes Klosterneuburg,Oberwart Gunners,2026-12-08T19:20:00+00:00,moneyline,,2.7,1.4,1641713764,100.0
 2026-12-08T12:45:28+00:00,1028293041,austria/obl,Xion Dukes Klosterneuburg,Oberwart Gunners,2026-12-08T19:20:00+00:00,spread,5.5,1.82,1.88,1641713764,100.0
+2026-12-08T12:55:40+00:00,1028405556,eurocup,Tofaş,Bourg-en-Bresse,2026-12-09T17:00:00+00:00,total,169.5,1.72,2.0,,46.8
+2026-12-08T12:55:40+00:00,1028405567,eurocup,WKS Śląsk Wrocław,Dolomiti Energia Trento,2026-12-09T18:00:00+00:00,moneyline,,2.2,1.61,,53.1
+2026-12-08T12:55:40+00:00,1028405567,eurocup,WKS Śląsk Wrocław,Dolomiti Energia Trento,2026-12-09T18:00:00+00:00,spread,2.5,1.91,1.85,,53.1
+2026-12-08T12:55:40+00:00,1028405559,eurocup,GeVi Napoli,Budućnost Podgorica,2026-12-09T19:00:00+00:00,moneyline,,1.54,2.35,,59.5
+2026-12-08T12:55:40+00:00,1028405559,eurocup,GeVi Napoli,Budućnost Podgorica,2026-12-09T19:00:00+00:00,spread,-2.5,1.75,2.02,,59.5
+2026-12-08T12:55:40+00:00,1028312546,finland/korisliiga,Lahti Basketball,KTP-Basket,2026-12-08T16:30:00+00:00,moneyline,,2.95,1.38,1641482873,100.0
+2026-12-08T12:55:40+00:00,1028312546,finland/korisliiga,Lahti Basketball,KTP-Basket,2026-12-08T16:30:00+00:00,spread,6.5,1.82,1.94,1641482873,100.0
+2026-12-08T12:55:40+00:00,1028475221,france/elite_2,Quimper,Rouen,2026-12-08T19:00:00+00:00,moneyline,,1.6,2.12,1641717617,100.0
+2026-12-08T12:55:40+00:00,1028475221,france/elite_2,Quimper,Rouen,2026-12-08T19:00:00+00:00,spread,-2.5,1.82,1.82,1641717617,100.0
+2026-12-08T12:55:40+00:00,1028475221,france/elite_2,Quimper,Rouen,2026-12-08T19:00:00+00:00,total,171.5,1.81,1.83,1641717617,100.0
