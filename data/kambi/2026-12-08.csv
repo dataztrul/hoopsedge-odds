@@ -65,3 +65,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-08T07:05:19+00:00,1030135178,israel/liga_leumit,Maccabi Kiryat Motzkin,Maccabi Raanana,2026-12-08T15:00:00+00:00,moneyline,,2.65,1.42,1641491499,100.0
 2026-12-08T07:05:19+00:00,1030135178,israel/liga_leumit,Maccabi Kiryat Motzkin,Maccabi Raanana,2026-12-08T15:00:00+00:00,spread,3.5,2.07,1.67,1641491499,100.0
 2026-12-08T07:05:19+00:00,1030072335,israel/liga_leumit,Hapoel Migdal Haemek,Elitzur Yavne,2026-12-08T16:00:00+00:00,total,169.5,1.75,1.95,1641497515,100.0
+2026-12-08T07:15:31+00:00,1029567754,denmark/basketligaen,Gladsaxe,Randers Cimbria,2026-12-09T19:00:00+00:00,moneyline,,7.0,1.05,1641562050,100.0
+2026-12-08T07:15:31+00:00,1029567754,denmark/basketligaen,Gladsaxe,Randers Cimbria,2026-12-09T19:00:00+00:00,spread,17.5,1.67,2.07,1641562050,100.0
+2026-12-08T07:15:31+00:00,1029567754,denmark/basketligaen,Gladsaxe,Randers Cimbria,2026-12-09T19:00:00+00:00,total,171.5,1.68,2.05,1641562050,100.0
+2026-12-08T07:15:31+00:00,1029659383,israel/liga_leumit,Elitzur Shomron,Elitzur Ashkelon,2026-12-08T16:30:00+00:00,moneyline,,2.04,1.68,1641491507,100.0
+2026-12-08T07:15:31+00:00,1029659383,israel/liga_leumit,Elitzur Shomron,Elitzur Ashkelon,2026-12-08T16:30:00+00:00,spread,1.5,1.9,1.81,1641491507,100.0
