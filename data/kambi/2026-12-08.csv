@@ -326,3 +326,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-08T14:19:19+00:00,1030072334,israel/liga_leumit,Maccabi Petah Tikva,Maccabi Kiryat Gat BC,2026-12-08T15:30:00+00:00,total,172.5,2.14,1.63,1641482835,100.0
 2026-12-08T14:24:34+00:00,1030135178,israel/liga_leumit,Maccabi Kiryat Motzkin,Maccabi Raanana,2026-12-08T15:00:00+00:00,moneyline,,2.85,1.37,1641491499,100.0
 2026-12-08T14:24:34+00:00,1030135178,israel/liga_leumit,Maccabi Kiryat Motzkin,Maccabi Raanana,2026-12-08T15:00:00+00:00,spread,5.5,1.88,1.82,1641491499,100.0
+2026-12-08T14:29:47+00:00,1028405556,eurocup,Tofaş,Bourg-en-Bresse,2026-12-09T17:00:00+00:00,moneyline,,1.36,2.95,1641561987,88.5
+2026-12-08T14:29:47+00:00,1028405556,eurocup,Tofaş,Bourg-en-Bresse,2026-12-09T17:00:00+00:00,spread,-5.5,1.83,1.93,1641561987,88.5
+2026-12-08T14:29:47+00:00,1030135178,israel/liga_leumit,Maccabi Kiryat Motzkin,Maccabi Raanana,2026-12-08T15:00:00+00:00,moneyline,,2.5,1.46,1641491499,100.0
+2026-12-08T14:29:47+00:00,1030135178,israel/liga_leumit,Maccabi Kiryat Motzkin,Maccabi Raanana,2026-12-08T15:00:00+00:00,spread,5.5,1.72,2.0,1641491499,100.0
