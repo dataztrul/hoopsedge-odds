@@ -139,3 +139,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-08T09:48:59+00:00,1028293033,austria/obl,Allianz Swans Gmunden,BC Nord,2026-12-08T16:30:00+00:00,spread,-5.5,1.75,1.97,1641718214,100.0
 2026-12-08T09:48:59+00:00,1030135572,spain/liga_acb,Saski Baskonia,Monbus Obradoiro,2026-12-08T11:00:00+00:00,moneyline,,1.14,5.4,1641449483,77.3
 2026-12-08T09:48:59+00:00,1030135572,spain/liga_acb,Saski Baskonia,Monbus Obradoiro,2026-12-08T11:00:00+00:00,spread,-11.5,1.87,1.89,1641449483,77.3
+2026-12-08T09:54:13+00:00,1028405555,eurocup,BC Neptūnas,BV Chemnitz 99,2026-12-08T17:00:00+00:00,moneyline,,2.45,1.5,1641494388,100.0
+2026-12-08T09:54:13+00:00,1028405555,eurocup,BC Neptūnas,BV Chemnitz 99,2026-12-08T17:00:00+00:00,spread,4.5,1.82,1.94,1641494388,100.0
