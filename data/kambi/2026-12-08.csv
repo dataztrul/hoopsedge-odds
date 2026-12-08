@@ -211,3 +211,16 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-08T12:19:41+00:00,1028750459,spain/liga_acb,MoraBanc Andorra,Casademont Zaragoza,2026-12-09T19:00:00+00:00,moneyline,,2.18,1.65,,67.9
 2026-12-08T12:19:41+00:00,1028750459,spain/liga_acb,MoraBanc Andorra,Casademont Zaragoza,2026-12-09T19:00:00+00:00,spread,2.5,1.88,1.88,,67.9
 2026-12-08T12:19:41+00:00,1028750459,spain/liga_acb,MoraBanc Andorra,Casademont Zaragoza,2026-12-09T19:00:00+00:00,total,182.5,1.84,1.86,,67.9
+2026-12-08T12:24:53+00:00,1027960364,sweden/basketligan,Högsbo Basket,Norrköping Dolphins,2026-12-08T18:04:00+00:00,moneyline,,7.5,1.04,1641491568,100.0
+2026-12-08T12:24:53+00:00,1027960364,sweden/basketligan,Högsbo Basket,Norrköping Dolphins,2026-12-08T18:04:00+00:00,spread,15.5,1.98,1.74,1641491568,100.0
+2026-12-08T12:24:53+00:00,1029281501,eurocup,Maxima Roma,TÜRK Telekom,2026-12-09T19:30:00+00:00,moneyline,,1.38,2.88,,40.8
+2026-12-08T12:24:53+00:00,1029281501,eurocup,Maxima Roma,TÜRK Telekom,2026-12-09T19:30:00+00:00,spread,-5.5,1.87,1.89,,40.8
+2026-12-08T12:24:53+00:00,1029281501,eurocup,Maxima Roma,TÜRK Telekom,2026-12-09T19:30:00+00:00,total,167.5,1.85,1.85,,40.8
+2026-12-08T12:24:53+00:00,1028492489,fiba_champions_league,Trabzonspor BK,BC Rytas Vilnius,2026-12-09T17:00:00+00:00,moneyline,,1.52,2.45,1641561700,100.0
+2026-12-08T12:24:53+00:00,1028492489,fiba_champions_league,Trabzonspor BK,BC Rytas Vilnius,2026-12-09T17:00:00+00:00,spread,-3.5,1.83,1.93,1641561700,100.0
+2026-12-08T12:24:53+00:00,1028492489,fiba_champions_league,Trabzonspor BK,BC Rytas Vilnius,2026-12-09T17:00:00+00:00,total,171.5,1.83,1.87,1641561700,100.0
+2026-12-08T12:24:53+00:00,1028492424,fiba_champions_league,Hapoel Holon,KK Spartak Subotica,2026-12-09T17:30:00+00:00,moneyline,,2.3,1.58,1641561855,100.0
+2026-12-08T12:24:53+00:00,1028492424,fiba_champions_league,Hapoel Holon,KK Spartak Subotica,2026-12-09T17:30:00+00:00,spread,3.5,1.84,1.93,1641561855,100.0
+2026-12-08T12:24:53+00:00,1028492424,fiba_champions_league,Hapoel Holon,KK Spartak Subotica,2026-12-09T17:30:00+00:00,total,164.5,1.83,1.87,1641561855,100.0
+2026-12-08T12:24:53+00:00,1028293039,austria/obl,SKN St. Pölten,UBSC Graz,2026-12-08T16:30:00+00:00,moneyline,,1.42,2.65,1641717615,100.0
+2026-12-08T12:24:53+00:00,1028293039,austria/obl,SKN St. Pölten,UBSC Graz,2026-12-08T16:30:00+00:00,spread,-2.5,1.58,2.23,1641717615,100.0
