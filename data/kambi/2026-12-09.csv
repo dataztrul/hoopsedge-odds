@@ -558,3 +558,16 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-09T18:42:58+00:00,1029694303,germany/pro_a,SBB Baskets Wolmirstedt,Medi Bayreuth,2026-12-10T18:00:00+00:00,spread,-13.5,1.88,1.82,1641598449,100.0
 2026-12-09T18:42:58+00:00,1029694303,germany/pro_a,SBB Baskets Wolmirstedt,Medi Bayreuth,2026-12-10T18:00:00+00:00,total,161.5,1.71,2.02,1641598449,100.0
 2026-12-09T18:42:58+00:00,1028750459,spain/liga_acb,MoraBanc Andorra,Casademont Zaragoza,2026-12-09T19:00:00+00:00,total,182.5,1.87,1.83,1641561892,100.0
+2026-12-09T18:48:10+00:00,1028405509,eurocup,Umana Reyer Venezia,Universitatea Cluj-Napoca,2026-12-09T19:00:00+00:00,moneyline,,1.25,3.6,1641561900,100.0
+2026-12-09T18:48:10+00:00,1028405509,eurocup,Umana Reyer Venezia,Universitatea Cluj-Napoca,2026-12-09T19:00:00+00:00,spread,-8.5,1.94,1.83,1641561900,100.0
+2026-12-09T18:48:10+00:00,1028405509,eurocup,Umana Reyer Venezia,Universitatea Cluj-Napoca,2026-12-09T19:00:00+00:00,total,179.5,1.88,1.82,1641561900,100.0
+2026-12-09T18:48:10+00:00,1028405559,eurocup,GeVi Napoli,Budućnost Podgorica,2026-12-09T19:00:00+00:00,moneyline,,1.66,2.12,1641562044,89.1
+2026-12-09T18:48:10+00:00,1028405559,eurocup,GeVi Napoli,Budućnost Podgorica,2026-12-09T19:00:00+00:00,spread,-2.5,1.91,1.85,1641562044,89.1
+2026-12-09T18:48:10+00:00,1028405559,eurocup,GeVi Napoli,Budućnost Podgorica,2026-12-09T19:00:00+00:00,total,176.5,1.89,1.82,1641562044,89.1
+2026-12-09T18:48:10+00:00,1028405443,eurocup,Hapoel Jerusalem,KK Cedevita Olimpija,2026-12-09T19:00:00+00:00,moneyline,,1.11,5.6,1641561896,100.0
+2026-12-09T18:48:10+00:00,1028405443,eurocup,Hapoel Jerusalem,KK Cedevita Olimpija,2026-12-09T19:00:00+00:00,spread,-12.5,1.94,1.83,1641561896,100.0
+2026-12-09T18:48:10+00:00,1028405443,eurocup,Hapoel Jerusalem,KK Cedevita Olimpija,2026-12-09T19:00:00+00:00,total,160.5,1.81,1.9,1641561896,100.0
+2026-12-09T18:48:10+00:00,1028492468,fiba_champions_league,Nanterre,Sabah,2026-12-09T19:00:00+00:00,spread,-10.5,1.94,1.83,1641561893,100.0
+2026-12-09T18:48:10+00:00,1029299384,fiba_europe_cup,Manchester Basketball,Manisa Buyuksehir Belediye,2026-12-09T19:00:00+00:00,spread,9.5,1.84,1.86,,56.2
+2026-12-09T18:48:10+00:00,1029299384,fiba_europe_cup,Manchester Basketball,Manisa Buyuksehir Belediye,2026-12-09T19:00:00+00:00,total,168.5,1.85,1.85,,56.2
+2026-12-09T18:48:10+00:00,1029268314,fiba_europe_cup,KK Split,Gladiators Trier,2026-12-09T19:00:00+00:00,total,174.5,1.88,1.82,1641561899,85.7
