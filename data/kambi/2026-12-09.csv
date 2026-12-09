@@ -106,3 +106,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-09T07:05:01+00:00,1029299384,fiba_europe_cup,Manchester Basketball,Manisa Buyuksehir Belediye,2026-12-09T19:00:00+00:00,moneyline,,3.5,1.26,,41.7
 2026-12-09T07:05:01+00:00,1029299384,fiba_europe_cup,Manchester Basketball,Manisa Buyuksehir Belediye,2026-12-09T19:00:00+00:00,spread,7.5,1.9,1.8,,41.7
 2026-12-09T07:05:01+00:00,1029299384,fiba_europe_cup,Manchester Basketball,Manisa Buyuksehir Belediye,2026-12-09T19:00:00+00:00,total,165.5,1.84,1.86,,41.7
+2026-12-09T07:15:14+00:00,1029268314,fiba_europe_cup,KK Split,Gladiators Trier,2026-12-09T19:00:00+00:00,moneyline,,3.9,1.21,,36.4
+2026-12-09T07:15:14+00:00,1029268314,fiba_europe_cup,KK Split,Gladiators Trier,2026-12-09T19:00:00+00:00,spread,9.5,1.81,1.9,,36.4
+2026-12-09T07:15:14+00:00,1029268314,fiba_europe_cup,KK Split,Gladiators Trier,2026-12-09T19:00:00+00:00,total,166.5,1.88,1.82,,36.4
