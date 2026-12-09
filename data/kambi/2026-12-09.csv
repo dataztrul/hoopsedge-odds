@@ -340,3 +340,21 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-09T13:51:28+00:00,1028312542,finland/korisliiga,Bisons Loimaa,Kataja Basket,2026-12-09T16:30:00+00:00,total,163.5,1.89,1.81,1641561826,100.0
 2026-12-09T13:56:38+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,moneyline,,2.4,1.57,,35.4
 2026-12-09T13:56:38+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,total,186.5,1.86,1.94,,35.4
+2026-12-09T14:01:49+00:00,1028562704,euroleague,Fenerbahce SK,Anadolu Efes,2026-12-10T17:45:00+00:00,moneyline,,1.25,3.95,1641577030,100.0
+2026-12-09T14:01:49+00:00,1028562704,euroleague,Fenerbahce SK,Anadolu Efes,2026-12-10T17:45:00+00:00,spread,-8.5,1.9,1.9,1641577030,100.0
+2026-12-09T14:01:49+00:00,1028562704,euroleague,Fenerbahce SK,Anadolu Efes,2026-12-10T17:45:00+00:00,total,164.5,1.86,1.94,1641577030,100.0
+2026-12-09T14:01:49+00:00,1029298353,euroleague,Žalgiris Kaunas,Saski Baskonia,2026-12-10T18:00:00+00:00,moneyline,,1.22,4.25,1641577134,86.4
+2026-12-09T14:01:49+00:00,1029298353,euroleague,Žalgiris Kaunas,Saski Baskonia,2026-12-10T18:00:00+00:00,spread,-9.5,1.92,1.88,1641577134,86.4
+2026-12-09T14:01:49+00:00,1029298353,euroleague,Žalgiris Kaunas,Saski Baskonia,2026-12-10T18:00:00+00:00,total,172.5,1.86,1.94,1641577134,86.4
+2026-12-09T14:01:49+00:00,1028562714,euroleague,Hapoel Tel Aviv,ASVEL Lyon-Villeurbanne,2026-12-10T18:45:00+00:00,moneyline,,1.22,4.2,1641577133,100.0
+2026-12-09T14:01:49+00:00,1028562714,euroleague,Hapoel Tel Aviv,ASVEL Lyon-Villeurbanne,2026-12-10T18:45:00+00:00,spread,-9.5,1.89,1.91,1641577133,100.0
+2026-12-09T14:01:49+00:00,1028562714,euroleague,Hapoel Tel Aviv,ASVEL Lyon-Villeurbanne,2026-12-10T18:45:00+00:00,total,177.5,1.87,1.93,1641577133,100.0
+2026-12-09T14:01:49+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,moneyline,,1.34,3.25,1641577032,94.4
+2026-12-09T14:01:49+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,spread,-6.5,1.86,1.94,1641577032,94.4
+2026-12-09T14:01:49+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,total,176.5,1.93,1.87,1641577032,94.4
+2026-12-09T14:01:49+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,moneyline,,1.37,3.1,1641576966,100.0
+2026-12-09T14:01:49+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,spread,-6.5,1.91,1.89,1641576966,100.0
+2026-12-09T14:01:49+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,total,177.5,1.91,1.89,1641576966,100.0
+2026-12-09T14:01:49+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,moneyline,,2.38,1.58,1641577031,100.0
+2026-12-09T14:01:49+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,spread,3.5,1.9,1.9,1641577031,100.0
+2026-12-09T14:01:49+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,total,186.5,1.88,1.92,1641577031,100.0
