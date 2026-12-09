@@ -429,3 +429,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-09T16:16:36+00:00,1028312517,finland/korisliiga,Tampereen Pyrintö,Korihait,2026-12-09T16:30:00+00:00,total,165.5,1.89,1.81,1641561824,100.0
 2026-12-09T16:16:36+00:00,1028312549,finland/korisliiga,Helsinki Seagulls,Salon Vilpas,2026-12-09T16:30:00+00:00,moneyline,,2.33,1.58,1641561694,100.0
 2026-12-09T16:16:36+00:00,1028312549,finland/korisliiga,Helsinki Seagulls,Salon Vilpas,2026-12-09T16:30:00+00:00,total,169.5,1.89,1.81,1641561694,100.0
+2026-12-09T16:21:46+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,moneyline,,2.14,1.7,1641577031,100.0
+2026-12-09T16:21:46+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,spread,2.5,1.87,1.93,1641577031,100.0
+2026-12-09T16:21:46+00:00,1029262840,fiba_europe_cup,Yukatel Merkezefendi Belediyesi Denizli Basket,Les Lions de Genève,2026-12-09T17:00:00+00:00,spread,-9.5,1.83,1.87,1641561699,95.8
+2026-12-09T16:21:46+00:00,1029262840,fiba_europe_cup,Yukatel Merkezefendi Belediyesi Denizli Basket,Les Lions de Genève,2026-12-09T17:00:00+00:00,total,161.5,1.7,2.02,1641561699,95.8
+2026-12-09T16:21:46+00:00,1029299360,fiba_europe_cup,Nitra Blue Wings,Nancy SLUC,2026-12-09T17:00:00+00:00,total,161.5,1.68,2.05,1641561835,100.0
