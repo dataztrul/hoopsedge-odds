@@ -396,3 +396,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-09T15:29:58+00:00,1029281501,eurocup,Maxima Roma,TÜRK Telekom,2026-12-09T19:30:00+00:00,total,170.5,1.86,1.84,1641562064,100.0
 2026-12-09T15:29:58+00:00,1029336749,fiba_europe_cup,Neftchi IK,Fribourg Olympic,2026-12-09T16:30:00+00:00,moneyline,,2.1,1.65,1641561695,100.0
 2026-12-09T15:29:58+00:00,1029336749,fiba_europe_cup,Neftchi IK,Fribourg Olympic,2026-12-09T16:30:00+00:00,spread,2.5,1.82,1.88,1641561695,100.0
+2026-12-09T15:40:20+00:00,1029299269,fiba_europe_cup,Kolossos Rhodes,Sporting,2026-12-09T16:00:00+00:00,moneyline,,1.11,5.6,1641561815,100.0
+2026-12-09T15:40:20+00:00,1029299269,fiba_europe_cup,Kolossos Rhodes,Sporting,2026-12-09T16:00:00+00:00,spread,-12.5,1.84,1.86,1641561815,100.0
+2026-12-09T15:40:20+00:00,1029299269,fiba_europe_cup,Kolossos Rhodes,Sporting,2026-12-09T16:00:00+00:00,total,159.5,1.86,1.84,1641561815,100.0
