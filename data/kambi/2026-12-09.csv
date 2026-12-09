@@ -91,3 +91,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-09T06:03:57+00:00,1029299338,fiba_europe_cup,MZT Skopje Aerodrom,Würzburg Baskets,2026-12-09T18:00:00+00:00,moneyline,,4.6,1.16,,41.5
 2026-12-09T06:03:57+00:00,1029299338,fiba_europe_cup,MZT Skopje Aerodrom,Würzburg Baskets,2026-12-09T18:00:00+00:00,spread,10.5,1.85,1.85,,41.5
 2026-12-09T06:03:57+00:00,1029299338,fiba_europe_cup,MZT Skopje Aerodrom,Würzburg Baskets,2026-12-09T18:00:00+00:00,total,158.5,1.9,1.81,,41.5
+2026-12-09T06:14:09+00:00,1028562704,euroleague,Fenerbahce SK,Anadolu Efes,2026-12-10T17:45:00+00:00,moneyline,,1.25,3.95,,32.5
+2026-12-09T06:14:09+00:00,1028562704,euroleague,Fenerbahce SK,Anadolu Efes,2026-12-10T17:45:00+00:00,spread,-8.5,1.89,1.91,,32.5
+2026-12-09T06:14:09+00:00,1029299356,fiba_europe_cup,King Szczecin,Keravnos Nicosia,2026-12-09T18:00:00+00:00,moneyline,,1.23,3.7,,44.6
+2026-12-09T06:14:09+00:00,1029299356,fiba_europe_cup,King Szczecin,Keravnos Nicosia,2026-12-09T18:00:00+00:00,spread,-8.5,1.85,1.85,,44.6
+2026-12-09T06:14:09+00:00,1029299356,fiba_europe_cup,King Szczecin,Keravnos Nicosia,2026-12-09T18:00:00+00:00,total,163.5,1.86,1.84,,44.6
