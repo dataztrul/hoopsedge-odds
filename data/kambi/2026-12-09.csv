@@ -586,3 +586,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-09T19:29:55+00:00,1028405449,eurocup,San Pablo Burgos,Aris,2026-12-09T19:34:00+00:00,spread,5.5,1.86,1.9,1641562063,100.0
 2026-12-09T19:45:36+00:00,1029790595,belgium/top_division_1,BC Guco Lier,United Basket Woluwe,2026-12-09T20:00:00+00:00,spread,-15.5,1.82,1.88,1639935815,100.0
 2026-12-09T19:45:36+00:00,1029790595,belgium/top_division_1,BC Guco Lier,United Basket Woluwe,2026-12-09T20:00:00+00:00,total,169.5,1.86,1.84,1639935815,100.0
+2026-12-09T20:01:14+00:00,1028495841,spain/liga_femenina__w_,Cadí La Seu d'Urgell (W),Star Center-Uni Ferrol (W),2026-12-09T20:05:00+00:00,moneyline,,1.9,1.8,,66.0
+2026-12-09T20:01:14+00:00,1028495841,spain/liga_femenina__w_,Cadí La Seu d'Urgell (W),Star Center-Uni Ferrol (W),2026-12-09T20:05:00+00:00,spread,1.0,1.85,1.85,,66.0
+2026-12-09T20:01:14+00:00,1028495841,spain/liga_femenina__w_,Cadí La Seu d'Urgell (W),Star Center-Uni Ferrol (W),2026-12-09T20:05:00+00:00,total,138.5,1.85,1.85,,66.0
