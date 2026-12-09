@@ -302,3 +302,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-09T12:39:07+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,moneyline,,1.37,3.1,,35.3
 2026-12-09T12:39:07+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,spread,-6.5,1.92,1.88,,35.3
 2026-12-09T12:39:07+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,total,177.5,1.9,1.9,,35.3
+2026-12-09T12:44:17+00:00,1029298353,euroleague,Žalgiris Kaunas,Saski Baskonia,2026-12-10T18:00:00+00:00,moneyline,,1.22,4.25,,67.2
+2026-12-09T12:44:17+00:00,1029298353,euroleague,Žalgiris Kaunas,Saski Baskonia,2026-12-10T18:00:00+00:00,total,172.5,1.86,1.94,,67.2
+2026-12-09T12:44:17+00:00,1029299363,fiba_europe_cup,Absheron Lions,Bakken Bears,2026-12-09T13:00:00+00:00,spread,6.5,1.83,1.87,1641544523,80.8
+2026-12-09T12:44:17+00:00,1029299363,fiba_europe_cup,Absheron Lions,Bakken Bears,2026-12-09T13:00:00+00:00,total,173.5,1.78,1.93,1641544523,80.8
