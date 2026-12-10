@@ -279,3 +279,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T20:01:36+00:00,1028635544,italy/serie_a2,Juvecaserta,Urania Milano,2026-12-11T20:00:00+00:00,total,156.5,1.77,1.87,1641855835,100.0
 2026-12-10T20:01:36+00:00,1028635515,italy/serie_a2,Rinascita Basket Rimini,Libertas Livorno,2026-12-13T17:00:00+00:00,moneyline,,1.53,2.25,1641935455,100.0
 2026-12-10T20:01:36+00:00,1028635515,italy/serie_a2,Rinascita Basket Rimini,Libertas Livorno,2026-12-13T17:00:00+00:00,spread,-2.5,1.73,1.91,1641935455,100.0
+2026-12-10T20:06:49+00:00,1028635544,italy/serie_a2,Juvecaserta,Urania Milano,2026-12-11T20:00:00+00:00,moneyline,,1.38,2.65,1641855835,100.0
+2026-12-10T20:06:49+00:00,1028635544,italy/serie_a2,Juvecaserta,Urania Milano,2026-12-11T20:00:00+00:00,spread,-4.5,1.76,1.88,1641855835,100.0
