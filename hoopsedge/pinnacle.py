@@ -51,7 +51,7 @@ def parse(matchups, markets, now: dt.datetime):
     rows = []
     for k in markets:
         mid = k.get("matchupId")
-        if mid not in keep or k.get("period") != 0 or k.get("isAlternate") or k.get("status") != "open":
+        if mid not in keep or k.get("period") not in (0, 1) or k.get("isAlternate") or k.get("status") != "open":
             continue
         t = k.get("type")
         if t not in ("moneyline", "spread", "total"):
@@ -64,7 +64,7 @@ def parse(matchups, markets, now: dt.datetime):
         lim = next((l.get("amount") for l in k.get("limits", []) if l.get("type") == "maxRiskStake"), None)
         rows.append(dict(ts=now.isoformat(), matchup_id=mid, league=keep[mid]["pin_league"], type=t, line=line,
                          dec_1=round(american_to_decimal(pr[a]["price"]), 4), dec_2=round(american_to_decimal(pr[b]["price"]), 4),
-                         limit=lim, version=k.get("version"), start=keep[mid]["start"]))
+                         limit=lim, version=k.get("version"), start=keep[mid]["start"], period=k.get("period")))
     return keep, rows
 
 
@@ -72,6 +72,13 @@ def snapshot(now: dt.datetime | None = None) -> dict:
     now = now or dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     matchups, markets = fetch()
     keep, rows = parse(matchups, markets, now)
+    # first-half markets (period 1, logged since 10 Dec 2026) go to their own folder so data/odds keeps its format
+    half = [{k: v for k, v in r.items() if k != "period"} for r in rows if r.get("period") == 1]
+    rows = [{k: v for k, v in r.items() if k != "period"} for r in rows if r.get("period") == 0]
+    try:
+        _log_half(half, now)
+    except Exception as e:  # noqa: BLE001 - never let the extra log stop the main one
+        print("first-half log failed:", e)
     state_p = DATA / "state" / "last_prices.json"
     state = json.loads(state_p.read_text()) if state_p.exists() else {}
     changed = []
@@ -97,6 +104,33 @@ def snapshot(now: dt.datetime | None = None) -> dict:
             w.writerows(changed)
     _update_matchups(keep, now)
     return dict(matchups=len(keep), prices=len(rows), changed=len(changed), rows=rows)
+
+
+def _log_half(rows: list[dict], now: dt.datetime) -> int:
+    """Pinnacle's first-half moneyline, handicap and total -> data/odds_h1/<date>.csv, changes only."""
+    state_p = DATA / "state" / "last_prices_h1.json"
+    state = json.loads(state_p.read_text()) if state_p.exists() else {}
+    changed = []
+    for r in rows:
+        key = f"{r['matchup_id']}|{r['type']}"
+        sig = f"{r['line']}|{r['dec_1']}|{r['dec_2']}"
+        if state.get(key, {}).get("sig") != sig:
+            changed.append(r)
+            state[key] = {"sig": sig, "start": r["start"]}
+    cutoff = (now - dt.timedelta(days=2)).isoformat()
+    state = {k: v for k, v in state.items() if v.get("start", "") > cutoff}
+    state_p.parent.mkdir(parents=True, exist_ok=True)
+    state_p.write_text(json.dumps(state, separators=(",", ":")))
+    if changed:
+        f = DATA / "odds_h1" / f"{now:%Y-%m-%d}.csv"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        new = not f.exists()
+        with f.open("a", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=ODDS_COLS)
+            if new:
+                w.writeheader()
+            w.writerows(changed)
+    return len(changed)
 
 
 def _update_matchups(keep: dict, now: dt.datetime):
