@@ -326,3 +326,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T22:52:46+00:00,1029005618,brazil/nbb,AERC Osasco,Caxias do Sul,2026-12-10T23:00:00+00:00,spread,-1.5,1.8,1.91,,38.8
 2026-12-10T22:52:46+00:00,1029005618,brazil/nbb,AERC Osasco,Caxias do Sul,2026-12-10T23:00:00+00:00,total,149.5,1.95,1.76,,38.8
 2026-12-10T22:52:46+00:00,1029005613,brazil/nbb,Mogi das Cruzes,Flamengo,2026-12-10T23:00:00+00:00,spread,-4.5,1.86,1.84,,30.0
+2026-12-10T23:08:16+00:00,1029873391,champions_league_americas,Peñarol Montevideo,Minas Tênis Clube,2026-12-11T00:10:00+00:00,moneyline,,2.25,1.57,,29.3
+2026-12-10T23:08:16+00:00,1029873391,champions_league_americas,Peñarol Montevideo,Minas Tênis Clube,2026-12-11T00:10:00+00:00,spread,3.5,1.8,1.91,,29.3
+2026-12-10T23:08:16+00:00,1029873391,champions_league_americas,Peñarol Montevideo,Minas Tênis Clube,2026-12-11T00:10:00+00:00,total,159.5,1.76,1.95,,29.3
+2026-12-10T23:08:16+00:00,1028807415,denmark/basketligaen,Bakken Bears,Copenhagen Basketball,2026-12-11T17:30:00+00:00,spread,-27.5,1.86,1.84,1641690720,100.0
+2026-12-10T23:08:16+00:00,1028807415,denmark/basketligaen,Bakken Bears,Copenhagen Basketball,2026-12-11T17:30:00+00:00,total,173.5,1.72,2.0,1641690720,100.0
