@@ -208,3 +208,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T16:36:33+00:00,1030026894,czech_republic/nbl,BLK Slavia Praha,Hradec Kralove,2026-12-10T17:00:00+00:00,total,178.5,1.85,1.85,1641598437,85.1
 2026-12-10T16:52:12+00:00,1028293047,austria/obl,Basketclubs Vienna,Pirlo Kufstein Towers,2026-12-10T17:00:00+00:00,spread,2.5,1.9,1.8,,38.0
 2026-12-10T16:52:12+00:00,1028293047,austria/obl,Basketclubs Vienna,Pirlo Kufstein Towers,2026-12-10T17:00:00+00:00,total,171.5,1.85,1.85,,38.0
+2026-12-10T16:57:25+00:00,1030026894,czech_republic/nbl,BLK Slavia Praha,Hradec Kralove,2026-12-10T17:02:00+00:00,spread,-28.5,1.85,1.85,1641598437,85.1
+2026-12-10T16:57:25+00:00,1030026894,czech_republic/nbl,BLK Slavia Praha,Hradec Kralove,2026-12-10T17:02:00+00:00,total,178.5,1.86,1.84,1641598437,85.1
+2026-12-10T16:57:25+00:00,1029694303,germany/pro_a,SBB Baskets Wolmirstedt,Medi Bayreuth,2026-12-10T18:00:00+00:00,moneyline,,1.04,9.0,1641598449,100.0
+2026-12-10T16:57:25+00:00,1029694303,germany/pro_a,SBB Baskets Wolmirstedt,Medi Bayreuth,2026-12-10T18:00:00+00:00,spread,-17.5,1.87,1.83,1641598449,100.0
+2026-12-10T16:57:25+00:00,1029694303,germany/pro_a,SBB Baskets Wolmirstedt,Medi Bayreuth,2026-12-10T18:00:00+00:00,total,163.5,1.86,1.84,1641598449,100.0
