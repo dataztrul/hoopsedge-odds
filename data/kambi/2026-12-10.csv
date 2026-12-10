@@ -83,3 +83,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T08:48:20+00:00,1029432551,bnxt_league,CB Liege,BC Oostende,2026-12-11T19:30:00+00:00,moneyline,,3.55,1.24,1641689058,100.0
 2026-12-10T08:48:20+00:00,1029432551,bnxt_league,CB Liege,BC Oostende,2026-12-11T19:30:00+00:00,spread,8.5,1.78,1.9,1641689058,100.0
 2026-12-10T08:48:20+00:00,1029432551,bnxt_league,CB Liege,BC Oostende,2026-12-11T19:30:00+00:00,total,160.5,1.8,1.89,1641689058,100.0
+2026-12-10T09:03:29+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,total,174.5,1.87,1.93,1641577032,94.4
+2026-12-10T09:03:29+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,moneyline,,1.29,3.6,1641576966,100.0
+2026-12-10T09:03:29+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,total,178.5,1.88,1.92,1641576966,100.0
+2026-12-10T09:03:29+00:00,1028562769,euroleague,Paris Basket,Real Madrid Baloncesto,2026-12-10T19:45:00+00:00,total,188.5,1.92,1.88,1641577031,100.0
