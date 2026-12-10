@@ -174,3 +174,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T15:12:32+00:00,1029432551,bnxt_league,CB Liege,BC Oostende,2026-12-11T19:30:00+00:00,total,161.5,1.87,1.82,1641689058,100.0
 2026-12-10T15:12:32+00:00,1030061067,iceland/urvalsdeild,IR Reykjavík,Grindavík,2026-12-10T19:15:00+00:00,moneyline,,2.9,1.36,1641608580,100.0
 2026-12-10T15:12:32+00:00,1030061067,iceland/urvalsdeild,IR Reykjavík,Grindavík,2026-12-10T19:15:00+00:00,spread,6.5,1.82,1.89,1641608580,100.0
+2026-12-10T15:43:59+00:00,1028293047,austria/obl,Basketclubs Vienna,Pirlo Kufstein Towers,2026-12-10T17:00:00+00:00,moneyline,,2.2,1.6,,38.0
+2026-12-10T15:43:59+00:00,1028293047,austria/obl,Basketclubs Vienna,Pirlo Kufstein Towers,2026-12-10T17:00:00+00:00,spread,4.5,1.66,2.08,,38.0
