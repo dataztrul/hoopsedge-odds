@@ -29,3 +29,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T05:15:24+00:00,1028312525,finland/korisliiga,Kouvot,Kauhajoki,2026-12-11T16:30:00+00:00,total,172.5,1.88,1.82,1641644651,100.0
 2026-12-10T05:15:24+00:00,1030061065,iceland/urvalsdeild,Alftanes,Armann,2026-12-10T19:15:00+00:00,spread,-24.5,1.86,1.84,1641598460,100.0
 2026-12-10T05:15:24+00:00,1030061065,iceland/urvalsdeild,Alftanes,Armann,2026-12-10T19:15:00+00:00,total,202.5,2.0,1.71,1641598460,100.0
+2026-12-10T05:30:33+00:00,1030061067,iceland/urvalsdeild,IR Reykjavík,Grindavík,2026-12-10T19:15:00+00:00,moneyline,,2.23,1.58,1641608580,100.0
+2026-12-10T05:30:33+00:00,1030061067,iceland/urvalsdeild,IR Reykjavík,Grindavík,2026-12-10T19:15:00+00:00,spread,2.5,1.92,1.78,1641608580,100.0
