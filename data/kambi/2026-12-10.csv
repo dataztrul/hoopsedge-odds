@@ -179,3 +179,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T15:54:24+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,total,175.5,1.94,1.86,1641577032,94.4
 2026-12-10T16:04:59+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,moneyline,,1.36,3.1,1641576966,100.0
 2026-12-10T16:04:59+00:00,1028562693,euroleague,Valencia Basket Club,KK Crvena Zvezda Belgrade,2026-12-10T19:30:00+00:00,spread,-6.5,1.9,1.9,1641576966,100.0
+2026-12-10T16:10:14+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,total,174.5,1.87,1.93,1641577032,94.4
+2026-12-10T16:10:14+00:00,1028750445,spain/liga_acb,Rio Breogán,Bilbao Basket,2026-12-10T19:00:00+00:00,spread,-3.5,1.94,1.82,1641618999,100.0
+2026-12-10T16:10:14+00:00,1028750445,spain/liga_acb,Rio Breogán,Bilbao Basket,2026-12-10T19:00:00+00:00,total,198.5,1.85,1.85,1641618999,100.0
