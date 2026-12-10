@@ -52,3 +52,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T06:31:12+00:00,1027960379,sweden/basketligan,Norrköping Dolphins,Umeå BSKT,2026-12-11T18:04:00+00:00,total,172.5,1.83,1.87,1641690740,100.0
 2026-12-10T06:46:21+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,moneyline,,1.42,2.85,1641577032,94.4
 2026-12-10T06:46:21+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,spread,-5.5,1.91,1.89,1641577032,94.4
+2026-12-10T07:01:31+00:00,1027960389,sweden/basketligan,Uppsala Basket,BC Luleå,2026-12-11T18:04:00+00:00,moneyline,,5.2,1.12,1641690238,100.0
+2026-12-10T07:01:31+00:00,1027960389,sweden/basketligan,Uppsala Basket,BC Luleå,2026-12-11T18:04:00+00:00,spread,11.5,1.93,1.78,1641690238,100.0
