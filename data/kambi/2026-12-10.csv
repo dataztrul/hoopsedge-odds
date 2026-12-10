@@ -235,3 +235,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T17:55:10+00:00,1028300991,denmark/basketligaen,Team Fog Næstved,Horsens IC,2026-12-10T18:00:00+00:00,moneyline,,1.22,3.75,1641608570,95.5
 2026-12-10T17:55:10+00:00,1028300991,denmark/basketligaen,Team Fog Næstved,Horsens IC,2026-12-10T18:00:00+00:00,spread,-10.5,2.05,1.68,1641608570,95.5
 2026-12-10T17:55:10+00:00,1028300991,denmark/basketligaen,Team Fog Næstved,Horsens IC,2026-12-10T18:00:00+00:00,total,175.5,1.96,1.75,1641608570,95.5
+2026-12-10T18:00:22+00:00,1029298353,euroleague,Žalgiris Kaunas,Saski Baskonia,2026-12-10T18:06:00+00:00,moneyline,,1.22,4.3,1641577134,86.4
+2026-12-10T18:00:22+00:00,1029298353,euroleague,Žalgiris Kaunas,Saski Baskonia,2026-12-10T18:06:00+00:00,spread,-9.5,1.9,1.9,1641577134,86.4
+2026-12-10T18:00:22+00:00,1028300991,denmark/basketligaen,Team Fog Næstved,Horsens IC,2026-12-10T18:06:00+00:00,moneyline,,1.22,3.8,1641608570,95.5
+2026-12-10T18:00:22+00:00,1028300991,denmark/basketligaen,Team Fog Næstved,Horsens IC,2026-12-10T18:06:00+00:00,spread,-8.5,1.79,1.91,1641608570,95.5
+2026-12-10T18:00:22+00:00,1028300991,denmark/basketligaen,Team Fog Næstved,Horsens IC,2026-12-10T18:06:00+00:00,total,171.5,1.74,1.98,1641608570,95.5
