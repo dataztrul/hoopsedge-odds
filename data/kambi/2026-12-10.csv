@@ -182,3 +182,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T16:10:14+00:00,1030132800,euroleague,Milano,FC Bayern München,2026-12-10T19:30:00+00:00,total,174.5,1.87,1.93,1641577032,94.4
 2026-12-10T16:10:14+00:00,1028750445,spain/liga_acb,Rio Breogán,Bilbao Basket,2026-12-10T19:00:00+00:00,spread,-3.5,1.94,1.82,1641618999,100.0
 2026-12-10T16:10:14+00:00,1028750445,spain/liga_acb,Rio Breogán,Bilbao Basket,2026-12-10T19:00:00+00:00,total,198.5,1.85,1.85,1641618999,100.0
+2026-12-10T16:20:41+00:00,1028902613,bulgaria/nbl,Cherno More Ticha,Balkan Botevgrad,2026-12-11T16:00:00+00:00,moneyline,,2.4,1.5,1641644640,94.0
+2026-12-10T16:20:41+00:00,1028902613,bulgaria/nbl,Cherno More Ticha,Balkan Botevgrad,2026-12-11T16:00:00+00:00,spread,3.5,1.89,1.81,1641644640,94.0
+2026-12-10T16:20:41+00:00,1028902613,bulgaria/nbl,Cherno More Ticha,Balkan Botevgrad,2026-12-11T16:00:00+00:00,total,160.5,1.9,1.8,1641644640,94.0
