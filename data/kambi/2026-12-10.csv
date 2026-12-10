@@ -206,3 +206,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-10T16:36:33+00:00,1029005613,brazil/nbb,Mogi das Cruzes,Flamengo,2026-12-10T23:00:00+00:00,total,162.5,1.95,1.76,,30.0
 2026-12-10T16:36:33+00:00,1030026894,czech_republic/nbl,BLK Slavia Praha,Hradec Kralove,2026-12-10T17:00:00+00:00,spread,-29.5,1.95,1.75,1641598437,85.1
 2026-12-10T16:36:33+00:00,1030026894,czech_republic/nbl,BLK Slavia Praha,Hradec Kralove,2026-12-10T17:00:00+00:00,total,178.5,1.85,1.85,1641598437,85.1
+2026-12-10T16:52:12+00:00,1028293047,austria/obl,Basketclubs Vienna,Pirlo Kufstein Towers,2026-12-10T17:00:00+00:00,spread,2.5,1.9,1.8,,38.0
+2026-12-10T16:52:12+00:00,1028293047,austria/obl,Basketclubs Vienna,Pirlo Kufstein Towers,2026-12-10T17:00:00+00:00,total,171.5,1.85,1.85,,38.0
