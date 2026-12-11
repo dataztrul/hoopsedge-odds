@@ -604,3 +604,15 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T19:15:31+00:00,1028803906,united_kingdom/super_league_basketball,Surrey 89ers,Leicester Riders,2026-12-11T19:30:00+00:00,spread,-4.5,1.9,1.8,1641690769,100.0
 2026-12-11T19:15:31+00:00,1028803906,united_kingdom/super_league_basketball,Surrey 89ers,Leicester Riders,2026-12-11T19:30:00+00:00,total,165.5,1.82,1.88,1641690769,100.0
 2026-12-11T19:15:31+00:00,1029288185,united_kingdom/super_league_basketball,Newcastle Eagles,Liverpool,2026-12-11T19:30:00+00:00,total,166.5,1.81,1.89,1641689059,100.0
+2026-12-11T19:21:02+00:00,1029432551,bnxt_league,CB Liege,BC Oostende,2026-12-11T19:30:00+00:00,moneyline,,4.7,1.14,1641689058,100.0
+2026-12-11T19:21:02+00:00,1029432551,bnxt_league,CB Liege,BC Oostende,2026-12-11T19:30:00+00:00,spread,11.5,1.76,1.93,1641689058,100.0
+2026-12-11T19:21:02+00:00,1028475146,france/elite_2,Vichy,Antibes,2026-12-11T19:30:00+00:00,spread,-3.5,1.88,1.76,1641690283,100.0
+2026-12-11T19:21:02+00:00,1028475146,france/elite_2,Vichy,Antibes,2026-12-11T19:30:00+00:00,total,164.5,1.85,1.79,1641690283,100.0
+2026-12-11T19:21:02+00:00,1028475153,france/elite_2,Alliance Sport Alsace,Orléans Loiret Basket,2026-12-11T19:30:00+00:00,spread,5.5,1.76,1.89,1641689055,79.3
+2026-12-11T19:21:02+00:00,1029457157,iceland/urvalsdeild,Umf Tindastoll,KR Reykjavík,2026-12-11T19:30:00+00:00,spread,0.5,1.89,1.81,1641690286,100.0
+2026-12-11T19:21:02+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,moneyline,,1.71,2.1,,57.7
+2026-12-11T19:21:02+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,spread,-1.5,1.82,1.94,,57.7
+2026-12-11T19:21:02+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,total,170.5,1.89,1.81,,57.7
+2026-12-11T19:21:02+00:00,1030183882,portugal/proliga,Sangalhos DC,ABC Santo Andre,2026-12-12T18:00:00+00:00,moneyline,,1.38,2.75,1641783699,92.9
+2026-12-11T19:21:02+00:00,1030183882,portugal/proliga,Sangalhos DC,ABC Santo Andre,2026-12-12T18:00:00+00:00,spread,-5.5,1.87,1.83,1641783699,92.9
+2026-12-11T19:21:02+00:00,1030183882,portugal/proliga,Sangalhos DC,ABC Santo Andre,2026-12-12T18:00:00+00:00,total,147.5,1.83,1.87,1641783699,92.9
