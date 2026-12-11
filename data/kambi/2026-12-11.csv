@@ -660,3 +660,12 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T21:49:40+00:00,1028435632,portugal/lpb,Portimonense SC,Porto,2026-12-12T16:00:00+00:00,spread,16.5,1.85,1.85,1641772803,100.0
 2026-12-11T21:49:40+00:00,1028435632,portugal/lpb,Portimonense SC,Porto,2026-12-12T16:00:00+00:00,total,162.5,1.86,1.84,1641772803,100.0
 2026-12-11T22:10:26+00:00,1029760746,champions_league_americas,Ferro Carril Oeste,Minas Tênis Clube,2026-12-12T00:10:00+00:00,total,166.5,2.0,1.72,,41.2
+2026-12-11T22:25:43+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,moneyline,,1.43,2.6,,38.9
+2026-12-11T22:25:43+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,spread,-4.5,1.83,1.88,,38.9
+2026-12-11T22:25:43+00:00,1028992824,france/elite,Cholet,Bourg-en-Bresse,2026-12-12T17:00:00+00:00,total,170.5,1.83,1.87,1641781985,88.5
+2026-12-11T22:25:43+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,moneyline,,1.71,2.08,,57.7
+2026-12-11T22:25:43+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,spread,-1.5,1.83,1.93,,57.7
+2026-12-11T22:25:43+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,total,171.5,1.81,1.89,,57.7
+2026-12-11T22:25:43+00:00,1028660286,turkey/super_league,TÜRK Telekom,Trabzonspor BK,2026-12-13T10:00:00+00:00,moneyline,,1.21,3.95,1641809857,100.0
+2026-12-11T22:25:43+00:00,1028660286,turkey/super_league,TÜRK Telekom,Trabzonspor BK,2026-12-13T10:00:00+00:00,spread,-8.5,1.79,1.92,1641809857,100.0
+2026-12-11T22:25:43+00:00,1028660286,turkey/super_league,TÜRK Telekom,Trabzonspor BK,2026-12-13T10:00:00+00:00,total,162.5,1.85,1.85,1641809857,100.0
