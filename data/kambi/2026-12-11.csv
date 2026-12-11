@@ -617,3 +617,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T19:21:02+00:00,1030183882,portugal/proliga,Sangalhos DC,ABC Santo Andre,2026-12-12T18:00:00+00:00,spread,-5.5,1.87,1.83,1641783699,92.9
 2026-12-11T19:21:02+00:00,1030183882,portugal/proliga,Sangalhos DC,ABC Santo Andre,2026-12-12T18:00:00+00:00,total,147.5,1.83,1.87,1641783699,92.9
 2026-12-11T19:31:38+00:00,1028573140,euroleague,Partizan Belgrade,FC Barcelona,2026-12-11T19:45:00+00:00,spread,-5.5,1.84,1.97,1641619014,100.0
+2026-12-11T19:36:55+00:00,1028697601,spain/leb_oro,Coto Córdoba CB,CB Tizona,2026-12-12T17:30:00+00:00,moneyline,,1.76,1.89,1642004161,100.0
+2026-12-11T19:36:55+00:00,1028697601,spain/leb_oro,Coto Córdoba CB,CB Tizona,2026-12-12T17:30:00+00:00,spread,-0.5,1.76,1.89,1642004161,100.0
+2026-12-11T19:36:55+00:00,1028697601,spain/leb_oro,Coto Córdoba CB,CB Tizona,2026-12-12T17:30:00+00:00,total,161.5,1.81,1.83,1642004161,100.0
+2026-12-11T19:36:55+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,moneyline,,1.58,2.12,1641842881,78.0
+2026-12-11T19:36:55+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,spread,-2.5,1.82,1.82,1641842881,78.0
+2026-12-11T19:36:55+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,total,154.5,1.82,1.82,1641842881,78.0
