@@ -197,3 +197,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T12:03:29+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,spread,-4.5,1.68,2.05,,38.9
 2026-12-11T12:03:29+00:00,1028475153,france/elite_2,Alliance Sport Alsace,Orléans Loiret Basket,2026-12-11T19:30:00+00:00,moneyline,,2.7,1.38,1641689055,79.3
 2026-12-11T12:03:29+00:00,1028475153,france/elite_2,Alliance Sport Alsace,Orléans Loiret Basket,2026-12-11T19:30:00+00:00,spread,5.5,1.77,1.88,1641689055,79.3
+2026-12-11T12:08:44+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,moneyline,,1.28,3.3,,38.9
+2026-12-11T12:08:44+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,spread,-6.5,1.75,1.96,,38.9
+2026-12-11T12:08:44+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,total,160.5,1.72,2.0,,38.9
