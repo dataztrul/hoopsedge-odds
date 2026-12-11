@@ -125,3 +125,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T07:27:09+00:00,1028928145,aba_league,FMP Beograd,KK Cedevita Olimpija,2026-12-12T19:00:00+00:00,moneyline,,2.2,1.58,1641782062,100.0
 2026-12-11T07:27:09+00:00,1028928145,aba_league,FMP Beograd,KK Cedevita Olimpija,2026-12-12T19:00:00+00:00,spread,2.5,1.89,1.81,1641782062,100.0
 2026-12-11T07:27:09+00:00,1028928145,aba_league,FMP Beograd,KK Cedevita Olimpija,2026-12-12T19:00:00+00:00,total,162.5,1.85,1.85,1641782062,100.0
+2026-12-11T07:37:22+00:00,1028562697,euroleague,Virtus Bologna,Maccabi Tel Aviv,2026-12-11T19:30:00+00:00,total,177.5,1.94,1.87,1641619013,100.0
+2026-12-11T07:37:22+00:00,1028130360,bnxt_league,Kangoeroes Basket Mechelen,Mons-Hainaut,2026-12-12T19:30:00+00:00,moneyline,,1.05,6.75,1641791331,100.0
+2026-12-11T07:37:22+00:00,1028130360,bnxt_league,Kangoeroes Basket Mechelen,Mons-Hainaut,2026-12-12T19:30:00+00:00,spread,-15.5,1.89,1.79,1641791331,100.0
+2026-12-11T07:37:22+00:00,1028130360,bnxt_league,Kangoeroes Basket Mechelen,Mons-Hainaut,2026-12-12T19:30:00+00:00,total,167.5,1.88,1.8,1641791331,100.0
+2026-12-11T07:37:22+00:00,1029659326,israel/liga_leumit,AS Ramat Hasharon,Hapoel Hevel Modiin,2026-12-11T11:00:00+00:00,moneyline,,1.67,2.07,1641644335,100.0
+2026-12-11T07:37:22+00:00,1029659326,israel/liga_leumit,AS Ramat Hasharon,Hapoel Hevel Modiin,2026-12-11T11:00:00+00:00,spread,-2.5,1.92,1.79,1641644335,100.0
+2026-12-11T07:37:22+00:00,1029659326,israel/liga_leumit,AS Ramat Hasharon,Hapoel Hevel Modiin,2026-12-11T11:00:00+00:00,total,159.5,1.88,1.83,1641644335,100.0
