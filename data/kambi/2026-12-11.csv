@@ -646,3 +646,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T21:07:08+00:00,1028435639,portugal/lpb,CAB Madeira,Ovarense,2026-12-12T15:00:00+00:00,total,166.5,1.9,1.8,1641771084,100.0
 2026-12-11T21:12:25+00:00,1029642468,turkey/super_league,Galatasaray S.K.,Anadolu Efes,2026-12-12T17:30:00+00:00,moneyline,,1.86,1.84,1641783676,100.0
 2026-12-11T21:12:25+00:00,1029642468,turkey/super_league,Galatasaray S.K.,Anadolu Efes,2026-12-12T17:30:00+00:00,spread,0.5,1.86,1.84,1641783676,100.0
+2026-12-11T21:17:42+00:00,1028927785,aba_league,BC Dubai,KD Ilirija,2026-12-13T09:00:00+00:00,spread,-20.5,1.85,1.85,1641805461,100.0
+2026-12-11T21:17:42+00:00,1028927785,aba_league,BC Dubai,KD Ilirija,2026-12-13T09:00:00+00:00,total,166.5,1.85,1.85,1641805461,100.0
+2026-12-11T21:17:42+00:00,1028635240,italy/lega_a,Givova Scafati,Umana Reyer Venezia,2026-12-12T19:45:00+00:00,total,172.5,1.86,1.84,1641795146,100.0
+2026-12-11T21:17:42+00:00,1028726941,lithuania/lkl,BC Juventus,BC Neptūnas,2026-12-12T14:50:00+00:00,moneyline,,1.79,1.92,1641755131,100.0
+2026-12-11T21:17:42+00:00,1028726941,lithuania/lkl,BC Juventus,BC Neptūnas,2026-12-12T14:50:00+00:00,spread,-0.5,1.79,1.92,1641755131,100.0
+2026-12-11T21:17:42+00:00,1028435645,portugal/lpb,Clube Atletico Queluz,CD Povoa,2026-12-12T18:15:00+00:00,moneyline,,1.73,2.0,1641782047,90.0
+2026-12-11T21:17:42+00:00,1028435645,portugal/lpb,Clube Atletico Queluz,CD Povoa,2026-12-12T18:15:00+00:00,spread,-1.5,1.85,1.85,1641782047,90.0
+2026-12-11T21:17:42+00:00,1028435645,portugal/lpb,Clube Atletico Queluz,CD Povoa,2026-12-12T18:15:00+00:00,total,162.5,1.9,1.8,1641782047,90.0
