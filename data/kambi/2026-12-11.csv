@@ -245,3 +245,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T13:12:29+00:00,1028302858,norway/blno,Nidaros Jets,Gimle BBK,2026-12-11T19:00:00+00:00,total,181.5,1.84,1.86,1641690748,100.0
 2026-12-11T13:17:46+00:00,1028302858,norway/blno,Nidaros Jets,Gimle BBK,2026-12-11T19:00:00+00:00,spread,36.5,1.66,2.1,1641690748,100.0
 2026-12-11T13:17:46+00:00,1028302858,norway/blno,Nidaros Jets,Gimle BBK,2026-12-11T19:00:00+00:00,total,181.5,1.77,1.94,1641690748,100.0
+2026-12-11T13:23:02+00:00,1028293008,austria/obl,Oberwart Gunners,Allianz Swans Gmunden,2026-12-12T16:30:00+00:00,moneyline,,1.43,2.63,1641778796,100.0
+2026-12-11T13:23:02+00:00,1028293008,austria/obl,Oberwart Gunners,Allianz Swans Gmunden,2026-12-12T16:30:00+00:00,spread,-4.5,1.79,1.91,1641778796,100.0
+2026-12-11T13:23:02+00:00,1028293008,austria/obl,Oberwart Gunners,Allianz Swans Gmunden,2026-12-12T16:30:00+00:00,total,166.5,1.84,1.86,1641778796,100.0
