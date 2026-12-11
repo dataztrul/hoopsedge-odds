@@ -212,3 +212,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T12:24:45+00:00,1028280621,czech_republic/nbl,NH Ostrava,BK Pardubice,2026-12-12T16:30:00+00:00,total,168.5,1.85,1.85,1641783630,100.0
 2026-12-11T12:30:00+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,moneyline,,1.23,3.75,,38.9
 2026-12-11T12:30:00+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,spread,-6.5,1.62,2.16,,38.9
+2026-12-11T12:35:18+00:00,1028130363,bnxt_league,ZZ Leiden,Antwerp Giants,2026-12-12T19:00:00+00:00,moneyline,,6.75,1.05,1641795239,90.0
+2026-12-11T12:35:18+00:00,1028130363,bnxt_league,ZZ Leiden,Antwerp Giants,2026-12-12T19:00:00+00:00,spread,14.5,1.88,1.8,1641795239,90.0
