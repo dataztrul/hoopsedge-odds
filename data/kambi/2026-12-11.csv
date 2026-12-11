@@ -86,3 +86,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T05:53:55+00:00,1028992818,france/elite,Nancy SLUC,Saint-Quentin,2026-12-12T17:30:00+00:00,moneyline,,1.26,3.65,,40.3
 2026-12-11T05:53:55+00:00,1028992818,france/elite,Nancy SLUC,Saint-Quentin,2026-12-12T17:30:00+00:00,spread,-8.5,1.93,1.84,,40.3
 2026-12-11T05:53:55+00:00,1028992818,france/elite,Nancy SLUC,Saint-Quentin,2026-12-12T17:30:00+00:00,total,169.5,1.87,1.83,,40.3
+2026-12-11T06:04:09+00:00,1028562786,euroleague,Panathinaikos,Olympiacos BC,2026-12-11T19:15:00+00:00,moneyline,,1.7,2.15,1641189804,95.0
+2026-12-11T06:04:09+00:00,1028562786,euroleague,Panathinaikos,Olympiacos BC,2026-12-11T19:15:00+00:00,spread,-2.5,1.96,1.84,1641189804,95.0
+2026-12-11T06:04:09+00:00,1028562786,euroleague,Panathinaikos,Olympiacos BC,2026-12-11T19:15:00+00:00,total,163.5,1.91,1.89,1641189804,95.0
