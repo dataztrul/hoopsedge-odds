@@ -224,3 +224,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T12:45:57+00:00,1029642468,turkey/super_league,Galatasaray S.K.,Anadolu Efes,2026-12-12T17:30:00+00:00,moneyline,,1.72,2.0,1641783676,100.0
 2026-12-11T12:45:57+00:00,1029642468,turkey/super_league,Galatasaray S.K.,Anadolu Efes,2026-12-12T17:30:00+00:00,spread,-1.5,1.84,1.86,1641783676,100.0
 2026-12-11T12:45:57+00:00,1029642468,turkey/super_league,Galatasaray S.K.,Anadolu Efes,2026-12-12T17:30:00+00:00,total,162.5,1.85,1.85,1641783676,100.0
+2026-12-11T12:51:11+00:00,1028562773,euroleague,BC Dubai,Besiktas,2026-12-11T16:00:00+00:00,moneyline,,1.26,3.9,1641598476,100.0
+2026-12-11T12:51:11+00:00,1028562773,euroleague,BC Dubai,Besiktas,2026-12-11T16:00:00+00:00,spread,-8.5,1.9,1.9,1641598476,100.0
