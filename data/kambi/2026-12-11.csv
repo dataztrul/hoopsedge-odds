@@ -141,3 +141,15 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T07:47:46+00:00,1029457163,iceland/urvalsdeild,Sindri,Stjarnan,2026-12-11T19:15:00+00:00,moneyline,,4.4,1.17,1641689053,100.0
 2026-12-11T07:47:46+00:00,1029457163,iceland/urvalsdeild,Sindri,Stjarnan,2026-12-11T19:15:00+00:00,spread,10.5,1.85,1.85,1641689053,100.0
 2026-12-11T07:47:46+00:00,1029457163,iceland/urvalsdeild,Sindri,Stjarnan,2026-12-11T19:15:00+00:00,total,185.5,1.83,1.87,1641689053,100.0
+2026-12-11T08:08:12+00:00,1028573140,euroleague,Partizan Belgrade,FC Barcelona,2026-12-11T19:45:00+00:00,moneyline,,1.45,2.75,1641619014,100.0
+2026-12-11T08:08:12+00:00,1028573140,euroleague,Partizan Belgrade,FC Barcelona,2026-12-11T19:45:00+00:00,spread,-4.5,1.85,1.96,1641619014,100.0
+2026-12-11T08:08:12+00:00,1028573140,euroleague,Partizan Belgrade,FC Barcelona,2026-12-11T19:45:00+00:00,total,165.5,1.91,1.89,1641619014,100.0
+2026-12-11T08:08:12+00:00,1029457163,iceland/urvalsdeild,Sindri,Stjarnan,2026-12-11T19:15:00+00:00,total,185.5,1.73,1.98,1641689053,100.0
+2026-12-11T08:08:12+00:00,1029457157,iceland/urvalsdeild,Umf Tindastoll,KR Reykjavík,2026-12-11T19:30:00+00:00,moneyline,,2.07,1.67,1641690286,100.0
+2026-12-11T08:08:12+00:00,1029457157,iceland/urvalsdeild,Umf Tindastoll,KR Reykjavík,2026-12-11T19:30:00+00:00,spread,2.5,1.81,1.9,1641690286,100.0
+2026-12-11T08:08:12+00:00,1029457157,iceland/urvalsdeild,Umf Tindastoll,KR Reykjavík,2026-12-11T19:30:00+00:00,total,177.5,1.88,1.82,1641690286,100.0
+2026-12-11T08:08:12+00:00,1028697604,spain/leb_oro,Chocolates Trapa Palencia,Gipuzkoa Basket,2026-12-11T20:00:00+00:00,moneyline,,1.01,8.5,1641717537,81.1
+2026-12-11T08:08:12+00:00,1028697604,spain/leb_oro,Chocolates Trapa Palencia,Gipuzkoa Basket,2026-12-11T20:00:00+00:00,spread,-16.5,1.82,1.82,1641717537,81.1
+2026-12-11T08:08:12+00:00,1028697604,spain/leb_oro,Chocolates Trapa Palencia,Gipuzkoa Basket,2026-12-11T20:00:00+00:00,total,159.5,1.84,1.8,1641717537,81.1
+2026-12-11T08:08:12+00:00,1029288185,united_kingdom/super_league_basketball,Newcastle Eagles,Liverpool,2026-12-11T19:30:00+00:00,spread,-5.5,1.83,1.87,1641689059,100.0
+2026-12-11T08:08:12+00:00,1029288185,united_kingdom/super_league_basketball,Newcastle Eagles,Liverpool,2026-12-11T19:30:00+00:00,total,164.5,1.87,1.83,1641689059,100.0
