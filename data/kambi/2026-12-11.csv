@@ -363,3 +363,32 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T15:41:32+00:00,1028304625,poland/plk,King Szczecin,Dziki Warszawa,2026-12-12T14:00:00+00:00,moneyline,,1.98,1.73,1641767994,96.4
 2026-12-11T15:41:32+00:00,1028304625,poland/plk,King Szczecin,Dziki Warszawa,2026-12-12T14:00:00+00:00,spread,1.5,1.84,1.86,1641767994,96.4
 2026-12-11T15:41:32+00:00,1028304625,poland/plk,King Szczecin,Dziki Warszawa,2026-12-12T14:00:00+00:00,total,173.5,1.89,1.81,1641767994,96.4
+2026-12-11T15:46:49+00:00,1028562773,euroleague,BC Dubai,Besiktas,2026-12-11T16:00:00+00:00,moneyline,,1.23,4.1,1641598476,100.0
+2026-12-11T15:46:49+00:00,1028562773,euroleague,BC Dubai,Besiktas,2026-12-11T16:00:00+00:00,spread,-9.5,1.95,1.85,1641598476,100.0
+2026-12-11T15:46:49+00:00,1028562773,euroleague,BC Dubai,Besiktas,2026-12-11T16:00:00+00:00,total,174.5,1.91,1.89,1641598476,100.0
+2026-12-11T15:46:49+00:00,1028562786,euroleague,Panathinaikos,Olympiacos BC,2026-12-11T19:15:00+00:00,total,161.5,1.88,1.92,1641189804,95.0
+2026-12-11T15:46:49+00:00,1028902613,bulgaria/nbl,Cherno More Ticha,Balkan Botevgrad,2026-12-11T16:00:00+00:00,spread,3.5,1.9,1.8,1641644640,94.0
+2026-12-11T15:46:49+00:00,1028902613,bulgaria/nbl,Cherno More Ticha,Balkan Botevgrad,2026-12-11T16:00:00+00:00,total,159.5,1.86,1.84,1641644640,94.0
+2026-12-11T15:46:49+00:00,1029504614,france/elite_2,Denain,Poitiers Basket 86,2026-12-12T19:00:00+00:00,moneyline,,1.42,2.55,1641783717,100.0
+2026-12-11T15:46:49+00:00,1029504614,france/elite_2,Denain,Poitiers Basket 86,2026-12-12T19:00:00+00:00,spread,-4.5,1.8,1.84,1641783717,100.0
+2026-12-11T15:46:49+00:00,1029504614,france/elite_2,Denain,Poitiers Basket 86,2026-12-12T19:00:00+00:00,total,171.5,1.79,1.85,1641783717,100.0
+2026-12-11T15:46:49+00:00,1029153032,greece/gbl,Kolossos Rhodes,Aris,2026-12-12T14:00:00+00:00,moneyline,,3.65,1.26,1641747604,100.0
+2026-12-11T15:46:49+00:00,1029153032,greece/gbl,Kolossos Rhodes,Aris,2026-12-12T14:00:00+00:00,spread,8.5,1.77,1.92,1641747604,100.0
+2026-12-11T15:46:49+00:00,1028635542,italy/serie_a2,Happy Casa Brindisi,Fortitudo Lavoropiù Bologna,2026-12-12T19:30:00+00:00,moneyline,,1.57,2.16,1641925224,90.0
+2026-12-11T15:46:49+00:00,1028635542,italy/serie_a2,Happy Casa Brindisi,Fortitudo Lavoropiù Bologna,2026-12-12T19:30:00+00:00,spread,-2.5,1.79,1.84,1641925224,90.0
+2026-12-11T15:46:49+00:00,1028635542,italy/serie_a2,Happy Casa Brindisi,Fortitudo Lavoropiù Bologna,2026-12-12T19:30:00+00:00,total,154.5,1.82,1.82,1641925224,90.0
+2026-12-11T15:46:49+00:00,1028635538,italy/serie_a2,IVPC Del Fes Avellino,Juvi Cremona,2026-12-12T19:30:00+00:00,moneyline,,1.09,5.6,1641925226,100.0
+2026-12-11T15:46:49+00:00,1028635538,italy/serie_a2,IVPC Del Fes Avellino,Juvi Cremona,2026-12-12T19:30:00+00:00,spread,-12.5,1.83,1.81,1641925226,100.0
+2026-12-11T15:46:49+00:00,1028635538,italy/serie_a2,IVPC Del Fes Avellino,Juvi Cremona,2026-12-12T19:30:00+00:00,total,158.5,1.83,1.81,1641925226,100.0
+2026-12-11T15:46:49+00:00,1028635554,italy/serie_a2,Basket Mestre,Montecatiniterme Basket,2026-12-12T19:30:00+00:00,moneyline,,1.14,4.4,1641925227,84.4
+2026-12-11T15:46:49+00:00,1028635554,italy/serie_a2,Basket Mestre,Montecatiniterme Basket,2026-12-12T19:30:00+00:00,spread,-10.5,1.84,1.8,1641925227,84.4
+2026-12-11T15:46:49+00:00,1028635554,italy/serie_a2,Basket Mestre,Montecatiniterme Basket,2026-12-12T19:30:00+00:00,total,153.5,1.81,1.83,1641925227,84.4
+2026-12-11T15:46:49+00:00,1028304600,poland/plk,Enea Abramczyk Astoria Bydgoszcz,Anwil Włocławek,2026-12-12T16:30:00+00:00,moneyline,,1.91,1.8,1641783626,96.4
+2026-12-11T15:46:49+00:00,1028304600,poland/plk,Enea Abramczyk Astoria Bydgoszcz,Anwil Włocławek,2026-12-12T16:30:00+00:00,spread,0.5,1.91,1.8,1641783626,96.4
+2026-12-11T15:46:49+00:00,1028304600,poland/plk,Enea Abramczyk Astoria Bydgoszcz,Anwil Włocławek,2026-12-12T16:30:00+00:00,total,167.5,1.81,1.89,1641783626,96.4
+2026-12-11T15:46:49+00:00,1029837907,poland/plk,Trefl Sopot,Polski Cukier Start Lublin,2026-12-12T18:45:00+00:00,moneyline,,2.25,1.57,1641783712,94.4
+2026-12-11T15:46:49+00:00,1029837907,poland/plk,Trefl Sopot,Polski Cukier Start Lublin,2026-12-12T18:45:00+00:00,spread,3.5,1.79,1.91,1641783712,94.4
+2026-12-11T15:46:49+00:00,1029837907,poland/plk,Trefl Sopot,Polski Cukier Start Lublin,2026-12-12T18:45:00+00:00,total,170.5,1.89,1.81,1641783712,94.4
+2026-12-11T15:46:49+00:00,1028660282,turkey/super_league,Cayirova Belediyesi,Aliaga Petkim Spor,2026-12-11T16:00:00+00:00,moneyline,,1.63,2.14,1641643964,100.0
+2026-12-11T15:46:49+00:00,1028660282,turkey/super_league,Cayirova Belediyesi,Aliaga Petkim Spor,2026-12-11T16:00:00+00:00,spread,-2.5,1.85,1.85,1641643964,100.0
+2026-12-11T15:46:49+00:00,1028660282,turkey/super_league,Cayirova Belediyesi,Aliaga Petkim Spor,2026-12-11T16:00:00+00:00,total,170.5,1.78,1.93,1641643964,100.0
