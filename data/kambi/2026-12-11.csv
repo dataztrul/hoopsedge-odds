@@ -404,3 +404,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T15:52:08+00:00,1028635544,italy/serie_a2,Juvecaserta,Urania Milano,2026-12-11T20:00:00+00:00,total,156.5,1.8,1.84,1641855835,100.0
 2026-12-11T15:52:08+00:00,1028302858,norway/blno,Nidaros Jets,Gimle BBK,2026-12-11T19:00:00+00:00,spread,35.5,1.84,1.86,1641690748,100.0
 2026-12-11T15:52:08+00:00,1028302858,norway/blno,Nidaros Jets,Gimle BBK,2026-12-11T19:00:00+00:00,total,182.5,1.79,1.91,1641690748,100.0
+2026-12-11T15:57:25+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,moneyline,,1.28,3.3,,38.9
+2026-12-11T15:57:25+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:00:00+00:00,spread,-6.5,1.75,1.96,,38.9
+2026-12-11T15:57:25+00:00,1028902613,bulgaria/nbl,Cherno More Ticha,Balkan Botevgrad,2026-12-11T16:02:00+00:00,moneyline,,3.0,1.33,1641644640,94.0
+2026-12-11T15:57:25+00:00,1028902613,bulgaria/nbl,Cherno More Ticha,Balkan Botevgrad,2026-12-11T16:02:00+00:00,spread,6.5,1.83,1.87,1641644640,94.0
+2026-12-11T15:57:25+00:00,1028902613,bulgaria/nbl,Cherno More Ticha,Balkan Botevgrad,2026-12-11T16:02:00+00:00,total,159.5,1.85,1.85,1641644640,94.0
+2026-12-11T15:57:25+00:00,1028302916,norway/blno,Centrum Tigers,TNT Towers,2026-12-12T15:00:00+00:00,moneyline,,1.02,13.0,1641771087,100.0
+2026-12-11T15:57:25+00:00,1028302916,norway/blno,Centrum Tigers,TNT Towers,2026-12-12T15:00:00+00:00,spread,-21.5,1.87,1.83,1641771087,100.0
+2026-12-11T15:57:25+00:00,1028302916,norway/blno,Centrum Tigers,TNT Towers,2026-12-12T15:00:00+00:00,total,178.5,1.87,1.83,1641771087,100.0
