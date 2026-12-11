@@ -624,3 +624,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T19:36:55+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,spread,-2.5,1.82,1.82,1641842881,78.0
 2026-12-11T19:36:55+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,total,154.5,1.82,1.82,1641842881,78.0
 2026-12-11T19:42:12+00:00,1030109423,belgium/top_division_1,Port of Antwerp Giants B,United Basket Woluwe,2026-12-11T20:00:00+00:00,spread,-5.5,1.88,1.82,1641717538,100.0
+2026-12-11T19:47:30+00:00,1028635544,italy/serie_a2,Juvecaserta,Urania Milano,2026-12-11T20:00:00+00:00,spread,-5.5,1.88,1.76,1641855835,100.0
+2026-12-11T19:47:30+00:00,1028635544,italy/serie_a2,Juvecaserta,Urania Milano,2026-12-11T20:00:00+00:00,total,155.5,1.82,1.82,1641855835,100.0
+2026-12-11T19:47:30+00:00,1028697604,spain/leb_oro,Chocolates Trapa Palencia,Gipuzkoa Basket,2026-12-11T20:00:00+00:00,spread,-15.5,1.86,1.79,1641717537,81.1
+2026-12-11T19:47:30+00:00,1028697604,spain/leb_oro,Chocolates Trapa Palencia,Gipuzkoa Basket,2026-12-11T20:00:00+00:00,total,159.5,1.85,1.8,1641717537,81.1
