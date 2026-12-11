@@ -675,3 +675,17 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-11T22:57:10+00:00,1029005595,brazil/nbb,Corinthians-SP,Associacao Bauru Basketball Team,2026-12-11T23:02:00+00:00,total,159.5,1.86,1.84,,36.7
 2026-12-11T23:12:42+00:00,1029741162,turkey/kbsl__w_,Nesibe Aydin (W),Beşiktaş JK İstanbul (W),2026-12-12T11:00:00+00:00,moneyline,,1.45,2.55,1641812205,100.0
 2026-12-11T23:12:42+00:00,1029741162,turkey/kbsl__w_,Nesibe Aydin (W),Beşiktaş JK İstanbul (W),2026-12-12T11:00:00+00:00,spread,-4.5,1.87,1.83,1641812205,100.0
+2026-12-11T23:27:59+00:00,1028280621,czech_republic/nbl,NH Ostrava,BK Pardubice,2026-12-12T16:30:00+00:00,moneyline,,2.48,1.48,1641783630,100.0
+2026-12-11T23:27:59+00:00,1028280621,czech_republic/nbl,NH Ostrava,BK Pardubice,2026-12-12T16:30:00+00:00,spread,4.5,1.82,1.88,1641783630,100.0
+2026-12-11T23:27:59+00:00,1028435649,portugal/lpb,UD Oliveirense,Sporting,2026-12-12T16:00:00+00:00,moneyline,,1.85,1.85,1641771142,100.0
+2026-12-11T23:27:59+00:00,1028435649,portugal/lpb,UD Oliveirense,Sporting,2026-12-12T16:00:00+00:00,spread,0.5,1.85,1.85,1641771142,100.0
+2026-12-11T23:27:59+00:00,1028435649,portugal/lpb,UD Oliveirense,Sporting,2026-12-12T16:00:00+00:00,total,166.5,1.83,1.87,1641771142,100.0
+2026-12-11T23:27:59+00:00,1029396638,turkey/tbl,Goztepe SK,Mersin Spor,2026-12-12T13:30:00+00:00,moneyline,,1.01,26.0,1641755092,88.1
+2026-12-11T23:27:59+00:00,1029396638,turkey/tbl,Goztepe SK,Mersin Spor,2026-12-12T13:30:00+00:00,spread,-25.5,1.88,1.82,1641755092,88.1
+2026-12-11T23:27:59+00:00,1029396638,turkey/tbl,Goztepe SK,Mersin Spor,2026-12-12T13:30:00+00:00,total,165.5,1.86,1.84,1641755092,88.1
+2026-12-11T23:27:59+00:00,1029396642,turkey/tbl,Demir İnşaat Büyükçekmece,Harem Spor Kulübü,2026-12-12T15:00:00+00:00,moneyline,,2.18,1.6,1641771111,85.3
+2026-12-11T23:27:59+00:00,1029396642,turkey/tbl,Demir İnşaat Büyükçekmece,Harem Spor Kulübü,2026-12-12T15:00:00+00:00,spread,2.5,1.87,1.83,1641771111,85.3
+2026-12-11T23:27:59+00:00,1029396642,turkey/tbl,Demir İnşaat Büyükçekmece,Harem Spor Kulübü,2026-12-12T15:00:00+00:00,total,157.5,1.88,1.82,1641771111,85.3
+2026-12-11T23:27:59+00:00,1029396629,turkey/tbl,Ankaragucu Mamak,Keçiören Belediyesi,2026-12-12T15:00:00+00:00,moneyline,,2.43,1.49,1641771112,78.1
+2026-12-11T23:27:59+00:00,1029396629,turkey/tbl,Ankaragucu Mamak,Keçiören Belediyesi,2026-12-12T15:00:00+00:00,spread,4.5,1.8,1.9,1641771112,78.1
+2026-12-11T23:27:59+00:00,1029396629,turkey/tbl,Ankaragucu Mamak,Keçiören Belediyesi,2026-12-12T15:00:00+00:00,total,179.5,2.18,1.61,1641771112,78.1
