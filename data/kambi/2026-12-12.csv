@@ -616,3 +616,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T18:26:44+00:00,1030078418,germany/pro_a,Walter Tigers Tübingen,RheinStars Köln,2026-12-12T18:32:00+00:00,moneyline,,1.28,3.35,1641783711,98.4
 2026-12-12T18:26:44+00:00,1030078418,germany/pro_a,Walter Tigers Tübingen,RheinStars Köln,2026-12-12T18:32:00+00:00,spread,-6.5,1.73,1.98,1641783711,98.4
 2026-12-12T18:26:44+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:32:00+00:00,total,153.5,1.95,1.7,1641842881,78.0
+2026-12-12T18:32:15+00:00,1028635529,italy/serie_a2,Banco di Sardegna Sassari,Real Sebastiani Rieti,2026-12-12T19:30:00+00:00,moneyline,,1.34,2.85,1641925419,83.3
+2026-12-12T18:32:15+00:00,1028635529,italy/serie_a2,Banco di Sardegna Sassari,Real Sebastiani Rieti,2026-12-12T19:30:00+00:00,spread,-4.5,1.68,1.98,1641925419,83.3
+2026-12-12T18:32:15+00:00,1028635554,italy/serie_a2,Basket Mestre,Montecatiniterme Basket,2026-12-12T19:30:00+00:00,moneyline,,1.19,3.9,1641925227,84.4
+2026-12-12T18:32:15+00:00,1028635554,italy/serie_a2,Basket Mestre,Montecatiniterme Basket,2026-12-12T19:30:00+00:00,spread,-9.5,1.88,1.77,1641925227,84.4
