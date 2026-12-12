@@ -274,3 +274,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T11:49:29+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,spread,-3.5,1.8,1.85,1641842881,78.0
 2026-12-12T11:54:48+00:00,1028304595,poland/plk,Zastal Zielona Góra,Arka Gdynia,2026-12-13T11:30:00+00:00,moneyline,,1.68,2.05,1641978826,85.3
 2026-12-12T11:54:48+00:00,1028304595,poland/plk,Zastal Zielona Góra,Arka Gdynia,2026-12-13T11:30:00+00:00,spread,-1.5,1.81,1.9,1641978826,85.3
+2026-12-12T12:00:07+00:00,1029218358,lithuania/lkl,KK Taurage,Žalgiris Kaunas,2026-12-12T15:00:00+00:00,moneyline,,10.0,1.04,1641772775,100.0
+2026-12-12T12:00:07+00:00,1029218358,lithuania/lkl,KK Taurage,Žalgiris Kaunas,2026-12-12T15:00:00+00:00,spread,18.5,1.83,1.87,1641772775,100.0
+2026-12-12T12:00:07+00:00,1029218358,lithuania/lkl,KK Taurage,Žalgiris Kaunas,2026-12-12T15:00:00+00:00,total,169.5,1.8,1.9,1641772775,100.0
