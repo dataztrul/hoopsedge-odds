@@ -596,3 +596,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T18:00:18+00:00,1029082838,israel/super_league,Bnei Herzliya,Maccabi Rishon Le Zion,2026-12-12T18:15:00+00:00,moneyline,,1.77,1.94,1641791299,97.5
 2026-12-12T18:00:18+00:00,1028435645,portugal/lpb,Clube Atletico Queluz,CD Povoa,2026-12-12T18:15:00+00:00,moneyline,,1.72,2.0,1641782047,90.0
 2026-12-12T18:00:18+00:00,1028435645,portugal/lpb,Clube Atletico Queluz,CD Povoa,2026-12-12T18:15:00+00:00,total,162.5,1.92,1.79,1641782047,90.0
+2026-12-12T18:05:36+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,moneyline,,1.87,1.89,,57.7
+2026-12-12T18:05:36+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,spread,-0.5,1.87,1.89,,57.7
