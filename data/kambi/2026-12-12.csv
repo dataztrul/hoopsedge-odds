@@ -609,3 +609,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T18:16:10+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,moneyline,,1.49,2.33,1641842881,78.0
 2026-12-12T18:16:10+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,spread,-3.5,1.8,1.84,1641842881,78.0
 2026-12-12T18:16:10+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,total,154.5,1.94,1.72,1641842881,78.0
+2026-12-12T18:21:27+00:00,1030078422,germany/pro_a,PS Karlsruhe Lions,Paderborn Baskets,2026-12-12T18:30:00+00:00,total,157.5,1.8,1.9,1641791306,100.0
+2026-12-12T18:21:27+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,moneyline,,1.88,1.88,,57.7
+2026-12-12T18:21:27+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,spread,-0.5,1.88,1.88,,57.7
+2026-12-12T18:21:27+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,total,171.5,1.71,2.0,,57.7
