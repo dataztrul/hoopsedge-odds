@@ -1,0 +1,4 @@
+ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_score
+2026-12-12T00:14:20+00:00,1029760800,champions_league_americas,Quimsa,Club Atlético Aguada,2026-12-12T01:10:00+00:00,moneyline,,1.18,4.3,,0.0
+2026-12-12T00:14:20+00:00,1029760800,champions_league_americas,Quimsa,Club Atlético Aguada,2026-12-12T01:10:00+00:00,spread,-11.5,2.05,1.68,,0.0
+2026-12-12T00:14:20+00:00,1029153041,greece/gbl,Peristeri,AEK B.C.,2026-12-12T15:30:00+00:00,total,161.5,2.0,1.71,1641778758,80.0
