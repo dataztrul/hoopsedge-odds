@@ -212,3 +212,17 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T11:06:39+00:00,1028435630,portugal/lpb,SL Benfica,Vitória S.C.,2026-12-12T17:00:00+00:00,total,163.5,1.83,1.87,1641778821,88.9
 2026-12-12T11:11:58+00:00,1028435630,portugal/lpb,SL Benfica,Vitória S.C.,2026-12-12T17:00:00+00:00,spread,-23.5,1.84,1.86,1641778821,88.9
 2026-12-12T11:11:58+00:00,1028435630,portugal/lpb,SL Benfica,Vitória S.C.,2026-12-12T17:00:00+00:00,total,163.5,1.84,1.86,1641778821,88.9
+2026-12-12T11:17:18+00:00,1028280609,czech_republic/nbl,BK Děčín,BK Olomoucko,2026-12-12T17:00:00+00:00,moneyline,,1.03,8.0,1641783651,76.9
+2026-12-12T11:17:18+00:00,1028280609,czech_republic/nbl,BK Děčín,BK Olomoucko,2026-12-12T17:00:00+00:00,spread,-15.5,1.78,1.93,1641783651,76.9
+2026-12-12T11:17:18+00:00,1028280609,czech_republic/nbl,BK Děčín,BK Olomoucko,2026-12-12T17:00:00+00:00,total,158.5,1.86,1.84,1641783651,76.9
+2026-12-12T11:17:18+00:00,1028992803,france/elite,Strasbourg,Gravelines-Dunkerque,2026-12-12T17:00:00+00:00,moneyline,,1.26,3.65,1641783648,100.0
+2026-12-12T11:17:18+00:00,1028992803,france/elite,Strasbourg,Gravelines-Dunkerque,2026-12-12T17:00:00+00:00,spread,-7.5,1.81,1.96,1641783648,100.0
+2026-12-12T11:17:18+00:00,1028992818,france/elite,Nancy SLUC,Saint-Quentin,2026-12-12T17:30:00+00:00,moneyline,,1.17,4.8,1641782021,100.0
+2026-12-12T11:17:18+00:00,1028992818,france/elite,Nancy SLUC,Saint-Quentin,2026-12-12T17:30:00+00:00,spread,-9.5,1.72,2.08,1641782021,100.0
+2026-12-12T11:17:18+00:00,1028992817,france/elite,Nanterre,Limoges CSP,2026-12-12T19:30:00+00:00,moneyline,,1.17,4.7,1641795248,100.0
+2026-12-12T11:17:18+00:00,1028992817,france/elite,Nanterre,Limoges CSP,2026-12-12T19:30:00+00:00,spread,-10.5,1.87,1.89,1641795248,100.0
+2026-12-12T11:17:18+00:00,1028304623,poland/plk,Górnik Zamek Książ Wałbrzych,WKS Śląsk Wrocław,2026-12-12T11:30:00+00:00,spread,-4.5,1.9,1.8,1641729559,76.3
+2026-12-12T11:17:18+00:00,1029837907,poland/plk,Trefl Sopot,Polski Cukier Start Lublin,2026-12-12T18:45:00+00:00,moneyline,,2.02,1.7,1641783712,94.4
+2026-12-12T11:17:18+00:00,1029837907,poland/plk,Trefl Sopot,Polski Cukier Start Lublin,2026-12-12T18:45:00+00:00,spread,1.5,1.88,1.82,1641783712,94.4
+2026-12-12T11:17:18+00:00,1029642477,turkey/super_league,Besiktas,Yukatel Merkezefendi Belediyesi Denizli Basket,2026-12-13T15:00:00+00:00,spread,-12.5,1.8,1.91,1641826466,100.0
+2026-12-12T11:17:18+00:00,1029642477,turkey/super_league,Besiktas,Yukatel Merkezefendi Belediyesi Denizli Basket,2026-12-13T15:00:00+00:00,total,171.5,1.87,1.83,1641826466,100.0
