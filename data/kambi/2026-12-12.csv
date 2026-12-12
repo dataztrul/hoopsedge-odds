@@ -631,3 +631,19 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T18:42:48+00:00,1029566305,germany/bbl-pokal,Würzburg Baskets,FC Bayern München,2026-12-12T19:00:00+00:00,total,164.5,1.97,1.75,1641791327,94.4
 2026-12-12T18:42:48+00:00,1028635238,italy/lega_a,Allianz Trieste,Treviso Basket,2026-12-13T17:00:00+00:00,moneyline,,1.38,2.9,1641836172,100.0
 2026-12-12T18:42:48+00:00,1028635238,italy/lega_a,Allianz Trieste,Treviso Basket,2026-12-13T17:00:00+00:00,spread,-5.5,1.83,1.93,1641836172,100.0
+2026-12-12T18:48:05+00:00,1028130363,bnxt_league,ZZ Leiden,Antwerp Giants,2026-12-12T19:00:00+00:00,moneyline,,7.0,1.05,1641795239,90.0
+2026-12-12T18:48:05+00:00,1028130363,bnxt_league,ZZ Leiden,Antwerp Giants,2026-12-12T19:00:00+00:00,spread,14.5,1.89,1.79,1641795239,90.0
+2026-12-12T18:48:05+00:00,1028130363,bnxt_league,ZZ Leiden,Antwerp Giants,2026-12-12T19:00:00+00:00,total,167.5,1.86,1.82,1641795239,90.0
+2026-12-12T18:48:05+00:00,1029005593,brazil/nbb,São José Basketball,Flamengo,2026-12-12T19:00:00+00:00,moneyline,,5.3,1.12,,44.0
+2026-12-12T18:48:05+00:00,1029005593,brazil/nbb,São José Basketball,Flamengo,2026-12-12T19:00:00+00:00,spread,12.5,1.82,1.88,,44.0
+2026-12-12T18:48:05+00:00,1029005593,brazil/nbb,São José Basketball,Flamengo,2026-12-12T19:00:00+00:00,total,166.5,1.84,1.87,,44.0
+2026-12-12T18:48:05+00:00,1029504614,france/elite_2,Denain,Poitiers Basket 86,2026-12-12T19:00:00+00:00,moneyline,,1.34,2.8,1641783717,100.0
+2026-12-12T18:48:05+00:00,1029504614,france/elite_2,Denain,Poitiers Basket 86,2026-12-12T19:00:00+00:00,spread,-5.5,1.78,1.86,1641783717,100.0
+2026-12-12T18:48:05+00:00,1029566305,germany/bbl-pokal,Würzburg Baskets,FC Bayern München,2026-12-12T19:00:00+00:00,moneyline,,7.5,1.06,1641791327,94.4
+2026-12-12T18:48:05+00:00,1029566305,germany/bbl-pokal,Würzburg Baskets,FC Bayern München,2026-12-12T19:00:00+00:00,spread,14.5,1.93,1.78,1641791327,94.4
+2026-12-12T18:48:05+00:00,1029566305,germany/bbl-pokal,Würzburg Baskets,FC Bayern München,2026-12-12T19:00:00+00:00,total,164.5,1.95,1.75,1641791327,94.4
+2026-12-12T18:48:05+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,spread,0.5,1.88,1.88,,57.7
+2026-12-12T18:48:05+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,total,173.5,1.85,1.85,,57.7
+2026-12-12T18:48:05+00:00,1028635550,italy/serie_a2,Cividale,Giorgio Tesi Group Pistoia,2026-12-12T19:00:00+00:00,moneyline,,1.81,1.83,1641925418,100.0
+2026-12-12T18:48:05+00:00,1028635550,italy/serie_a2,Cividale,Giorgio Tesi Group Pistoia,2026-12-12T19:00:00+00:00,spread,0.5,1.81,1.83,1641925418,100.0
+2026-12-12T18:48:05+00:00,1028635550,italy/serie_a2,Cividale,Giorgio Tesi Group Pistoia,2026-12-12T19:00:00+00:00,total,148.5,1.86,1.78,1641925418,100.0
