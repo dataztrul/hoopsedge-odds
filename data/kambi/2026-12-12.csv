@@ -598,3 +598,14 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T18:00:18+00:00,1028435645,portugal/lpb,Clube Atletico Queluz,CD Povoa,2026-12-12T18:15:00+00:00,total,162.5,1.92,1.79,1641782047,90.0
 2026-12-12T18:05:36+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,moneyline,,1.87,1.89,,57.7
 2026-12-12T18:05:36+00:00,1028635236,italy/lega_a,Dolomiti Energia Trento,Bertram Tortona,2026-12-12T19:00:00+00:00,spread,-0.5,1.87,1.89,,57.7
+2026-12-12T18:16:10+00:00,1030078422,germany/pro_a,PS Karlsruhe Lions,Paderborn Baskets,2026-12-12T18:30:00+00:00,moneyline,,1.49,2.45,1641791306,100.0
+2026-12-12T18:16:10+00:00,1030078422,germany/pro_a,PS Karlsruhe Lions,Paderborn Baskets,2026-12-12T18:30:00+00:00,spread,-3.5,1.79,1.91,1641791306,100.0
+2026-12-12T18:16:10+00:00,1030078422,germany/pro_a,PS Karlsruhe Lions,Paderborn Baskets,2026-12-12T18:30:00+00:00,total,156.5,1.8,1.9,1641791306,100.0
+2026-12-12T18:16:10+00:00,1030078416,germany/pro_a,ETB Miners Essen,Nuremberg Falcons BC,2026-12-12T18:30:00+00:00,moneyline,,1.62,2.15,1642044269,100.0
+2026-12-12T18:16:10+00:00,1030078416,germany/pro_a,ETB Miners Essen,Nuremberg Falcons BC,2026-12-12T18:30:00+00:00,spread,-2.5,1.85,1.85,1642044269,100.0
+2026-12-12T18:16:10+00:00,1030078416,germany/pro_a,ETB Miners Essen,Nuremberg Falcons BC,2026-12-12T18:30:00+00:00,total,161.5,1.9,1.8,1642044269,100.0
+2026-12-12T18:16:10+00:00,1030078418,germany/pro_a,Walter Tigers Tübingen,RheinStars Köln,2026-12-12T18:30:00+00:00,spread,-6.5,1.89,1.82,1641783711,98.4
+2026-12-12T18:16:10+00:00,1030078418,germany/pro_a,Walter Tigers Tübingen,RheinStars Köln,2026-12-12T18:30:00+00:00,total,162.5,1.88,1.82,1641783711,98.4
+2026-12-12T18:16:10+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,moneyline,,1.49,2.33,1641842881,78.0
+2026-12-12T18:16:10+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,spread,-3.5,1.8,1.84,1641842881,78.0
+2026-12-12T18:16:10+00:00,1028697621,spain/leb_oro,Menorca Bàsquet,Rio Ourense Termal,2026-12-12T18:30:00+00:00,total,154.5,1.94,1.72,1641842881,78.0
