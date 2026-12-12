@@ -536,3 +536,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T16:56:10+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,moneyline,,1.81,1.89,1641812253,100.0
 2026-12-12T16:56:10+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,spread,0.5,1.81,1.89,1641812253,100.0
 2026-12-12T16:56:10+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,total,166.5,1.9,1.81,1641812253,100.0
+2026-12-12T17:01:27+00:00,1029082779,israel/super_league,Hapoel Haemek,Hapoel Tel Aviv,2026-12-12T17:15:00+00:00,moneyline,,4.2,1.18,1641782014,100.0
+2026-12-12T17:01:27+00:00,1029082779,israel/super_league,Hapoel Haemek,Hapoel Tel Aviv,2026-12-12T17:15:00+00:00,spread,9.5,1.88,1.82,1641782014,100.0
+2026-12-12T17:01:27+00:00,1028697618,spain/leb_oro,Caja'87 Baloncesto,Lucentum Alicante,2026-12-13T11:30:00+00:00,moneyline,,2.6,1.41,1642077249,90.0
+2026-12-12T17:01:27+00:00,1028697618,spain/leb_oro,Caja'87 Baloncesto,Lucentum Alicante,2026-12-13T11:30:00+00:00,spread,4.5,1.86,1.79,1642077249,90.0
+2026-12-12T17:01:27+00:00,1028697618,spain/leb_oro,Caja'87 Baloncesto,Lucentum Alicante,2026-12-13T11:30:00+00:00,total,157.5,1.84,1.8,1642077249,90.0
