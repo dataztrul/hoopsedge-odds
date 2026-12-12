@@ -461,3 +461,17 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T15:35:58+00:00,1028280621,czech_republic/nbl,NH Ostrava,BK Pardubice,2026-12-12T16:30:00+00:00,total,168.5,1.65,2.1,1641783630,100.0
 2026-12-12T15:41:15+00:00,1028293008,austria/obl,Oberwart Gunners,Allianz Swans Gmunden,2026-12-12T16:30:00+00:00,moneyline,,1.3,3.2,1641778796,100.0
 2026-12-12T15:41:15+00:00,1028293008,austria/obl,Oberwart Gunners,Allianz Swans Gmunden,2026-12-12T16:30:00+00:00,spread,-6.5,1.8,1.91,1641778796,100.0
+2026-12-12T15:46:34+00:00,1028928145,aba_league,FMP Beograd,KK Cedevita Olimpija,2026-12-12T19:00:00+00:00,total,161.5,1.87,1.83,1641782062,100.0
+2026-12-12T15:46:34+00:00,1028293008,austria/obl,Oberwart Gunners,Allianz Swans Gmunden,2026-12-12T16:30:00+00:00,moneyline,,1.24,3.6,1641778796,100.0
+2026-12-12T15:46:34+00:00,1028293008,austria/obl,Oberwart Gunners,Allianz Swans Gmunden,2026-12-12T16:30:00+00:00,spread,-7.5,1.76,1.95,1641778796,100.0
+2026-12-12T15:46:34+00:00,1028902592,bulgaria/nbl,Spartak-Pleven,Botev 2012,2026-12-12T16:00:00+00:00,total,168.5,1.86,1.84,1641772804,100.0
+2026-12-12T15:46:34+00:00,1028435649,portugal/lpb,UD Oliveirense,Sporting,2026-12-12T16:00:00+00:00,moneyline,,1.84,1.86,1641771142,100.0
+2026-12-12T15:46:34+00:00,1028435649,portugal/lpb,UD Oliveirense,Sporting,2026-12-12T16:00:00+00:00,spread,0.5,1.84,1.86,1641771142,100.0
+2026-12-12T15:46:34+00:00,1028435649,portugal/lpb,UD Oliveirense,Sporting,2026-12-12T16:00:00+00:00,total,167.5,1.9,1.8,1641771142,100.0
+2026-12-12T15:46:34+00:00,1029967633,slovakia/extraliga,MBK Handlová,BK Levickí Patrioti,2026-12-12T18:00:00+00:00,moneyline,,2.6,1.44,1641791293,94.1
+2026-12-12T15:46:34+00:00,1029967633,slovakia/extraliga,MBK Handlová,BK Levickí Patrioti,2026-12-12T18:00:00+00:00,spread,4.5,1.88,1.82,1641791293,94.1
+2026-12-12T15:46:34+00:00,1028750450,spain/liga_acb,Rio Breogán,Real Madrid Baloncesto,2026-12-12T20:00:00+00:00,moneyline,,3.45,1.29,1641795150,100.0
+2026-12-12T15:46:34+00:00,1028750450,spain/liga_acb,Rio Breogán,Real Madrid Baloncesto,2026-12-12T20:00:00+00:00,spread,8.5,1.8,1.97,1641795150,100.0
+2026-12-12T15:46:34+00:00,1028803915,united_kingdom/super_league_basketball,Bristol Flyers,Newcastle Eagles,2026-12-13T15:00:00+00:00,moneyline,,1.92,1.79,1641832721,100.0
+2026-12-12T15:46:34+00:00,1028803915,united_kingdom/super_league_basketball,Bristol Flyers,Newcastle Eagles,2026-12-13T15:00:00+00:00,spread,1.5,1.79,1.92,1641832721,100.0
+2026-12-12T15:46:34+00:00,1028803915,united_kingdom/super_league_basketball,Bristol Flyers,Newcastle Eagles,2026-12-13T15:00:00+00:00,total,157.5,1.9,1.8,1641832721,100.0
