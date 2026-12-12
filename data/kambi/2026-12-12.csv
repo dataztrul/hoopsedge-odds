@@ -552,3 +552,19 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-12T17:12:05+00:00,1030101700,portugal/proliga,Vasco Da Gama (POR),Sport Lisboa Benfica B,2026-12-13T16:00:00+00:00,moneyline,,1.17,4.4,1641832807,83.3
 2026-12-12T17:12:05+00:00,1030101700,portugal/proliga,Vasco Da Gama (POR),Sport Lisboa Benfica B,2026-12-13T16:00:00+00:00,spread,-10.5,1.88,1.82,1641832807,83.3
 2026-12-12T17:12:05+00:00,1030101700,portugal/proliga,Vasco Da Gama (POR),Sport Lisboa Benfica B,2026-12-13T16:00:00+00:00,total,160.5,1.88,1.82,1641832807,83.3
+2026-12-12T17:17:25+00:00,1028293019,austria/obl,Pirlo Kufstein Towers,SKN St. Pölten,2026-12-12T17:30:00+00:00,moneyline,,1.77,1.94,1641969996,100.0
+2026-12-12T17:17:25+00:00,1028293019,austria/obl,Pirlo Kufstein Towers,SKN St. Pölten,2026-12-12T17:30:00+00:00,spread,-1.5,1.9,1.81,1641969996,100.0
+2026-12-12T17:17:25+00:00,1028293019,austria/obl,Pirlo Kufstein Towers,SKN St. Pölten,2026-12-12T17:30:00+00:00,total,168.5,1.72,2.0,1641969996,100.0
+2026-12-12T17:17:25+00:00,1028992819,france/elite,Elan Chalon,Le Mans BC,2026-12-12T17:30:00+00:00,spread,-2.5,1.84,1.92,1641782022,100.0
+2026-12-12T17:17:25+00:00,1028992819,france/elite,Elan Chalon,Le Mans BC,2026-12-12T17:30:00+00:00,total,179.5,1.88,1.82,1641782022,100.0
+2026-12-12T17:17:25+00:00,1028992818,france/elite,Nancy SLUC,Saint-Quentin,2026-12-12T17:30:00+00:00,spread,-10.5,1.83,1.94,1641782021,100.0
+2026-12-12T17:17:25+00:00,1028992818,france/elite,Nancy SLUC,Saint-Quentin,2026-12-12T17:30:00+00:00,total,173.5,1.87,1.83,1641782021,100.0
+2026-12-12T17:17:25+00:00,1030078425,germany/pro_a,Eisbären Bremerhaven,Baskets Koblenz,2026-12-12T17:30:00+00:00,total,166.5,1.89,1.81,1641782025,100.0
+2026-12-12T17:17:25+00:00,1029082836,israel/super_league,Ironi Ness Ziona,Hapoel Jerusalem,2026-12-13T16:30:00+00:00,moneyline,,2.95,1.34,1641836149,100.0
+2026-12-12T17:17:25+00:00,1029082836,israel/super_league,Ironi Ness Ziona,Hapoel Jerusalem,2026-12-13T16:30:00+00:00,spread,6.5,1.8,1.9,1641836149,100.0
+2026-12-12T17:17:25+00:00,1029082836,israel/super_league,Ironi Ness Ziona,Hapoel Jerusalem,2026-12-13T16:30:00+00:00,total,156.5,1.84,1.86,1641836149,100.0
+2026-12-12T17:17:25+00:00,1028697598,spain/leb_oro,Baloncesto Fuenlabrada,Oviedo CB,2026-12-12T17:30:00+00:00,moneyline,,1.27,3.2,1641783680,100.0
+2026-12-12T17:17:25+00:00,1028697598,spain/leb_oro,Baloncesto Fuenlabrada,Oviedo CB,2026-12-12T17:30:00+00:00,spread,-7.5,1.88,1.76,1641783680,100.0
+2026-12-12T17:17:25+00:00,1029642468,turkey/super_league,Galatasaray S.K.,Anadolu Efes,2026-12-12T17:30:00+00:00,moneyline,,1.58,2.2,1641783676,100.0
+2026-12-12T17:17:25+00:00,1029642468,turkey/super_league,Galatasaray S.K.,Anadolu Efes,2026-12-12T17:30:00+00:00,spread,-2.5,1.8,1.9,1641783676,100.0
+2026-12-12T17:17:25+00:00,1029642468,turkey/super_league,Galatasaray S.K.,Anadolu Efes,2026-12-12T17:30:00+00:00,total,167.5,1.63,2.12,1641783676,100.0
