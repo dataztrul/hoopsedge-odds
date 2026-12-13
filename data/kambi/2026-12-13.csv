@@ -134,3 +134,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T10:55:03+00:00,1029153052,greece/gbl,Olympiacos BC,PAOK Thessaloniki BC,2026-12-13T11:00:00+00:00,total,156.5,1.87,1.83,1641812219,95.0
 2026-12-13T10:55:03+00:00,1030192747,spain/liga_acb,Leyma Coruña,Saski Baskonia,2026-12-13T11:30:00+00:00,spread,5.5,1.85,1.91,1641811947,86.4
 2026-12-13T11:00:17+00:00,1029153052,greece/gbl,Olympiacos BC,PAOK Thessaloniki BC,2026-12-13T11:04:00+00:00,total,156.5,1.85,1.85,1641812219,95.0
+2026-12-13T11:05:31+00:00,1030192747,spain/liga_acb,Leyma Coruña,Saski Baskonia,2026-12-13T11:30:00+00:00,moneyline,,2.9,1.38,1641811947,86.4
+2026-12-13T11:05:31+00:00,1030192747,spain/liga_acb,Leyma Coruña,Saski Baskonia,2026-12-13T11:30:00+00:00,spread,5.5,1.95,1.82,1641811947,86.4
+2026-12-13T11:05:31+00:00,1030192747,spain/liga_acb,Leyma Coruña,Saski Baskonia,2026-12-13T11:30:00+00:00,total,188.5,1.85,1.85,1641811947,86.4
