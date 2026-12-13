@@ -121,3 +121,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T10:33:56+00:00,1028697618,spain/leb_oro,Caja'87 Baloncesto,Lucentum Alicante,2026-12-13T11:30:00+00:00,total,157.5,1.94,1.72,1642077249,90.0
 2026-12-13T10:33:56+00:00,1030192747,spain/liga_acb,Leyma Coruña,Saski Baskonia,2026-12-13T11:30:00+00:00,moneyline,,2.7,1.44,1641811947,86.4
 2026-12-13T10:33:56+00:00,1030192747,spain/liga_acb,Leyma Coruña,Saski Baskonia,2026-12-13T11:30:00+00:00,spread,5.5,1.85,1.92,1641811947,86.4
+2026-12-13T10:39:21+00:00,1029153052,greece/gbl,Olympiacos BC,PAOK Thessaloniki BC,2026-12-13T11:00:00+00:00,moneyline,,1.38,2.95,1641812219,95.0
+2026-12-13T10:39:21+00:00,1029153052,greece/gbl,Olympiacos BC,PAOK Thessaloniki BC,2026-12-13T11:00:00+00:00,spread,-5.5,1.8,1.88,1641812219,95.0
+2026-12-13T10:39:21+00:00,1029153052,greece/gbl,Olympiacos BC,PAOK Thessaloniki BC,2026-12-13T11:00:00+00:00,total,157.5,1.86,1.84,1641812219,95.0
+2026-12-13T10:39:21+00:00,1030192747,spain/liga_acb,Leyma Coruña,Saski Baskonia,2026-12-13T11:30:00+00:00,total,189.5,1.92,1.78,1641811947,86.4
