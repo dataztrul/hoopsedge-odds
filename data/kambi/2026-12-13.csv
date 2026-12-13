@@ -87,3 +87,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T08:06:37+00:00,1028927785,aba_league,BC Dubai,KD Ilirija,2026-12-13T09:00:00+00:00,spread,-20.5,1.7,2.04,1641805461,100.0
 2026-12-13T08:06:37+00:00,1028312528,finland/korisliiga,Helsinki Seagulls,Tapiolan Honka,2026-12-13T15:00:00+00:00,moneyline,,1.21,4.2,1641832726,82.0
 2026-12-13T08:06:37+00:00,1028312528,finland/korisliiga,Helsinki Seagulls,Tapiolan Honka,2026-12-13T15:00:00+00:00,spread,-7.5,1.62,2.25,1641832726,82.0
+2026-12-13T08:48:40+00:00,1028927785,aba_league,BC Dubai,KD Ilirija,2026-12-13T09:00:00+00:00,spread,-22.5,1.76,1.94,1641805461,100.0
+2026-12-13T08:48:40+00:00,1028927785,aba_league,BC Dubai,KD Ilirija,2026-12-13T09:00:00+00:00,total,166.5,1.84,1.86,1641805461,100.0
