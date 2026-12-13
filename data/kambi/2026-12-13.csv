@@ -42,3 +42,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T07:03:01+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,moneyline,,2.5,1.52,,27.3
 2026-12-13T07:03:01+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,spread,4.5,1.86,1.94,,27.3
 2026-12-13T07:03:01+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,total,179.5,1.94,1.86,,27.3
+2026-12-13T07:08:17+00:00,1028562946,euroleague,Anadolu Efes,Partizan Belgrade,2026-12-15T17:15:00+00:00,moneyline,,1.47,2.7,,33.3
+2026-12-13T07:08:17+00:00,1028562946,euroleague,Anadolu Efes,Partizan Belgrade,2026-12-15T17:15:00+00:00,spread,-4.5,1.86,1.94,,33.3
+2026-12-13T07:08:17+00:00,1028562946,euroleague,Anadolu Efes,Partizan Belgrade,2026-12-15T17:15:00+00:00,total,171.5,1.87,1.93,,33.3
