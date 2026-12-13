@@ -169,3 +169,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T11:47:51+00:00,1028635238,italy/lega_a,Allianz Trieste,Treviso Basket,2026-12-13T17:00:00+00:00,total,180.5,1.74,1.97,1641836172,100.0
 2026-12-13T11:47:51+00:00,1029396630,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Balikesir Buyuksehir Belediyespor,2026-12-13T12:00:00+00:00,spread,-5.5,1.83,1.87,1641812246,72.6
 2026-12-13T11:47:51+00:00,1029396630,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Balikesir Buyuksehir Belediyespor,2026-12-13T12:00:00+00:00,total,166.5,1.86,1.84,1641812246,72.6
+2026-12-13T11:53:05+00:00,1028173981,sweden/basketligan__w_,KFUM Östersund Basket (W),Högsbo Basket (W),2026-12-13T13:00:00+00:00,moneyline,,1.02,13.0,1641824968,100.0
+2026-12-13T11:53:05+00:00,1028173981,sweden/basketligan__w_,KFUM Östersund Basket (W),Högsbo Basket (W),2026-12-13T13:00:00+00:00,spread,-18.5,1.7,2.02,1641824968,100.0
+2026-12-13T11:53:05+00:00,1028173981,sweden/basketligan__w_,KFUM Östersund Basket (W),Högsbo Basket (W),2026-12-13T13:00:00+00:00,total,151.5,1.84,1.86,1641824968,100.0
