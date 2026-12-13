@@ -112,3 +112,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T10:07:42+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,moneyline,,1.98,1.73,1641812253,100.0
 2026-12-13T10:07:42+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,spread,0.5,1.98,1.73,1641812253,100.0
 2026-12-13T10:07:42+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,total,166.5,1.89,1.81,1641812253,100.0
+2026-12-13T10:12:55+00:00,1028803913,united_kingdom/super_league_basketball,Leicester Riders,Caledonia Gladiators,2026-12-13T16:00:00+00:00,moneyline,,1.5,2.38,1641834741,100.0
+2026-12-13T10:12:55+00:00,1028803913,united_kingdom/super_league_basketball,Leicester Riders,Caledonia Gladiators,2026-12-13T16:00:00+00:00,spread,-5.5,2.06,1.68,1641834741,100.0
