@@ -297,3 +297,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T15:50:54+00:00,1029288186,united_kingdom/super_league_basketball,Liverpool,London Lions,2026-12-13T16:00:00+00:00,moneyline,,2.3,1.54,1641837506,100.0
 2026-12-13T15:50:54+00:00,1029288186,united_kingdom/super_league_basketball,Liverpool,London Lions,2026-12-13T16:00:00+00:00,spread,2.5,1.97,1.75,1641837506,100.0
 2026-12-13T15:50:54+00:00,1029288186,united_kingdom/super_league_basketball,Liverpool,London Lions,2026-12-13T16:00:00+00:00,total,160.5,1.9,1.81,1641837506,100.0
+2026-12-13T15:56:19+00:00,1028280613,czech_republic/nbl,Sokol Pisek,USK Praha,2026-12-13T16:00:00+00:00,moneyline,,1.13,5.1,,68.7
+2026-12-13T15:56:19+00:00,1028280613,czech_republic/nbl,Sokol Pisek,USK Praha,2026-12-13T16:00:00+00:00,spread,-11.5,1.76,1.95,,68.7
+2026-12-13T15:56:19+00:00,1029288186,united_kingdom/super_league_basketball,Liverpool,London Lions,2026-12-13T16:00:00+00:00,moneyline,,2.08,1.66,1641837506,100.0
+2026-12-13T15:56:19+00:00,1029288186,united_kingdom/super_league_basketball,Liverpool,London Lions,2026-12-13T16:00:00+00:00,spread,2.5,1.8,1.9,1641837506,100.0
