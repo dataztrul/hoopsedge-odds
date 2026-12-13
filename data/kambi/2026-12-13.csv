@@ -98,3 +98,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T09:41:17+00:00,1028293022,austria/obl,UBSC Graz,Kapfenberg Bulls,2026-12-13T16:30:00+00:00,moneyline,,2.38,1.5,1641834758,100.0
 2026-12-13T09:41:17+00:00,1028293022,austria/obl,UBSC Graz,Kapfenberg Bulls,2026-12-13T16:30:00+00:00,spread,3.5,1.89,1.82,1641834758,100.0
 2026-12-13T09:41:17+00:00,1028293022,austria/obl,UBSC Graz,Kapfenberg Bulls,2026-12-13T16:30:00+00:00,total,174.5,1.86,1.84,1641834758,100.0
+2026-12-13T09:46:31+00:00,1028660286,turkey/super_league,TÜRK Telekom,Trabzonspor BK,2026-12-13T10:00:00+00:00,moneyline,,1.16,4.6,1641809857,100.0
+2026-12-13T09:46:31+00:00,1028660286,turkey/super_league,TÜRK Telekom,Trabzonspor BK,2026-12-13T10:00:00+00:00,spread,-10.5,1.85,1.85,1641809857,100.0
+2026-12-13T09:46:31+00:00,1028660286,turkey/super_league,TÜRK Telekom,Trabzonspor BK,2026-12-13T10:00:00+00:00,total,165.5,1.89,1.82,1641809857,100.0
