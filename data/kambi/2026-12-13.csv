@@ -385,3 +385,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T18:42:24+00:00,1029082793,israel/super_league,Ironi Ramat Gan,Maccabi Tel Aviv,2026-12-13T18:55:00+00:00,total,170.5,1.84,1.86,1641839335,100.0
 2026-12-13T18:47:31+00:00,1029082843,israel/super_league,Maccabi Ashdod,Hapoel Eilat B.C,2026-12-14T18:05:00+00:00,moneyline,,1.89,1.81,1641849836,100.0
 2026-12-13T18:47:31+00:00,1029082843,israel/super_league,Maccabi Ashdod,Hapoel Eilat B.C,2026-12-14T18:05:00+00:00,spread,-1.5,2.02,1.7,1641849836,100.0
+2026-12-13T18:52:37+00:00,1029082793,israel/super_league,Ironi Ramat Gan,Maccabi Tel Aviv,2026-12-13T18:57:00+00:00,moneyline,,6.25,1.08,1641839335,100.0
+2026-12-13T18:52:37+00:00,1029082793,israel/super_league,Ironi Ramat Gan,Maccabi Tel Aviv,2026-12-13T18:57:00+00:00,spread,13.5,1.95,1.75,1641839335,100.0
