@@ -182,3 +182,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-13T12:08:49+00:00,1028803914,united_kingdom/super_league_basketball,Manchester Basketball,Surrey 89ers,2026-12-13T16:00:00+00:00,spread,-4.5,1.82,1.88,1641834739,100.0
 2026-12-13T12:14:15+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,moneyline,,2.2,1.6,1641812253,100.0
 2026-12-13T12:14:15+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,spread,2.5,1.88,1.82,1641812253,100.0
+2026-12-13T12:19:30+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,spread,2.5,1.9,1.8,1641812253,100.0
+2026-12-13T12:19:30+00:00,1028660280,turkey/super_league,Bursaspor,Esenler Erokspor,2026-12-13T12:30:00+00:00,total,171.5,1.86,1.84,1641812253,100.0
