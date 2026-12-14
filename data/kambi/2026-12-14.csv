@@ -133,3 +133,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-14T08:15:36+00:00,1028562668,euroleague,Fenerbahce SK,Hapoel Tel Aviv,2026-12-15T19:15:00+00:00,total,168.5,1.93,1.87,,38.8
 2026-12-14T08:15:36+00:00,1027960425,sweden/basketligan,Jämtland Basket,Uppsala Basket,2026-12-15T18:04:00+00:00,spread,-17.5,1.86,1.84,1641915922,100.0
 2026-12-14T08:15:36+00:00,1027960425,sweden/basketligan,Jämtland Basket,Uppsala Basket,2026-12-15T18:04:00+00:00,total,174.5,1.67,2.08,1641915922,100.0
+2026-12-14T08:25:45+00:00,1028562680,euroleague,Real Madrid Baloncesto,FC Bayern München,2026-12-15T19:45:00+00:00,spread,-13.5,1.96,1.84,,46.2
+2026-12-14T08:25:45+00:00,1028562680,euroleague,Real Madrid Baloncesto,FC Bayern München,2026-12-15T19:45:00+00:00,total,180.5,1.91,1.89,,46.2
