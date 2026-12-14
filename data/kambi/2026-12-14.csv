@@ -244,3 +244,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-14T17:55:53+00:00,1029082843,israel/super_league,Maccabi Ashdod,Hapoel Eilat B.C,2026-12-14T18:05:00+00:00,moneyline,,1.91,1.8,1641849836,100.0
 2026-12-14T17:55:53+00:00,1029082843,israel/super_league,Maccabi Ashdod,Hapoel Eilat B.C,2026-12-14T18:05:00+00:00,spread,0.5,1.91,1.8,1641849836,100.0
 2026-12-14T17:55:53+00:00,1029082843,israel/super_league,Maccabi Ashdod,Hapoel Eilat B.C,2026-12-14T18:05:00+00:00,total,162.5,1.88,1.82,1641849836,100.0
+2026-12-14T18:01:01+00:00,1030211952,israel/super_league,Ironi Kiryat Ata,Hapoel Holon,2026-12-14T18:15:00+00:00,moneyline,,2.85,1.37,1641869962,87.1
+2026-12-14T18:01:01+00:00,1030211952,israel/super_league,Ironi Kiryat Ata,Hapoel Holon,2026-12-14T18:15:00+00:00,spread,5.5,1.9,1.81,1641869962,87.1
