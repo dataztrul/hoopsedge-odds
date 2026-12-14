@@ -17,3 +17,13 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-14T02:29:23+00:00,1028405461,eurocup,Rostock Seawolves,Le Mans BC,2026-12-15T19:00:00+00:00,moneyline,,2.0,1.73,,46.7
 2026-12-14T02:29:23+00:00,1028405461,eurocup,Rostock Seawolves,Le Mans BC,2026-12-15T19:00:00+00:00,spread,1.5,1.88,1.88,,46.7
 2026-12-14T02:29:23+00:00,1028405461,eurocup,Rostock Seawolves,Le Mans BC,2026-12-15T19:00:00+00:00,total,165.5,1.87,1.83,,46.7
+2026-12-14T02:44:29+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,moneyline,,2.28,1.62,,46.1
+2026-12-14T02:44:29+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,spread,3.5,1.84,1.96,,46.1
+2026-12-14T02:44:29+00:00,1028562679,euroleague,Paris Basket,Olympiacos BC,2026-12-15T19:45:00+00:00,moneyline,,2.1,1.73,,38.3
+2026-12-14T02:44:29+00:00,1028562679,euroleague,Paris Basket,Olympiacos BC,2026-12-15T19:45:00+00:00,spread,1.5,1.95,1.85,,38.3
+2026-12-14T02:44:29+00:00,1028562679,euroleague,Paris Basket,Olympiacos BC,2026-12-15T19:45:00+00:00,total,175.5,1.9,1.9,,38.3
+2026-12-14T02:44:29+00:00,1028405461,eurocup,Rostock Seawolves,Le Mans BC,2026-12-15T19:00:00+00:00,moneyline,,1.96,1.77,,46.7
+2026-12-14T02:44:29+00:00,1028405461,eurocup,Rostock Seawolves,Le Mans BC,2026-12-15T19:00:00+00:00,spread,1.5,1.84,1.92,,46.7
+2026-12-14T02:44:29+00:00,1028405605,eurocup,BAXI Manresa,Bahcesehir Koleji,2026-12-15T19:30:00+00:00,moneyline,,3.1,1.33,,39.1
+2026-12-14T02:44:29+00:00,1028405605,eurocup,BAXI Manresa,Bahcesehir Koleji,2026-12-15T19:30:00+00:00,spread,6.5,1.88,1.88,,39.1
+2026-12-14T02:44:29+00:00,1028405605,eurocup,BAXI Manresa,Bahcesehir Koleji,2026-12-15T19:30:00+00:00,total,171.5,1.82,1.88,,39.1
