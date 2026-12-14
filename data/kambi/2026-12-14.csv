@@ -178,3 +178,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-14T09:47:35+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,spread,-0.5,1.89,1.91,1641876492,100.0
 2026-12-14T09:47:35+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,total,176.5,1.93,1.87,1641876492,100.0
 2026-12-14T09:47:35+00:00,1029005608,brazil/nbb,Caxias do Sul,União Corinthians,2026-12-14T22:30:00+00:00,total,146.5,2.1,1.65,,38.2
+2026-12-14T09:57:43+00:00,1030211952,israel/super_league,Ironi Kiryat Ata,Hapoel Holon,2026-12-14T18:15:00+00:00,moneyline,,2.88,1.36,1641869962,87.1
+2026-12-14T09:57:43+00:00,1030211952,israel/super_league,Ironi Kiryat Ata,Hapoel Holon,2026-12-14T18:15:00+00:00,spread,5.5,1.9,1.8,1641869962,87.1
