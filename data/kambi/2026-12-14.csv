@@ -255,3 +255,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-14T19:34:12+00:00,1029005608,brazil/nbb,Caxias do Sul,União Corinthians,2026-12-14T22:30:00+00:00,spread,5.5,1.87,1.83,,38.2
 2026-12-14T19:34:12+00:00,1029005608,brazil/nbb,Caxias do Sul,União Corinthians,2026-12-14T22:30:00+00:00,total,141.5,1.85,1.85,,38.2
 2026-12-14T19:54:44+00:00,1029005608,brazil/nbb,Caxias do Sul,União Corinthians,2026-12-14T22:30:00+00:00,total,141.5,1.95,1.76,,38.2
+2026-12-14T20:25:17+00:00,1027960412,sweden/basketligan,Södertälje Kings,Norrköping Dolphins,2026-12-15T18:04:00+00:00,moneyline,,2.08,1.66,1641915923,91.7
+2026-12-14T20:25:17+00:00,1027960412,sweden/basketligan,Södertälje Kings,Norrköping Dolphins,2026-12-15T18:04:00+00:00,spread,3.5,1.68,2.05,1641915923,91.7
+2026-12-14T20:25:17+00:00,1027960412,sweden/basketligan,Södertälje Kings,Norrköping Dolphins,2026-12-15T18:04:00+00:00,total,163.5,2.1,1.65,1641915923,91.7
