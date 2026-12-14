@@ -109,3 +109,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-14T07:24:23+00:00,1028562946,euroleague,Anadolu Efes,Partizan Belgrade,2026-12-15T17:15:00+00:00,moneyline,,1.4,2.95,,42.6
 2026-12-14T07:24:23+00:00,1028562946,euroleague,Anadolu Efes,Partizan Belgrade,2026-12-15T17:15:00+00:00,spread,-5.5,1.89,1.91,,42.6
 2026-12-14T07:24:23+00:00,1028562946,euroleague,Anadolu Efes,Partizan Belgrade,2026-12-15T17:15:00+00:00,total,171.5,1.87,1.93,,42.6
+2026-12-14T07:34:45+00:00,1028562946,euroleague,Anadolu Efes,Partizan Belgrade,2026-12-15T17:15:00+00:00,moneyline,,1.43,2.85,,42.6
+2026-12-14T07:34:45+00:00,1028562946,euroleague,Anadolu Efes,Partizan Belgrade,2026-12-15T17:15:00+00:00,spread,-5.5,1.92,1.88,,42.6
+2026-12-14T07:34:45+00:00,1028562668,euroleague,Fenerbahce SK,Hapoel Tel Aviv,2026-12-15T19:15:00+00:00,spread,-6.5,1.96,1.84,,38.8
+2026-12-14T07:34:45+00:00,1028562668,euroleague,Fenerbahce SK,Hapoel Tel Aviv,2026-12-15T19:15:00+00:00,total,168.5,1.9,1.9,,38.8
+2026-12-14T07:34:45+00:00,1028300985,denmark/basketligaen,Holbaek-Stenhus,Team Fog Næstved,2026-12-15T18:00:00+00:00,spread,22.5,1.9,1.8,1641912243,95.5
+2026-12-14T07:34:45+00:00,1028300985,denmark/basketligaen,Holbaek-Stenhus,Team Fog Næstved,2026-12-15T18:00:00+00:00,total,171.5,1.81,1.89,1641912243,95.5
