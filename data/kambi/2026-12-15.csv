@@ -209,3 +209,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T11:16:38+00:00,1029299417,fiba_europe_cup,AO Mykonos BC,VEF Riga,2026-12-15T17:00:00+00:00,spread,-3.5,1.68,2.05,1641901425,100.0
 2026-12-15T11:16:38+00:00,1028312577,finland/korisliiga,Kipina,Bisons Loimaa,2026-12-16T16:30:00+00:00,moneyline,,1.2,4.3,1641970329,100.0
 2026-12-15T11:16:38+00:00,1028312577,finland/korisliiga,Kipina,Bisons Loimaa,2026-12-16T16:30:00+00:00,spread,-8.5,1.72,2.07,1641970329,100.0
+2026-12-15T11:26:48+00:00,1029005587,brazil/nbb,Botafogo,CA Paulistano,2026-12-15T23:00:00+00:00,total,156.5,1.85,1.85,,27.3
+2026-12-15T11:26:48+00:00,1028635548,italy/serie_a2,Juvi Cremona,Rinascita Basket Rimini,2026-12-16T19:30:00+00:00,moneyline,,3.05,1.3,1642177285,100.0
+2026-12-15T11:26:48+00:00,1028635548,italy/serie_a2,Juvi Cremona,Rinascita Basket Rimini,2026-12-16T19:30:00+00:00,spread,6.5,1.82,1.82,1642177285,100.0
+2026-12-15T11:26:48+00:00,1028635548,italy/serie_a2,Juvi Cremona,Rinascita Basket Rimini,2026-12-16T19:30:00+00:00,total,157.5,1.82,1.82,1642177285,100.0
