@@ -163,3 +163,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T08:48:50+00:00,1029299282,fiba_europe_cup,BC Oostende,Zastal Zielona Góra,2026-12-15T19:30:00+00:00,moneyline,,1.7,2.04,1641912281,100.0
 2026-12-15T08:48:50+00:00,1029299282,fiba_europe_cup,BC Oostende,Zastal Zielona Góra,2026-12-15T19:30:00+00:00,spread,-1.5,1.81,1.89,1641912281,100.0
 2026-12-15T08:48:50+00:00,1029299282,fiba_europe_cup,BC Oostende,Zastal Zielona Góra,2026-12-15T19:30:00+00:00,total,161.5,1.76,1.95,1641912281,100.0
+2026-12-15T09:03:59+00:00,1028562680,euroleague,Real Madrid Baloncesto,FC Bayern München,2026-12-15T19:45:00+00:00,spread,-14.5,1.86,1.94,1641876493,94.4
+2026-12-15T09:03:59+00:00,1028562680,euroleague,Real Madrid Baloncesto,FC Bayern München,2026-12-15T19:45:00+00:00,total,184.5,1.93,1.87,1641876493,94.4
+2026-12-15T09:03:59+00:00,1029299394,fiba_europe_cup,Bigbank/Kalev,Manchester Basketball,2026-12-15T17:30:00+00:00,total,167.5,1.65,2.1,1641901444,81.2
