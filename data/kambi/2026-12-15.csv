@@ -521,3 +521,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T22:37:40+00:00,1030231067,eurocup,KK Bosna,Ulm Basketball,2026-12-16T18:30:00+00:00,moneyline,,1.72,2.02,,47.3
 2026-12-15T22:37:40+00:00,1030231067,eurocup,KK Bosna,Ulm Basketball,2026-12-16T18:30:00+00:00,spread,-1.5,1.86,1.9,,47.3
 2026-12-15T22:37:40+00:00,1030231067,eurocup,KK Bosna,Ulm Basketball,2026-12-16T18:30:00+00:00,total,170.5,1.87,1.83,,47.3
+2026-12-15T22:53:02+00:00,1029005585,brazil/nbb,Flamengo,Corinthians-SP,2026-12-15T23:00:00+00:00,spread,-11.5,1.89,1.81,,23.6
+2026-12-15T22:53:02+00:00,1029005585,brazil/nbb,Flamengo,Corinthians-SP,2026-12-15T23:00:00+00:00,total,164.5,1.98,1.73,,23.6
+2026-12-15T22:53:02+00:00,1029005587,brazil/nbb,Botafogo,CA Paulistano,2026-12-15T23:00:00+00:00,moneyline,,2.35,1.53,,27.3
+2026-12-15T22:53:02+00:00,1029005587,brazil/nbb,Botafogo,CA Paulistano,2026-12-15T23:00:00+00:00,total,156.5,1.95,1.77,,27.3
