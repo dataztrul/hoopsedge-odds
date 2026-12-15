@@ -236,3 +236,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T12:28:07+00:00,1028492409,fiba_champions_league,Porto,Bnei Herzliya,2026-12-16T19:30:00+00:00,moneyline,,1.49,2.55,1641978753,100.0
 2026-12-15T12:28:07+00:00,1028492409,fiba_champions_league,Porto,Bnei Herzliya,2026-12-16T19:30:00+00:00,spread,-3.5,1.78,1.98,1641978753,100.0
 2026-12-15T12:28:07+00:00,1028492409,fiba_champions_league,Porto,Bnei Herzliya,2026-12-16T19:30:00+00:00,total,163.5,1.83,1.87,1641978753,100.0
+2026-12-15T12:38:17+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,moneyline,,2.08,1.74,1641876492,100.0
+2026-12-15T12:38:17+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,spread,1.5,1.94,1.86,1641876492,100.0
+2026-12-15T12:38:17+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,total,177.5,1.89,1.91,1641876492,100.0
+2026-12-15T12:38:17+00:00,1028562675,euroleague,Valencia Basket Club,BC Dubai,2026-12-15T19:30:00+00:00,total,182.5,1.9,1.9,1641876593,100.0
+2026-12-15T12:38:17+00:00,1028635528,italy/serie_a2,Banco di Sardegna Sassari,Happy Casa Brindisi,2026-12-16T19:30:00+00:00,moneyline,,1.44,2.48,1642177284,73.3
+2026-12-15T12:38:17+00:00,1028635528,italy/serie_a2,Banco di Sardegna Sassari,Happy Casa Brindisi,2026-12-16T19:30:00+00:00,spread,-4.5,1.85,1.79,1642177284,73.3
+2026-12-15T12:38:17+00:00,1028635528,italy/serie_a2,Banco di Sardegna Sassari,Happy Casa Brindisi,2026-12-16T19:30:00+00:00,total,155.5,1.8,1.84,1642177284,73.3
