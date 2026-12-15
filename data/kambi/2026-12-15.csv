@@ -34,3 +34,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T05:04:29+00:00,1029262843,fiba_europe_cup,Yukatel Merkezefendi Belediyesi Denizli Basket,Absheron Lions,2026-12-15T17:00:00+00:00,moneyline,,1.07,6.5,,41.1
 2026-12-15T05:04:29+00:00,1029262843,fiba_europe_cup,Yukatel Merkezefendi Belediyesi Denizli Basket,Absheron Lions,2026-12-15T17:00:00+00:00,spread,-14.5,1.83,1.87,,41.1
 2026-12-15T05:04:29+00:00,1029262843,fiba_europe_cup,Yukatel Merkezefendi Belediyesi Denizli Basket,Absheron Lions,2026-12-15T17:00:00+00:00,total,169.5,1.88,1.82,,41.1
+2026-12-15T05:19:40+00:00,1029299417,fiba_europe_cup,AO Mykonos BC,VEF Riga,2026-12-15T17:00:00+00:00,moneyline,,1.64,2.12,,36.7
+2026-12-15T05:19:40+00:00,1029299417,fiba_europe_cup,AO Mykonos BC,VEF Riga,2026-12-15T17:00:00+00:00,spread,-2.5,1.86,1.84,,36.7
+2026-12-15T05:19:40+00:00,1029299417,fiba_europe_cup,AO Mykonos BC,VEF Riga,2026-12-15T17:00:00+00:00,total,165.5,1.88,1.82,,36.7
+2026-12-15T05:19:40+00:00,1029659372,israel/liga_leumit,Hapoel Hevel Modiin,Maccabi Kiryat Motzkin,2026-12-15T17:30:00+00:00,moneyline,,1.32,3.1,1641901407,100.0
+2026-12-15T05:19:40+00:00,1029659372,israel/liga_leumit,Hapoel Hevel Modiin,Maccabi Kiryat Motzkin,2026-12-15T17:30:00+00:00,spread,-6.5,1.83,1.87,1641901407,100.0
