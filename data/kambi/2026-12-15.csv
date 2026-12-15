@@ -542,3 +542,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T23:38:45+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,moneyline,,1.15,5.4,,33.8
 2026-12-15T23:38:45+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,spread,-11.5,1.87,1.93,,33.8
 2026-12-15T23:38:45+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,total,169.5,1.87,1.93,,33.8
+2026-12-15T23:54:08+00:00,1028562688,euroleague,Besiktas,Milano,2026-12-16T17:00:00+00:00,moneyline,,1.87,1.93,1641916490,100.0
+2026-12-15T23:54:08+00:00,1028562688,euroleague,Besiktas,Milano,2026-12-16T17:00:00+00:00,spread,-0.5,1.87,1.93,1641916490,100.0
+2026-12-15T23:54:08+00:00,1028562688,euroleague,Besiktas,Milano,2026-12-16T17:00:00+00:00,total,171.5,1.92,1.88,1641916490,100.0
+2026-12-15T23:54:08+00:00,1030082245,euroleague__w_,Vilniaus Kibirkstis-MRU (W),Galatasaray S.K. (W),2026-12-16T17:00:00+00:00,total,144.5,1.73,1.98,,41.5
+2026-12-15T23:54:08+00:00,1030082275,euroleague__w_,Flammes Carolo Basket (W),USK Praha (W),2026-12-16T18:30:00+00:00,moneyline,,2.5,1.47,,46.7
+2026-12-15T23:54:08+00:00,1030082275,euroleague__w_,Flammes Carolo Basket (W),USK Praha (W),2026-12-16T18:30:00+00:00,spread,3.5,1.93,1.77,,46.7
+2026-12-15T23:54:08+00:00,1028635541,italy/serie_a2,Tramec Cento,Basket Mestre,2026-12-16T19:30:00+00:00,moneyline,,2.1,1.6,1642177286,79.4
+2026-12-15T23:54:08+00:00,1028635541,italy/serie_a2,Tramec Cento,Basket Mestre,2026-12-16T19:30:00+00:00,spread,1.5,1.94,1.72,1642177286,79.4
