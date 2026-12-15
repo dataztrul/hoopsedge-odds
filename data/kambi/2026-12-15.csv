@@ -333,3 +333,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T15:59:42+00:00,1028635553,italy/serie_a2,Montecatiniterme Basket,Virtus Ruvo di Puglia,2026-12-16T19:30:00+00:00,moneyline,,1.5,2.3,1642174825,72.3
 2026-12-15T15:59:42+00:00,1028635553,italy/serie_a2,Montecatiniterme Basket,Virtus Ruvo di Puglia,2026-12-16T19:30:00+00:00,spread,-2.5,1.7,1.95,1642174825,72.3
 2026-12-15T15:59:42+00:00,1028635553,italy/serie_a2,Montecatiniterme Basket,Virtus Ruvo di Puglia,2026-12-16T19:30:00+00:00,total,154.5,1.81,1.83,1642174825,72.3
+2026-12-15T16:04:52+00:00,1028562668,euroleague,Fenerbahce SK,Hapoel Tel Aviv,2026-12-15T19:15:00+00:00,total,170.5,1.88,1.92,1641876491,100.0
+2026-12-15T16:04:52+00:00,1027960412,sweden/basketligan,Södertälje Kings,Norrköping Dolphins,2026-12-15T18:04:00+00:00,moneyline,,2.3,1.55,1641915923,91.7
+2026-12-15T16:04:52+00:00,1027960412,sweden/basketligan,Södertälje Kings,Norrköping Dolphins,2026-12-15T18:04:00+00:00,spread,2.5,1.96,1.75,1641915923,91.7
