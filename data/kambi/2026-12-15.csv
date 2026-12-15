@@ -185,3 +185,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T10:15:18+00:00,1028562690,euroleague,Panathinaikos,KK Crvena Zvezda Belgrade,2026-12-16T19:15:00+00:00,moneyline,,1.3,3.55,,39.7
 2026-12-15T10:15:18+00:00,1028562690,euroleague,Panathinaikos,KK Crvena Zvezda Belgrade,2026-12-16T19:15:00+00:00,spread,-7.5,1.87,1.93,,39.7
 2026-12-15T10:15:18+00:00,1028562690,euroleague,Panathinaikos,KK Crvena Zvezda Belgrade,2026-12-16T19:15:00+00:00,total,166.5,1.9,1.9,,39.7
+2026-12-15T10:25:27+00:00,1028405547,eurocup,GeVi Napoli,WKS Śląsk Wrocław,2026-12-15T19:00:00+00:00,moneyline,,1.01,11.5,1641915941,91.4
+2026-12-15T10:25:27+00:00,1028405547,eurocup,GeVi Napoli,WKS Śląsk Wrocław,2026-12-15T19:00:00+00:00,spread,-19.5,1.9,1.86,1641915941,91.4
