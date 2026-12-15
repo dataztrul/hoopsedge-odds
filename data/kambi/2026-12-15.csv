@@ -300,3 +300,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T14:21:17+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,spread,1.5,1.95,1.85,1641876492,100.0
 2026-12-15T14:21:17+00:00,1028492412,fiba_champions_league,Unahotels Reggio Emilia,Unicaja Málaga,2026-12-15T19:00:00+00:00,moneyline,,2.9,1.38,1641912267,72.6
 2026-12-15T14:21:17+00:00,1028492412,fiba_champions_league,Unahotels Reggio Emilia,Unicaja Málaga,2026-12-15T19:00:00+00:00,spread,5.5,1.91,1.85,1641912267,72.6
+2026-12-15T14:31:28+00:00,1029659372,israel/liga_leumit,Hapoel Hevel Modiin,Maccabi Kiryat Motzkin,2026-12-15T17:30:00+00:00,total,165.5,1.73,1.98,1641901407,100.0
+2026-12-15T14:31:28+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,moneyline,,1.47,2.38,1642177283,86.4
+2026-12-15T14:31:28+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,spread,-3.5,1.77,1.87,1642177283,86.4
+2026-12-15T14:31:28+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,total,157.5,1.84,1.8,1642177283,86.4
