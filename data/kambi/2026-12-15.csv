@@ -167,3 +167,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T09:03:59+00:00,1028562680,euroleague,Real Madrid Baloncesto,FC Bayern München,2026-12-15T19:45:00+00:00,total,184.5,1.93,1.87,1641876493,94.4
 2026-12-15T09:03:59+00:00,1029299394,fiba_europe_cup,Bigbank/Kalev,Manchester Basketball,2026-12-15T17:30:00+00:00,total,167.5,1.65,2.1,1641901444,81.2
 2026-12-15T09:19:18+00:00,1028312577,finland/korisliiga,Kipina,Bisons Loimaa,2026-12-16T16:30:00+00:00,total,172.5,1.74,1.97,1641970329,100.0
+2026-12-15T09:34:27+00:00,1028405547,eurocup,GeVi Napoli,WKS Śląsk Wrocław,2026-12-15T19:00:00+00:00,moneyline,,1.02,9.5,1641915941,91.4
+2026-12-15T09:34:27+00:00,1028405547,eurocup,GeVi Napoli,WKS Śląsk Wrocław,2026-12-15T19:00:00+00:00,spread,-17.5,1.84,1.92,1641915941,91.4
+2026-12-15T09:34:27+00:00,1029299394,fiba_europe_cup,Bigbank/Kalev,Manchester Basketball,2026-12-15T17:30:00+00:00,moneyline,,1.55,2.3,1641901444,81.2
+2026-12-15T09:34:27+00:00,1029299394,fiba_europe_cup,Bigbank/Kalev,Manchester Basketball,2026-12-15T17:30:00+00:00,spread,-3.5,1.88,1.82,1641901444,81.2
+2026-12-15T09:34:27+00:00,1029299394,fiba_europe_cup,Bigbank/Kalev,Manchester Basketball,2026-12-15T17:30:00+00:00,total,173.5,1.9,1.8,1641901444,81.2
+2026-12-15T09:34:27+00:00,1028312591,finland/korisliiga,Kataja Basket,Lahti Basketball,2026-12-16T16:30:00+00:00,spread,-8.5,1.81,1.96,1641956166,100.0
+2026-12-15T09:34:27+00:00,1028312591,finland/korisliiga,Kataja Basket,Lahti Basketball,2026-12-16T16:30:00+00:00,total,165.5,1.81,1.89,1641956166,100.0
