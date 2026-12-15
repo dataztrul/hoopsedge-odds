@@ -328,3 +328,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T15:43:59+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,spread,1.5,1.95,1.85,1641876492,100.0
 2026-12-15T15:43:59+00:00,1029659382,israel/liga_leumit,Ironi Nahariya,B.C Otef Darom,2026-12-15T16:00:00+00:00,moneyline,,1.15,4.7,1641912211,100.0
 2026-12-15T15:43:59+00:00,1029659382,israel/liga_leumit,Ironi Nahariya,B.C Otef Darom,2026-12-15T16:00:00+00:00,total,161.5,1.86,1.84,1641912211,100.0
+2026-12-15T15:54:31+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,moneyline,,2.33,1.6,1641876492,100.0
+2026-12-15T15:54:31+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,spread,3.5,1.87,1.93,1641876492,100.0
