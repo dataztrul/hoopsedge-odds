@@ -190,3 +190,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T10:35:36+00:00,1027960412,sweden/basketligan,Södertälje Kings,Norrköping Dolphins,2026-12-15T18:04:00+00:00,moneyline,,2.08,1.66,1641915923,91.7
 2026-12-15T10:35:36+00:00,1027960412,sweden/basketligan,Södertälje Kings,Norrköping Dolphins,2026-12-15T18:04:00+00:00,spread,2.5,1.8,1.9,1641915923,91.7
 2026-12-15T10:35:36+00:00,1027960412,sweden/basketligan,Södertälje Kings,Norrköping Dolphins,2026-12-15T18:04:00+00:00,total,160.5,1.84,1.86,1641915923,91.7
+2026-12-15T10:56:06+00:00,1030222382,israel/liga_leumit,Elitzur Ashkelon,Hapoel Migdal Haemek,2026-12-15T17:00:00+00:00,spread,-10.5,2.08,1.66,1641912218,100.0
+2026-12-15T10:56:06+00:00,1030222382,israel/liga_leumit,Elitzur Ashkelon,Hapoel Migdal Haemek,2026-12-15T17:00:00+00:00,total,174.5,1.74,1.98,1641912218,100.0
