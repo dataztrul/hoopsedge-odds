@@ -296,3 +296,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T14:10:55+00:00,1028562679,euroleague,Paris Basket,Olympiacos BC,2026-12-15T19:45:00+00:00,moneyline,,1.58,2.35,1641870008,95.0
 2026-12-15T14:10:55+00:00,1028562679,euroleague,Paris Basket,Olympiacos BC,2026-12-15T19:45:00+00:00,spread,-3.5,1.91,1.88,1641870008,95.0
 2026-12-15T14:10:55+00:00,1028562679,euroleague,Paris Basket,Olympiacos BC,2026-12-15T19:45:00+00:00,total,175.5,1.89,1.91,1641870008,95.0
+2026-12-15T14:21:17+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,moneyline,,2.1,1.73,1641876492,100.0
+2026-12-15T14:21:17+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,spread,1.5,1.95,1.85,1641876492,100.0
+2026-12-15T14:21:17+00:00,1028492412,fiba_champions_league,Unahotels Reggio Emilia,Unicaja Málaga,2026-12-15T19:00:00+00:00,moneyline,,2.9,1.38,1641912267,72.6
+2026-12-15T14:21:17+00:00,1028492412,fiba_champions_league,Unahotels Reggio Emilia,Unicaja Málaga,2026-12-15T19:00:00+00:00,spread,5.5,1.91,1.85,1641912267,72.6
