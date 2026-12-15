@@ -304,3 +304,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-15T14:31:28+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,moneyline,,1.47,2.38,1642177283,86.4
 2026-12-15T14:31:28+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,spread,-3.5,1.77,1.87,1642177283,86.4
 2026-12-15T14:31:28+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,total,157.5,1.84,1.8,1642177283,86.4
+2026-12-15T14:41:38+00:00,1028562673,euroleague,Maccabi Tel Aviv,Žalgiris Kaunas,2026-12-15T17:00:00+00:00,total,179.5,1.95,1.85,1641876492,100.0
+2026-12-15T14:41:38+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,moneyline,,1.29,3.05,1642177283,86.4
+2026-12-15T14:41:38+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,spread,-6.5,1.83,1.81,1642177283,86.4
+2026-12-15T14:41:38+00:00,1028635530,italy/serie_a2,Nouva Pallacanestro Vigevano,Juvecaserta,2026-12-16T20:00:00+00:00,total,156.5,1.78,1.86,1642177283,86.4
