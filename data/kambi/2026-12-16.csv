@@ -610,3 +610,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-16T22:06:36+00:00,1029005590,brazil/nbb,Associacao Bauru Basketball Team,Unifacisa,2026-12-16T22:30:00+00:00,moneyline,,2.23,1.58,,39.8
 2026-12-16T22:06:36+00:00,1029005590,brazil/nbb,Associacao Bauru Basketball Team,Unifacisa,2026-12-16T22:30:00+00:00,spread,1.5,2.07,1.67,,39.8
 2026-12-16T22:06:36+00:00,1029005590,brazil/nbb,Associacao Bauru Basketball Team,Unifacisa,2026-12-16T22:30:00+00:00,total,157.5,1.81,1.89,,39.8
+2026-12-16T22:21:41+00:00,1029005589,brazil/nbb,Cruzeiro Basquete,Mogi das Cruzes,2026-12-16T22:30:00+00:00,spread,6.5,1.88,1.82,,39.9
+2026-12-16T22:21:41+00:00,1029005589,brazil/nbb,Cruzeiro Basquete,Mogi das Cruzes,2026-12-16T22:30:00+00:00,total,161.5,1.84,1.86,,39.9
+2026-12-16T22:21:41+00:00,1029005590,brazil/nbb,Associacao Bauru Basketball Team,Unifacisa,2026-12-16T22:30:00+00:00,moneyline,,2.48,1.47,,39.8
+2026-12-16T22:21:41+00:00,1029005590,brazil/nbb,Associacao Bauru Basketball Team,Unifacisa,2026-12-16T22:30:00+00:00,spread,3.5,1.94,1.77,,39.8
+2026-12-16T22:21:41+00:00,1029005590,brazil/nbb,Associacao Bauru Basketball Team,Unifacisa,2026-12-16T22:30:00+00:00,total,157.5,1.83,1.87,,39.8
+2026-12-16T22:21:41+00:00,1029005592,brazil/nbb,Brasília Basquete,AERC Osasco,2026-12-16T23:15:00+00:00,spread,-12.5,1.83,1.87,,30.8
+2026-12-16T22:21:41+00:00,1029005592,brazil/nbb,Brasília Basquete,AERC Osasco,2026-12-16T23:15:00+00:00,total,154.5,1.77,1.93,,30.8
