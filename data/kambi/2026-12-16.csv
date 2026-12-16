@@ -257,3 +257,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-16T10:19:51+00:00,1029298351,euroleague,Saski Baskonia,FC Barcelona,2026-12-16T19:30:00+00:00,total,175.5,1.92,1.88,1641915976,86.4
 2026-12-16T10:19:51+00:00,1028635541,italy/serie_a2,Tramec Cento,Basket Mestre,2026-12-16T19:30:00+00:00,moneyline,,2.32,1.5,1642177286,79.4
 2026-12-16T10:19:51+00:00,1028635541,italy/serie_a2,Tramec Cento,Basket Mestre,2026-12-16T19:30:00+00:00,spread,1.5,2.14,1.58,1642177286,79.4
+2026-12-16T10:25:02+00:00,1028405550,eurocup,Bourg-en-Bresse,BC Neptūnas,2026-12-16T18:30:00+00:00,moneyline,,1.13,5.2,1641978725,88.5
+2026-12-16T10:25:02+00:00,1028405550,eurocup,Bourg-en-Bresse,BC Neptūnas,2026-12-16T18:30:00+00:00,spread,-11.5,1.88,1.88,1641978725,88.5
+2026-12-16T10:25:02+00:00,1028405550,eurocup,Bourg-en-Bresse,BC Neptūnas,2026-12-16T18:30:00+00:00,total,172.5,1.81,1.9,1641978725,88.5
