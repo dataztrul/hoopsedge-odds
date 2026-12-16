@@ -507,3 +507,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-16T17:52:18+00:00,1028300997,denmark/basketligaen,BK Vejen,Randers Cimbria,2026-12-16T18:00:00+00:00,total,179.5,1.92,1.78,1641970014,100.0
 2026-12-16T17:52:18+00:00,1029299309,fiba_europe_cup,Dziki Warszawa,Würzburg Baskets,2026-12-16T18:00:00+00:00,moneyline,,1.64,2.12,1641970000,96.4
 2026-12-16T17:52:18+00:00,1029299309,fiba_europe_cup,Dziki Warszawa,Würzburg Baskets,2026-12-16T18:00:00+00:00,total,169.5,1.77,1.94,1641970000,96.4
+2026-12-16T17:57:30+00:00,1028405599,eurocup,PAOK Thessaloniki BC,BC Lietkabelis,2026-12-16T18:02:00+00:00,spread,-15.5,1.84,1.92,1641974838,100.0
+2026-12-16T17:57:30+00:00,1028405599,eurocup,PAOK Thessaloniki BC,BC Lietkabelis,2026-12-16T18:02:00+00:00,total,163.5,1.91,1.79,1641974838,100.0
+2026-12-16T17:57:30+00:00,1028300997,denmark/basketligaen,BK Vejen,Randers Cimbria,2026-12-16T18:00:00+00:00,spread,27.5,1.9,1.8,1641970014,100.0
+2026-12-16T17:57:30+00:00,1028300997,denmark/basketligaen,BK Vejen,Randers Cimbria,2026-12-16T18:00:00+00:00,total,178.5,1.62,2.15,1641970014,100.0
