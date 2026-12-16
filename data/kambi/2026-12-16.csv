@@ -221,3 +221,17 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-16T09:22:54+00:00,1029298351,euroleague,Saski Baskonia,FC Barcelona,2026-12-16T19:30:00+00:00,moneyline,,1.96,1.85,1641915976,86.4
 2026-12-16T09:22:54+00:00,1029298351,euroleague,Saski Baskonia,FC Barcelona,2026-12-16T19:30:00+00:00,spread,0.5,1.96,1.85,1641915976,86.4
 2026-12-16T09:22:54+00:00,1029298351,euroleague,Saski Baskonia,FC Barcelona,2026-12-16T19:30:00+00:00,total,175.5,1.92,1.88,1641915976,86.4
+2026-12-16T09:33:19+00:00,1028562665,euroleague,Fenerbahce SK,Maccabi Tel Aviv,2026-12-17T19:00:00+00:00,moneyline,,1.12,6.1,,32.2
+2026-12-16T09:33:19+00:00,1028562665,euroleague,Fenerbahce SK,Maccabi Tel Aviv,2026-12-17T19:00:00+00:00,spread,-12.5,1.87,1.93,,32.2
+2026-12-16T09:33:19+00:00,1028562672,euroleague,ASVEL Lyon-Villeurbanne,BC Dubai,2026-12-17T19:00:00+00:00,spread,5.5,1.9,1.9,,34.4
+2026-12-16T09:33:19+00:00,1028562672,euroleague,ASVEL Lyon-Villeurbanne,BC Dubai,2026-12-17T19:00:00+00:00,total,175.5,1.88,1.92,,34.4
+2026-12-16T09:33:19+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,moneyline,,1.15,5.5,,33.8
+2026-12-16T09:33:19+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,spread,-11.5,1.88,1.92,,33.8
+2026-12-16T09:33:19+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,total,168.5,1.92,1.88,,33.8
+2026-12-16T09:33:19+00:00,1028902590,bulgaria/nbl,Shumen,Cherno More Ticha,2026-12-17T16:30:00+00:00,moneyline,,3.85,1.22,1642016038,94.0
+2026-12-16T09:33:19+00:00,1028902590,bulgaria/nbl,Shumen,Cherno More Ticha,2026-12-17T16:30:00+00:00,spread,9.5,1.79,1.91,1642016038,94.0
+2026-12-16T09:33:19+00:00,1028902590,bulgaria/nbl,Shumen,Cherno More Ticha,2026-12-17T16:30:00+00:00,total,164.5,1.88,1.82,1642016038,94.0
+2026-12-16T09:33:19+00:00,1030082250,euroleague__w_,Casademont Zaragoza (W),ZKK Crvena Zvezda (W),2026-12-16T19:00:00+00:00,spread,-32.5,1.91,1.79,1641978745,100.0
+2026-12-16T09:33:19+00:00,1030082250,euroleague__w_,Casademont Zaragoza (W),ZKK Crvena Zvezda (W),2026-12-16T19:00:00+00:00,total,154.5,1.93,1.78,1641978745,100.0
+2026-12-16T09:33:19+00:00,1029396131,fiba_europe_cup,Club Basquet Girona 2014,Szolnoki Olaj,2026-12-16T19:00:00+00:00,spread,-22.5,1.83,1.87,1641978740,100.0
+2026-12-16T09:33:19+00:00,1029396131,fiba_europe_cup,Club Basquet Girona 2014,Szolnoki Olaj,2026-12-16T19:00:00+00:00,total,170.5,1.83,1.87,1641978740,100.0
