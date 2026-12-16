@@ -193,3 +193,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-16T08:00:59+00:00,1029005590,brazil/nbb,Associacao Bauru Basketball Team,Unifacisa,2026-12-16T22:30:00+00:00,total,158.5,1.9,1.81,,39.8
 2026-12-16T08:00:59+00:00,1029268310,fiba_europe_cup,ASP Promitheas,KK Split,2026-12-16T17:00:00+00:00,moneyline,,1.6,2.2,1641969983,91.9
 2026-12-16T08:00:59+00:00,1029268310,fiba_europe_cup,ASP Promitheas,KK Split,2026-12-16T17:00:00+00:00,spread,-2.5,1.81,1.89,1641969983,91.9
+2026-12-16T08:11:09+00:00,1029299376,fiba_europe_cup,Manisa Buyuksehir Belediye,Valmiera Glass VIA,2026-12-16T16:30:00+00:00,total,166.5,1.68,2.05,,56.2
+2026-12-16T08:11:09+00:00,1029299253,fiba_europe_cup,KB Trepça,Batumi,2026-12-16T17:30:00+00:00,moneyline,,1.01,10.5,1641969995,100.0
+2026-12-16T08:11:09+00:00,1029299253,fiba_europe_cup,KB Trepça,Batumi,2026-12-16T17:30:00+00:00,spread,-16.5,1.63,2.14,1641969995,100.0
+2026-12-16T08:11:09+00:00,1029299253,fiba_europe_cup,KB Trepça,Batumi,2026-12-16T17:30:00+00:00,total,163.5,1.83,1.87,1641969995,100.0
+2026-12-16T08:11:09+00:00,1028312577,finland/korisliiga,Kipina,Bisons Loimaa,2026-12-16T16:30:00+00:00,moneyline,,1.11,6.0,1641970329,100.0
+2026-12-16T08:11:09+00:00,1028312577,finland/korisliiga,Kipina,Bisons Loimaa,2026-12-16T16:30:00+00:00,spread,-12.5,1.8,1.97,1641970329,100.0
+2026-12-16T08:11:09+00:00,1028312577,finland/korisliiga,Kipina,Bisons Loimaa,2026-12-16T16:30:00+00:00,total,174.5,1.88,1.82,1641970329,100.0
