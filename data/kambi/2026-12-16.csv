@@ -567,3 +567,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-16T18:49:47+00:00,1028635537,italy/serie_a2,Fortitudo Lavoropiù Bologna,Carpegna Prosciutto Basket Pesaro,2026-12-16T19:00:00+00:00,total,158.5,1.79,1.85,1642174828,90.0
 2026-12-16T18:54:57+00:00,1029396131,fiba_europe_cup,Club Basquet Girona 2014,Szolnoki Olaj,2026-12-16T19:00:00+00:00,spread,-24.5,1.93,1.78,1641978740,100.0
 2026-12-16T18:54:57+00:00,1029396131,fiba_europe_cup,Club Basquet Girona 2014,Szolnoki Olaj,2026-12-16T19:00:00+00:00,total,171.5,1.88,1.82,1641978740,100.0
+2026-12-16T19:00:07+00:00,1028562690,euroleague,Panathinaikos,KK Crvena Zvezda Belgrade,2026-12-16T19:15:00+00:00,moneyline,,1.22,4.2,1641912298,100.0
+2026-12-16T19:00:07+00:00,1028562690,euroleague,Panathinaikos,KK Crvena Zvezda Belgrade,2026-12-16T19:15:00+00:00,spread,-9.5,1.88,1.92,1641912298,100.0
+2026-12-16T19:00:07+00:00,1028562690,euroleague,Panathinaikos,KK Crvena Zvezda Belgrade,2026-12-16T19:15:00+00:00,total,169.5,1.91,1.89,1641912298,100.0
+2026-12-16T19:00:07+00:00,1029299249,fiba_europe_cup,Gladiators Trier,BK Opava,2026-12-16T19:06:00+00:00,spread,-22.5,1.95,1.76,1641978837,85.7
+2026-12-16T19:00:07+00:00,1029299249,fiba_europe_cup,Gladiators Trier,BK Opava,2026-12-16T19:06:00+00:00,total,176.5,1.72,2.0,1641978837,85.7
+2026-12-16T19:00:07+00:00,1029396131,fiba_europe_cup,Club Basquet Girona 2014,Szolnoki Olaj,2026-12-16T19:06:00+00:00,spread,-24.5,1.96,1.75,1641978740,100.0
+2026-12-16T19:00:07+00:00,1029396131,fiba_europe_cup,Club Basquet Girona 2014,Szolnoki Olaj,2026-12-16T19:06:00+00:00,total,171.5,2.0,1.72,1641978740,100.0
