@@ -368,3 +368,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-16T16:01:54+00:00,1029336752,fiba_europe_cup,CSM Oradea,Neftchi IK,2026-12-16T17:00:00+00:00,spread,-18.5,1.82,1.88,1641969982,100.0
 2026-12-16T16:01:54+00:00,1029299310,fiba_europe_cup,Iraklis,Tartu Ülikool,2026-12-16T17:30:00+00:00,moneyline,,1.07,6.5,1641970367,100.0
 2026-12-16T16:01:54+00:00,1029299310,fiba_europe_cup,Iraklis,Tartu Ülikool,2026-12-16T17:30:00+00:00,spread,-15.5,1.95,1.75,1641970367,100.0
+2026-12-16T16:07:05+00:00,1028492482,fiba_champions_league,Szombathely,Antwerp Giants,2026-12-16T17:00:00+00:00,total,170.5,1.86,1.84,1641969973,100.0
+2026-12-16T16:07:05+00:00,1029299309,fiba_europe_cup,Dziki Warszawa,Würzburg Baskets,2026-12-16T18:00:00+00:00,moneyline,,1.53,2.35,1641970000,96.4
+2026-12-16T16:07:05+00:00,1029299309,fiba_europe_cup,Dziki Warszawa,Würzburg Baskets,2026-12-16T18:00:00+00:00,total,165.5,1.58,2.23,1641970000,96.4
