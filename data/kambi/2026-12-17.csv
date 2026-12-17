@@ -203,3 +203,15 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T12:59:06+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,moneyline,,1.03,8.0,1642042409,100.0
 2026-12-17T12:59:06+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,spread,-16.5,1.86,1.84,1642042409,100.0
 2026-12-17T12:59:06+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,total,167.5,1.86,1.84,1642042409,100.0
+2026-12-17T13:09:19+00:00,1028562691,euroleague,FC Barcelona,Virtus Bologna,2026-12-18T19:45:00+00:00,total,178.5,1.87,1.93,,41.1
+2026-12-17T13:09:19+00:00,1029590526,france/elite,Nanterre,Le Mans BC,2026-12-17T19:00:00+00:00,moneyline,,1.53,2.45,1642004214,100.0
+2026-12-17T13:09:19+00:00,1029590526,france/elite,Nanterre,Le Mans BC,2026-12-17T19:00:00+00:00,spread,-3.5,1.82,1.94,1642004214,100.0
+2026-12-17T13:09:19+00:00,1028992831,france/elite,Chorale Roanne,Nancy SLUC,2026-12-18T19:00:00+00:00,moneyline,,1.53,2.45,1642077278,100.0
+2026-12-17T13:09:19+00:00,1028992831,france/elite,Chorale Roanne,Nancy SLUC,2026-12-18T19:00:00+00:00,spread,-3.5,1.85,1.92,1642077278,100.0
+2026-12-17T13:09:19+00:00,1028992831,france/elite,Chorale Roanne,Nancy SLUC,2026-12-18T19:00:00+00:00,total,163.5,1.86,1.84,1642077278,100.0
+2026-12-17T13:09:19+00:00,1028646366,germany/bbl,Hamburg Towers,MHP RIESEN Ludwigsburg,2026-12-18T19:00:00+00:00,moneyline,,1.9,1.8,1642065235,100.0
+2026-12-17T13:09:19+00:00,1028646366,germany/bbl,Hamburg Towers,MHP RIESEN Ludwigsburg,2026-12-18T19:00:00+00:00,spread,-0.5,1.9,1.8,1642065235,100.0
+2026-12-17T13:09:19+00:00,1028646366,germany/bbl,Hamburg Towers,MHP RIESEN Ludwigsburg,2026-12-18T19:00:00+00:00,total,171.5,1.67,2.07,1642065235,100.0
+2026-12-17T13:09:19+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,moneyline,,2.1,1.65,1642044271,100.0
+2026-12-17T13:09:19+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,spread,2.5,1.82,1.89,1642044271,100.0
+2026-12-17T13:09:19+00:00,1029635009,slovakia/extraliga,BK Levickí Patrioti,BC Slovan Bratislava,2026-12-17T18:00:00+00:00,total,161.5,1.68,2.06,1642004206,94.1
