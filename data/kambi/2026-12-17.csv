@@ -321,3 +321,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T16:28:56+00:00,1029298350,euroleague,Saski Baskonia,Paris Basket,2026-12-18T19:30:00+00:00,spread,1.5,1.96,1.84,1642016073,86.4
 2026-12-17T16:28:56+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,moneyline,,2.1,1.65,1642044271,100.0
 2026-12-17T16:28:56+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,spread,2.5,1.82,1.89,1642044271,100.0
+2026-12-17T16:34:08+00:00,1029298350,euroleague,Saski Baskonia,Paris Basket,2026-12-18T19:30:00+00:00,moneyline,,1.98,1.81,1642016073,86.4
+2026-12-17T16:34:08+00:00,1029298350,euroleague,Saski Baskonia,Paris Basket,2026-12-18T19:30:00+00:00,spread,1.5,1.85,1.95,1642016073,86.4
+2026-12-17T16:34:08+00:00,1029005586,brazil/nbb,Botafogo,Corinthians-SP,2026-12-17T23:00:00+00:00,moneyline,,2.4,1.5,,28.8
+2026-12-17T16:34:08+00:00,1029005586,brazil/nbb,Botafogo,Corinthians-SP,2026-12-17T23:00:00+00:00,spread,3.5,1.9,1.8,,28.8
+2026-12-17T16:34:08+00:00,1029741112,turkey/kbsl__w_,Nesibe Aydin (W),Turgutlu Bld,2026-12-18T11:00:00+00:00,spread,-40.5,1.67,2.07,1642041653,100.0
+2026-12-17T16:34:08+00:00,1029741112,turkey/kbsl__w_,Nesibe Aydin (W),Turgutlu Bld,2026-12-18T11:00:00+00:00,total,146.5,1.76,1.95,1642041653,100.0
