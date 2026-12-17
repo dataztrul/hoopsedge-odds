@@ -271,3 +271,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T14:18:06+00:00,1029741112,turkey/kbsl__w_,Nesibe Aydin (W),Turgutlu Bld,2026-12-18T11:00:00+00:00,total,146.5,1.81,1.89,1642041653,100.0
 2026-12-17T14:23:19+00:00,1030142506,iceland/urvalsdeild,Sindri,Alftanes,2026-12-17T19:15:00+00:00,moneyline,,3.7,1.23,1642004218,100.0
 2026-12-17T14:23:19+00:00,1030142506,iceland/urvalsdeild,Sindri,Alftanes,2026-12-17T19:15:00+00:00,spread,6.5,2.2,1.6,1642004218,100.0
+2026-12-17T14:33:43+00:00,1028562671,euroleague,Hapoel Tel Aviv,Žalgiris Kaunas,2026-12-17T18:00:00+00:00,moneyline,,1.81,1.98,1642016026,100.0
+2026-12-17T14:33:43+00:00,1028562671,euroleague,Hapoel Tel Aviv,Žalgiris Kaunas,2026-12-17T18:00:00+00:00,spread,-1.5,1.94,1.86,1642016026,100.0
