@@ -450,3 +450,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T21:47:50+00:00,1029659371,israel/liga_leumit,B.C Otef Darom,Elitzur Ironi Netanya,2026-12-18T11:00:00+00:00,moneyline,,3.2,1.3,1642044268,100.0
 2026-12-17T21:47:50+00:00,1029659371,israel/liga_leumit,B.C Otef Darom,Elitzur Ironi Netanya,2026-12-18T11:00:00+00:00,spread,6.5,1.9,1.8,1642044268,100.0
 2026-12-17T21:47:50+00:00,1029659371,israel/liga_leumit,B.C Otef Darom,Elitzur Ironi Netanya,2026-12-18T11:00:00+00:00,total,160.5,1.84,1.86,1642044268,100.0
+2026-12-17T22:08:15+00:00,1029005586,brazil/nbb,Botafogo,Corinthians-SP,2026-12-17T23:00:00+00:00,total,163.5,2.1,1.65,,28.8
+2026-12-17T22:08:15+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,moneyline,,1.03,8.0,1642042409,100.0
+2026-12-17T22:08:15+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,spread,-16.5,1.81,1.89,1642042409,100.0
+2026-12-17T22:08:15+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,total,167.5,1.66,2.08,1642042409,100.0
