@@ -246,3 +246,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T13:51:18+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,spread,-9.5,1.85,1.95,1642016074,95.0
 2026-12-17T13:51:18+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,total,163.5,1.92,1.88,1642016074,95.0
 2026-12-17T13:51:18+00:00,1029659379,israel/liga_leumit,Elitzur Yavne,Elitzur Ashkelon,2026-12-18T10:45:00+00:00,spread,-2.5,1.88,1.82,1642044262,100.0
+2026-12-17T13:56:30+00:00,1028562672,euroleague,ASVEL Lyon-Villeurbanne,BC Dubai,2026-12-17T19:00:00+00:00,total,178.5,1.88,1.92,1642008679,100.0
+2026-12-17T13:56:30+00:00,1028927783,aba_league,KK Bosna,KK Spartak Subotica,2026-12-18T19:00:00+00:00,moneyline,,1.82,1.89,1642077280,100.0
+2026-12-17T13:56:30+00:00,1028927783,aba_league,KK Bosna,KK Spartak Subotica,2026-12-18T19:00:00+00:00,spread,0.5,1.82,1.89,1642077280,100.0
+2026-12-17T13:56:30+00:00,1028927783,aba_league,KK Bosna,KK Spartak Subotica,2026-12-18T19:00:00+00:00,total,161.5,1.87,1.83,1642077280,100.0
+2026-12-17T13:56:30+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,spread,-17.5,1.79,1.92,1642042409,100.0
+2026-12-17T13:56:30+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,total,167.5,1.75,1.97,1642042409,100.0
+2026-12-17T13:56:30+00:00,1029659379,israel/liga_leumit,Elitzur Yavne,Elitzur Ashkelon,2026-12-18T10:45:00+00:00,moneyline,,1.65,2.1,1642044262,100.0
+2026-12-17T13:56:30+00:00,1029659379,israel/liga_leumit,Elitzur Yavne,Elitzur Ashkelon,2026-12-18T10:45:00+00:00,total,167.5,1.83,1.87,1642044262,100.0
