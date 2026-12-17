@@ -21,3 +21,13 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T03:56:29+00:00,1030142507,iceland/urvalsdeild,Armann,Höttur,2026-12-17T19:15:00+00:00,moneyline,,2.85,1.37,1642004217,100.0
 2026-12-17T03:56:29+00:00,1030142507,iceland/urvalsdeild,Armann,Höttur,2026-12-17T19:15:00+00:00,spread,6.5,1.81,1.89,1642004217,100.0
 2026-12-17T03:56:29+00:00,1030142507,iceland/urvalsdeild,Armann,Höttur,2026-12-17T19:15:00+00:00,total,190.5,1.86,1.84,1642004217,100.0
+2026-12-17T04:11:51+00:00,1028562671,euroleague,Hapoel Tel Aviv,Žalgiris Kaunas,2026-12-17T18:00:00+00:00,spread,-2.5,1.88,1.92,1642016026,100.0
+2026-12-17T04:11:51+00:00,1029005588,brazil/nbb,União Corinthians,São José Basketball,2026-12-17T22:30:00+00:00,moneyline,,1.48,2.48,,35.1
+2026-12-17T04:11:51+00:00,1029005588,brazil/nbb,União Corinthians,São José Basketball,2026-12-17T22:30:00+00:00,spread,-4.5,1.9,1.81,,35.1
+2026-12-17T04:11:51+00:00,1029005588,brazil/nbb,União Corinthians,São José Basketball,2026-12-17T22:30:00+00:00,total,153.5,1.83,1.87,,35.1
+2026-12-17T04:11:51+00:00,1029005591,brazil/nbb,Flamengo,CA Paulistano,2026-12-17T23:00:00+00:00,moneyline,,1.15,4.7,,32.8
+2026-12-17T04:11:51+00:00,1029005591,brazil/nbb,Flamengo,CA Paulistano,2026-12-17T23:00:00+00:00,spread,-10.5,1.83,1.87,,32.8
+2026-12-17T04:11:51+00:00,1029005591,brazil/nbb,Flamengo,CA Paulistano,2026-12-17T23:00:00+00:00,total,157.5,1.9,1.8,,32.8
+2026-12-17T04:11:51+00:00,1029005586,brazil/nbb,Botafogo,Corinthians-SP,2026-12-17T23:00:00+00:00,moneyline,,2.4,1.5,,28.8
+2026-12-17T04:11:51+00:00,1029005586,brazil/nbb,Botafogo,Corinthians-SP,2026-12-17T23:00:00+00:00,spread,3.5,1.9,1.8,,28.8
+2026-12-17T04:11:51+00:00,1029005586,brazil/nbb,Botafogo,Corinthians-SP,2026-12-17T23:00:00+00:00,total,163.5,1.88,1.82,,28.8
