@@ -288,3 +288,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T14:49:31+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,spread,3.5,1.85,1.85,1642044271,100.0
 2026-12-17T15:10:21+00:00,1028660266,turkey/super_league,Trabzonspor BK,Galatasaray S.K.,2026-12-18T16:00:00+00:00,moneyline,,2.75,1.38,1642044320,100.0
 2026-12-17T15:10:21+00:00,1028660266,turkey/super_league,Trabzonspor BK,Galatasaray S.K.,2026-12-18T16:00:00+00:00,spread,4.5,1.98,1.73,1642044320,100.0
+2026-12-17T15:15:32+00:00,1028475140,france/elite_2,Rouen,Châlons-Reims,2026-12-18T19:00:00+00:00,moneyline,,1.58,2.14,1642077271,100.0
+2026-12-17T15:15:32+00:00,1028475140,france/elite_2,Rouen,Châlons-Reims,2026-12-18T19:00:00+00:00,spread,-2.5,1.8,1.84,1642077271,100.0
