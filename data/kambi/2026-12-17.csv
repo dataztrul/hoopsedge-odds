@@ -475,3 +475,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T22:49:30+00:00,1029005586,brazil/nbb,Botafogo,Corinthians-SP,2026-12-17T23:00:00+00:00,total,160.5,1.82,1.88,,28.8
 2026-12-17T23:47:13+00:00,1028130326,bnxt_league,Hubo Limburg United,BC Oostende,2026-12-18T19:30:00+00:00,moneyline,,1.6,2.18,1642077298,100.0
 2026-12-17T23:47:13+00:00,1028130326,bnxt_league,Hubo Limburg United,BC Oostende,2026-12-18T19:30:00+00:00,spread,0.5,1.6,2.18,1642077298,100.0
+2026-12-17T23:57:38+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,moneyline,,1.71,2.0,1642044271,100.0
+2026-12-17T23:57:38+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,spread,-1.5,1.83,1.87,1642044271,100.0
