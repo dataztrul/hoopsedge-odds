@@ -470,3 +470,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T22:28:51+00:00,1028660303,turkey/super_league,Manisa Buyuksehir Belediye,Bursaspor,2026-12-19T10:00:00+00:00,moneyline,,1.5,2.38,,56.2
 2026-12-17T22:28:51+00:00,1028660303,turkey/super_league,Manisa Buyuksehir Belediye,Bursaspor,2026-12-19T10:00:00+00:00,spread,-3.5,1.81,1.89,,56.2
 2026-12-17T22:28:51+00:00,1028660303,turkey/super_league,Manisa Buyuksehir Belediye,Bursaspor,2026-12-19T10:00:00+00:00,total,169.5,1.85,1.85,,56.2
+2026-12-17T22:49:30+00:00,1029005591,brazil/nbb,Flamengo,CA Paulistano,2026-12-17T23:00:00+00:00,spread,-10.5,1.8,1.9,,32.8
+2026-12-17T22:49:30+00:00,1029005591,brazil/nbb,Flamengo,CA Paulistano,2026-12-17T23:00:00+00:00,total,157.5,1.88,1.82,,32.8
+2026-12-17T22:49:30+00:00,1029005586,brazil/nbb,Botafogo,Corinthians-SP,2026-12-17T23:00:00+00:00,total,160.5,1.82,1.88,,28.8
