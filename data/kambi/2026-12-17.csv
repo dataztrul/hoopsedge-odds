@@ -335,3 +335,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T17:00:18+00:00,1030131687,israel/ligat_ha_al__w_,Hapoel Rishon Le Zion (W),Elitzur Ramla (W),2026-12-17T17:05:00+00:00,moneyline,,3.05,1.33,1642016043,97.4
 2026-12-17T17:00:18+00:00,1030131687,israel/ligat_ha_al__w_,Hapoel Rishon Le Zion (W),Elitzur Ramla (W),2026-12-17T17:05:00+00:00,spread,6.5,1.85,1.85,1642016043,97.4
 2026-12-17T17:00:18+00:00,1030131687,israel/ligat_ha_al__w_,Hapoel Rishon Le Zion (W),Elitzur Ramla (W),2026-12-17T17:05:00+00:00,total,146.5,1.85,1.85,1642016043,97.4
+2026-12-17T17:15:54+00:00,1030136869,iceland/urvalsdeild,Stjarnan,KR Reykjavík,2026-12-17T19:15:00+00:00,moneyline,,1.86,1.84,1642016065,100.0
+2026-12-17T17:15:54+00:00,1030136869,iceland/urvalsdeild,Stjarnan,KR Reykjavík,2026-12-17T19:15:00+00:00,spread,0.5,1.86,1.84,1642016065,100.0
+2026-12-17T17:15:54+00:00,1030136869,iceland/urvalsdeild,Stjarnan,KR Reykjavík,2026-12-17T19:15:00+00:00,total,190.5,1.87,1.83,1642016065,100.0
