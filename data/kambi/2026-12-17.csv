@@ -330,3 +330,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-17T16:55:07+00:00,1028280617,czech_republic/nbl,BK Olomoucko,Ústí nad Labem,2026-12-17T17:02:00+00:00,moneyline,,3.6,1.25,1642029356,76.9
 2026-12-17T16:55:07+00:00,1028280617,czech_republic/nbl,BK Olomoucko,Ústí nad Labem,2026-12-17T17:02:00+00:00,spread,8.5,1.79,1.91,1642029356,76.9
 2026-12-17T16:55:07+00:00,1028280617,czech_republic/nbl,BK Olomoucko,Ústí nad Labem,2026-12-17T17:02:00+00:00,total,162.5,1.89,1.81,1642029356,76.9
+2026-12-17T17:00:18+00:00,1028280617,czech_republic/nbl,BK Olomoucko,Ústí nad Labem,2026-12-17T17:06:00+00:00,moneyline,,3.15,1.3,1642029356,76.9
+2026-12-17T17:00:18+00:00,1028280617,czech_republic/nbl,BK Olomoucko,Ústí nad Labem,2026-12-17T17:06:00+00:00,spread,7.5,1.77,1.95,1642029356,76.9
+2026-12-17T17:00:18+00:00,1030131687,israel/ligat_ha_al__w_,Hapoel Rishon Le Zion (W),Elitzur Ramla (W),2026-12-17T17:05:00+00:00,moneyline,,3.05,1.33,1642016043,97.4
+2026-12-17T17:00:18+00:00,1030131687,israel/ligat_ha_al__w_,Hapoel Rishon Le Zion (W),Elitzur Ramla (W),2026-12-17T17:05:00+00:00,spread,6.5,1.85,1.85,1642016043,97.4
+2026-12-17T17:00:18+00:00,1030131687,israel/ligat_ha_al__w_,Hapoel Rishon Le Zion (W),Elitzur Ramla (W),2026-12-17T17:05:00+00:00,total,146.5,1.85,1.85,1642016043,97.4
