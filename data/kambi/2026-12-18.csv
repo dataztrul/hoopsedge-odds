@@ -506,3 +506,15 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T18:34:42+00:00,1030160310,germany/pro_a,Baskets Koblenz,ETB Miners Essen,2026-12-19T18:30:00+00:00,spread,-0.5,1.85,1.85,1642345140,100.0
 2026-12-18T18:34:42+00:00,1030160310,germany/pro_a,Baskets Koblenz,ETB Miners Essen,2026-12-19T18:30:00+00:00,total,167.5,1.88,1.82,1642345140,100.0
 2026-12-18T18:34:42+00:00,1030224262,slovakia/extraliga,MBK Rieker Komárno,Nitra Blue Wings,2026-12-19T17:00:00+00:00,total,162.5,1.68,2.05,1642161565,100.0
+2026-12-18T18:39:58+00:00,1028562686,euroleague,KK Crvena Zvezda Belgrade,Besiktas,2026-12-18T19:30:00+00:00,moneyline,,1.21,4.4,1642008722,100.0
+2026-12-18T18:39:58+00:00,1028562686,euroleague,KK Crvena Zvezda Belgrade,Besiktas,2026-12-18T19:30:00+00:00,spread,-9.5,1.87,1.94,1642008722,100.0
+2026-12-18T18:39:58+00:00,1028312587,finland/korisliiga,Bisons Loimaa,Kouvot,2026-12-19T13:00:00+00:00,moneyline,,3.15,1.34,1642113987,100.0
+2026-12-18T18:39:58+00:00,1028312587,finland/korisliiga,Bisons Loimaa,Kouvot,2026-12-19T13:00:00+00:00,total,172.5,1.89,1.82,1642113987,100.0
+2026-12-18T18:39:58+00:00,1028475100,france/elite_2,Orléans Loiret Basket,Vichy,2026-12-18T19:00:00+00:00,moneyline,,1.14,4.5,1642070157,100.0
+2026-12-18T18:39:58+00:00,1028475100,france/elite_2,Orléans Loiret Basket,Vichy,2026-12-18T19:00:00+00:00,spread,-10.5,1.82,1.82,1642070157,100.0
+2026-12-18T18:39:58+00:00,1028475100,france/elite_2,Orléans Loiret Basket,Vichy,2026-12-18T19:00:00+00:00,total,170.5,1.79,1.85,1642070157,100.0
+2026-12-18T18:39:58+00:00,1029504612,france/elite_2,Poitiers Basket 86,Le Havre,2026-12-18T19:00:00+00:00,moneyline,,1.7,1.96,1642070166,100.0
+2026-12-18T18:39:58+00:00,1029504612,france/elite_2,Poitiers Basket 86,Le Havre,2026-12-18T19:00:00+00:00,spread,-2.5,1.95,1.71,1642070166,100.0
+2026-12-18T18:39:58+00:00,1030160307,germany/pro_a,Artland Dragons,Crailsheim Merlins,2026-12-19T18:30:00+00:00,moneyline,,2.55,1.45,1642166433,100.0
+2026-12-18T18:39:58+00:00,1030160307,germany/pro_a,Artland Dragons,Crailsheim Merlins,2026-12-19T18:30:00+00:00,spread,3.5,2.0,1.72,1642166433,100.0
+2026-12-18T18:39:58+00:00,1030160307,germany/pro_a,Artland Dragons,Crailsheim Merlins,2026-12-19T18:30:00+00:00,total,160.5,1.75,1.96,1642166433,100.0
