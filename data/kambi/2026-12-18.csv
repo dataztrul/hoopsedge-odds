@@ -329,3 +329,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T13:32:03+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,total,160.5,1.89,1.91,1642016074,95.0
 2026-12-18T13:32:03+00:00,1028173974,sweden/basketligan__w_,Lulea BBK (W),KFUM Östersund Basket (W),2026-12-18T18:00:00+00:00,spread,-33.5,1.77,1.94,1642077248,100.0
 2026-12-18T13:32:03+00:00,1028173974,sweden/basketligan__w_,Lulea BBK (W),KFUM Östersund Basket (W),2026-12-18T18:00:00+00:00,total,157.5,1.75,1.96,1642077248,100.0
+2026-12-18T13:53:07+00:00,1029396599,turkey/tbl,Keçiören Belediyesi,Konya Buyuksehir Belediye Spor Kulubu,2026-12-19T13:30:00+00:00,moneyline,,1.5,2.4,,68.1
+2026-12-18T13:53:07+00:00,1029396599,turkey/tbl,Keçiören Belediyesi,Konya Buyuksehir Belediye Spor Kulubu,2026-12-19T13:30:00+00:00,spread,-3.5,1.8,1.9,,68.1
+2026-12-18T13:53:07+00:00,1029396599,turkey/tbl,Keçiören Belediyesi,Konya Buyuksehir Belediye Spor Kulubu,2026-12-19T13:30:00+00:00,total,171.5,1.66,2.1,,68.1
