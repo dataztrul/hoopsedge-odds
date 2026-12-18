@@ -678,3 +678,16 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T22:05:14+00:00,1028300968,denmark/basketligaen,BMS Herlev Wolfpack,EBAA,2026-12-19T13:00:00+00:00,spread,3.5,1.9,1.81,,67.6
 2026-12-18T22:05:14+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,moneyline,,1.74,2.04,1642170207,81.6
 2026-12-18T22:05:14+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,spread,-1.5,1.87,1.89,1642170207,81.6
+2026-12-18T22:20:40+00:00,1029005740,brazil/nbb,Associacao Bauru Basketball Team,Basquete Cearense,2026-12-18T22:30:00+00:00,total,157.5,1.82,1.88,,36.7
+2026-12-18T22:20:40+00:00,1029005737,brazil/nbb,Franca Basquetebol Clube,Unifacisa,2026-12-18T22:30:00+00:00,moneyline,,1.34,3.0,,40.2
+2026-12-18T22:20:40+00:00,1029005737,brazil/nbb,Franca Basquetebol Clube,Unifacisa,2026-12-18T22:30:00+00:00,spread,-6.5,1.9,1.8,,40.2
+2026-12-18T22:20:40+00:00,1029005737,brazil/nbb,Franca Basquetebol Clube,Unifacisa,2026-12-18T22:30:00+00:00,total,156.5,1.91,1.8,,40.2
+2026-12-18T22:20:40+00:00,1029005730,brazil/nbb,Brasília Basquete,EC Pinheiros B,2026-12-18T23:15:00+00:00,total,158.5,1.88,1.82,,27.1
+2026-12-18T22:20:40+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,total,170.5,1.85,1.85,1642170207,81.6
+2026-12-18T22:20:40+00:00,1028304639,poland/plk,Arka Gdynia,King Szczecin,2026-12-19T11:30:00+00:00,moneyline,,1.58,2.23,1642110938,85.3
+2026-12-18T22:20:40+00:00,1028304639,poland/plk,Arka Gdynia,King Szczecin,2026-12-19T11:30:00+00:00,spread,-2.5,1.8,1.9,1642110938,85.3
+2026-12-18T22:20:40+00:00,1028304639,poland/plk,Arka Gdynia,King Szczecin,2026-12-19T11:30:00+00:00,total,168.5,1.85,1.85,1642110938,85.3
+2026-12-18T22:20:40+00:00,1028304669,poland/plk,WKS Śląsk Wrocław,Energa Icon Sea Czarni Słupsk,2026-12-19T16:30:00+00:00,moneyline,,1.2,4.0,1642159121,73.0
+2026-12-18T22:20:40+00:00,1028304669,poland/plk,WKS Śląsk Wrocław,Energa Icon Sea Czarni Słupsk,2026-12-19T16:30:00+00:00,total,166.5,1.85,1.85,1642159121,73.0
+2026-12-18T22:20:40+00:00,1029396599,turkey/tbl,Keçiören Belediyesi,Konya Buyuksehir Belediye Spor Kulubu,2026-12-19T13:30:00+00:00,moneyline,,1.41,2.7,,68.1
+2026-12-18T22:20:40+00:00,1029396599,turkey/tbl,Keçiören Belediyesi,Konya Buyuksehir Belediye Spor Kulubu,2026-12-19T13:30:00+00:00,spread,-3.5,1.65,2.1,,68.1
