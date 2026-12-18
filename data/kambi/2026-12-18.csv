@@ -230,3 +230,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T09:39:46+00:00,1027960348,sweden/basketligan,Umeå BSKT,Köping Stars,2026-12-18T18:04:00+00:00,spread,1.5,1.81,1.9,1642065218,100.0
 2026-12-18T09:45:02+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,moneyline,,1.47,2.48,1642044271,100.0
 2026-12-18T09:45:02+00:00,1029659378,israel/liga_leumit,AS Ramat Hasharon,Hapoel Haifa BC,2026-12-18T11:15:00+00:00,spread,-3.5,1.76,1.95,1642044271,100.0
+2026-12-18T09:55:43+00:00,1028562676,euroleague,Anadolu Efes,Milano,2026-12-18T17:30:00+00:00,total,166.5,1.94,1.86,1642023178,100.0
+2026-12-18T09:55:43+00:00,1029659374,israel/liga_leumit,Maccabi Petah Tikva,Ironi Nahariya,2026-12-18T11:00:00+00:00,moneyline,,2.43,1.49,1642041652,100.0
+2026-12-18T09:55:43+00:00,1029659374,israel/liga_leumit,Maccabi Petah Tikva,Ironi Nahariya,2026-12-18T11:00:00+00:00,spread,5.5,1.68,2.05,1642041652,100.0
