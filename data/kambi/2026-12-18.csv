@@ -704,3 +704,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T22:52:23+00:00,1028727081,lithuania/lkl,Jonavos SK,BC Lietkabelis,2026-12-19T15:00:00+00:00,total,154.5,1.67,2.08,1642146543,88.5
 2026-12-18T23:07:39+00:00,1029005730,brazil/nbb,Brasília Basquete,EC Pinheiros B,2026-12-18T23:15:00+00:00,moneyline,,2.1,1.66,,27.1
 2026-12-18T23:07:39+00:00,1029005730,brazil/nbb,Brasília Basquete,EC Pinheiros B,2026-12-18T23:15:00+00:00,spread,2.5,1.8,1.9,,27.1
+2026-12-18T23:23:06+00:00,1029153070,greece/gbl,Vikos BC,Peristeri,2026-12-19T14:00:00+00:00,spread,4.5,1.83,1.85,1642177760,100.0
+2026-12-18T23:23:06+00:00,1029153070,greece/gbl,Vikos BC,Peristeri,2026-12-19T14:00:00+00:00,total,167.5,1.93,1.78,1642177760,100.0
