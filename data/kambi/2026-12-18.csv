@@ -176,3 +176,17 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T07:30:27+00:00,1028646345,germany/bbl,Würzburg Baskets,Syntainics MBC,2026-12-19T19:00:00+00:00,moneyline,,1.64,2.12,,51.3
 2026-12-18T07:30:27+00:00,1028646345,germany/bbl,Würzburg Baskets,Syntainics MBC,2026-12-19T19:00:00+00:00,spread,-2.5,1.87,1.84,,51.3
 2026-12-18T07:30:27+00:00,1028646345,germany/bbl,Würzburg Baskets,Syntainics MBC,2026-12-19T19:00:00+00:00,total,163.5,1.82,1.88,,51.3
+2026-12-18T07:40:41+00:00,1030190459,belgium/top_division_1,United Basket Woluwe,Basket Willebroek,2026-12-18T20:00:00+00:00,moneyline,,3.2,1.3,1642100523,100.0
+2026-12-18T07:40:41+00:00,1030190459,belgium/top_division_1,United Basket Woluwe,Basket Willebroek,2026-12-18T20:00:00+00:00,spread,6.5,1.94,1.77,1642100523,100.0
+2026-12-18T07:40:41+00:00,1030190459,belgium/top_division_1,United Basket Woluwe,Basket Willebroek,2026-12-18T20:00:00+00:00,total,172.5,1.84,1.86,1642100523,100.0
+2026-12-18T07:40:41+00:00,1029005732,brazil/nbb,Minas Tênis Clube,Mogi das Cruzes,2026-12-18T22:00:00+00:00,moneyline,,1.66,2.08,,47.2
+2026-12-18T07:40:41+00:00,1029005732,brazil/nbb,Minas Tênis Clube,Mogi das Cruzes,2026-12-18T22:00:00+00:00,spread,-2.5,1.9,1.8,,47.2
+2026-12-18T07:40:41+00:00,1029005732,brazil/nbb,Minas Tênis Clube,Mogi das Cruzes,2026-12-18T22:00:00+00:00,total,158.5,2.0,1.72,,47.2
+2026-12-18T07:40:41+00:00,1029005737,brazil/nbb,Franca Basquetebol Clube,Unifacisa,2026-12-18T22:30:00+00:00,moneyline,,1.34,2.95,,40.2
+2026-12-18T07:40:41+00:00,1029005737,brazil/nbb,Franca Basquetebol Clube,Unifacisa,2026-12-18T22:30:00+00:00,spread,-6.5,1.91,1.79,,40.2
+2026-12-18T07:40:41+00:00,1029005737,brazil/nbb,Franca Basquetebol Clube,Unifacisa,2026-12-18T22:30:00+00:00,total,154.5,1.85,1.85,,40.2
+2026-12-18T07:40:41+00:00,1028646363,germany/bbl,BV Chemnitz 99,EWE Baskets Oldenburg,2026-12-19T17:30:00+00:00,moneyline,,1.26,3.45,,41.3
+2026-12-18T07:40:41+00:00,1028646363,germany/bbl,BV Chemnitz 99,EWE Baskets Oldenburg,2026-12-19T17:30:00+00:00,spread,-7.5,1.81,1.89,,41.3
+2026-12-18T07:40:41+00:00,1028635523,italy/serie_a2,Basket Mestre,Giorgio Tesi Group Pistoia,2026-12-19T19:30:00+00:00,moneyline,,2.2,1.55,1642322550,100.0
+2026-12-18T07:40:41+00:00,1028635523,italy/serie_a2,Basket Mestre,Giorgio Tesi Group Pistoia,2026-12-19T19:30:00+00:00,spread,2.5,1.87,1.77,1642322550,100.0
+2026-12-18T07:40:41+00:00,1028635523,italy/serie_a2,Basket Mestre,Giorgio Tesi Group Pistoia,2026-12-19T19:30:00+00:00,total,150.5,1.8,1.84,1642322550,100.0
