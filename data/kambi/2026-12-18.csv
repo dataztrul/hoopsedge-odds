@@ -320,3 +320,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T13:05:31+00:00,1029396603,turkey/tbl,Final Gençlik,Ankaragucu Mamak,2026-12-19T13:00:00+00:00,total,162.5,1.9,1.8,1642210389,93.3
 2026-12-18T13:10:46+00:00,1029396603,turkey/tbl,Final Gençlik,Ankaragucu Mamak,2026-12-19T13:00:00+00:00,moneyline,,1.19,4.2,1642210389,93.3
 2026-12-18T13:10:46+00:00,1029396603,turkey/tbl,Final Gençlik,Ankaragucu Mamak,2026-12-19T13:00:00+00:00,spread,-9.5,1.84,1.86,1642210389,93.3
+2026-12-18T13:16:01+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,spread,-9.5,1.84,1.96,1642016074,95.0
+2026-12-18T13:16:01+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,total,160.5,1.86,1.94,1642016074,95.0
+2026-12-18T13:16:01+00:00,1028562686,euroleague,KK Crvena Zvezda Belgrade,Besiktas,2026-12-18T19:30:00+00:00,total,174.5,1.92,1.88,1642008722,100.0
