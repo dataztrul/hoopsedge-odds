@@ -233,3 +233,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T09:55:43+00:00,1028562676,euroleague,Anadolu Efes,Milano,2026-12-18T17:30:00+00:00,total,166.5,1.94,1.86,1642023178,100.0
 2026-12-18T09:55:43+00:00,1029659374,israel/liga_leumit,Maccabi Petah Tikva,Ironi Nahariya,2026-12-18T11:00:00+00:00,moneyline,,2.43,1.49,1642041652,100.0
 2026-12-18T09:55:43+00:00,1029659374,israel/liga_leumit,Maccabi Petah Tikva,Ironi Nahariya,2026-12-18T11:00:00+00:00,spread,5.5,1.68,2.05,1642041652,100.0
+2026-12-18T10:00:58+00:00,1029659374,israel/liga_leumit,Maccabi Petah Tikva,Ironi Nahariya,2026-12-18T11:00:00+00:00,moneyline,,2.23,1.58,1642041652,100.0
+2026-12-18T10:00:58+00:00,1029659374,israel/liga_leumit,Maccabi Petah Tikva,Ironi Nahariya,2026-12-18T11:00:00+00:00,spread,2.5,1.91,1.8,1642041652,100.0
+2026-12-18T10:00:58+00:00,1029082758,israel/super_league,Hapoel Holon,Maccabi Ashdod,2026-12-18T11:00:00+00:00,moneyline,,1.42,2.65,1642041651,100.0
+2026-12-18T10:00:58+00:00,1029082758,israel/super_league,Hapoel Holon,Maccabi Ashdod,2026-12-18T11:00:00+00:00,spread,-5.5,1.9,1.8,1642041651,100.0
