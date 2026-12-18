@@ -433,3 +433,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T17:25:49+00:00,1030224262,slovakia/extraliga,MBK Rieker Komárno,Nitra Blue Wings,2026-12-19T17:00:00+00:00,moneyline,,2.25,1.57,1642161565,100.0
 2026-12-18T17:25:49+00:00,1030224262,slovakia/extraliga,MBK Rieker Komárno,Nitra Blue Wings,2026-12-19T17:00:00+00:00,spread,3.5,1.79,1.91,1642161565,100.0
 2026-12-18T17:25:49+00:00,1030224262,slovakia/extraliga,MBK Rieker Komárno,Nitra Blue Wings,2026-12-19T17:00:00+00:00,total,162.5,1.87,1.83,1642161565,100.0
+2026-12-18T17:31:05+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,moneyline,,1.24,4.0,1642016074,95.0
+2026-12-18T17:31:05+00:00,1028562678,euroleague,Olympiacos BC,Partizan Belgrade,2026-12-18T18:30:00+00:00,spread,-8.5,1.89,1.91,1642016074,95.0
+2026-12-18T17:31:05+00:00,1029082788,israel/super_league,Maccabi Rishon Le Zion,Hapoel Tel Aviv,2026-12-19T17:15:00+00:00,moneyline,,2.95,1.35,1642162174,97.5
+2026-12-18T17:31:05+00:00,1029082788,israel/super_league,Maccabi Rishon Le Zion,Hapoel Tel Aviv,2026-12-19T17:15:00+00:00,spread,5.5,1.94,1.77,1642162174,97.5
+2026-12-18T17:31:05+00:00,1029082788,israel/super_league,Maccabi Rishon Le Zion,Hapoel Tel Aviv,2026-12-19T17:15:00+00:00,total,163.5,1.83,1.87,1642162174,97.5
