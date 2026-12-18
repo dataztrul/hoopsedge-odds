@@ -126,3 +126,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T04:44:54+00:00,1028475129,france/elite_2,Quimper,Evreux,2026-12-18T19:00:00+00:00,spread,-1.5,1.81,1.82,1642077283,100.0
 2026-12-18T04:44:54+00:00,1029766892,germany/pro_a,VfL SparkassenStars Bochum,Kirchheim Knights,2026-12-18T18:30:00+00:00,moneyline,,4.0,1.2,1642077261,88.3
 2026-12-18T04:44:54+00:00,1029766892,germany/pro_a,VfL SparkassenStars Bochum,Kirchheim Knights,2026-12-18T18:30:00+00:00,spread,9.5,1.85,1.85,1642077261,88.3
+2026-12-18T05:05:21+00:00,1028927678,aba_league,Borac Čačak,Cibona Zagreb,2026-12-18T17:00:00+00:00,moneyline,,2.08,1.66,1642077226,100.0
+2026-12-18T05:05:21+00:00,1028927678,aba_league,Borac Čačak,Cibona Zagreb,2026-12-18T17:00:00+00:00,spread,1.5,1.94,1.77,1642077226,100.0
+2026-12-18T05:05:21+00:00,1028300968,denmark/basketligaen,BMS Herlev Wolfpack,EBAA,2026-12-19T13:00:00+00:00,total,166.5,1.68,2.05,,67.6
