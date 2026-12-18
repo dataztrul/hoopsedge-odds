@@ -633,3 +633,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T20:05:05+00:00,1028495801,spain/liga_femenina__w_,Casademont Zaragoza (W),Star Center-Uni Ferrol (W),2026-12-19T20:00:00+00:00,moneyline,,1.02,9.5,1642170210,100.0
 2026-12-18T20:05:05+00:00,1028495801,spain/liga_femenina__w_,Casademont Zaragoza (W),Star Center-Uni Ferrol (W),2026-12-19T20:00:00+00:00,spread,-16.5,1.79,1.91,1642170210,100.0
 2026-12-18T20:05:05+00:00,1028495801,spain/liga_femenina__w_,Casademont Zaragoza (W),Star Center-Uni Ferrol (W),2026-12-19T20:00:00+00:00,total,147.5,1.88,1.82,1642170210,100.0
+2026-12-18T20:15:22+00:00,1028435576,portugal/lpb,SL Benfica,CD Povoa,2026-12-19T15:00:00+00:00,moneyline,,1.05,8.5,1642345139,100.0
+2026-12-18T20:15:22+00:00,1028435576,portugal/lpb,SL Benfica,CD Povoa,2026-12-19T15:00:00+00:00,spread,-16.5,1.8,1.9,1642345139,100.0
+2026-12-18T20:15:22+00:00,1028435576,portugal/lpb,SL Benfica,CD Povoa,2026-12-19T15:00:00+00:00,total,157.5,1.77,1.94,1642345139,100.0
+2026-12-18T20:15:22+00:00,1028495801,spain/liga_femenina__w_,Casademont Zaragoza (W),Star Center-Uni Ferrol (W),2026-12-19T20:00:00+00:00,spread,-17.5,1.91,1.8,1642170210,100.0
+2026-12-18T20:15:22+00:00,1028495801,spain/liga_femenina__w_,Casademont Zaragoza (W),Star Center-Uni Ferrol (W),2026-12-19T20:00:00+00:00,total,147.5,1.79,1.92,1642170210,100.0
