@@ -205,3 +205,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T07:51:08+00:00,1028635525,italy/serie_a2,Urania Milano,Nouva Pallacanestro Vigevano,2026-12-19T19:30:00+00:00,moneyline,,1.71,1.95,1642322551,86.4
 2026-12-18T07:51:08+00:00,1028635525,italy/serie_a2,Urania Milano,Nouva Pallacanestro Vigevano,2026-12-19T19:30:00+00:00,spread,-1.5,1.83,1.81,1642322551,86.4
 2026-12-18T07:51:08+00:00,1028635525,italy/serie_a2,Urania Milano,Nouva Pallacanestro Vigevano,2026-12-19T19:30:00+00:00,total,154.5,1.84,1.8,1642322551,86.4
+2026-12-18T08:01:23+00:00,1027960350,sweden/basketligan,Högsbo Basket,Södertälje Kings,2026-12-18T18:04:00+00:00,moneyline,,2.8,1.38,1642070139,91.7
+2026-12-18T08:01:23+00:00,1027960350,sweden/basketligan,Högsbo Basket,Södertälje Kings,2026-12-18T18:04:00+00:00,spread,3.5,2.16,1.62,1642070139,91.7
