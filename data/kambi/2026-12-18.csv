@@ -422,3 +422,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T17:09:09+00:00,1027960352,sweden/basketligan,Norrköping Dolphins,Borås Basket,2026-12-18T18:04:00+00:00,total,172.5,1.68,2.04,1642065216,100.0
 2026-12-18T17:09:09+00:00,1027960344,sweden/basketligan,KFUM Nässjö,Jämtland Basket,2026-12-18T18:04:00+00:00,moneyline,,2.85,1.37,1642065217,100.0
 2026-12-18T17:09:09+00:00,1027960344,sweden/basketligan,KFUM Nässjö,Jämtland Basket,2026-12-18T18:04:00+00:00,spread,6.5,1.77,1.94,1642065217,100.0
+2026-12-18T17:09:58+00:00,1028173967,sweden/basketligan__w_,Visby Ladies (W),Uppsala Basket (W),2026-12-18T17:30:00+00:00,moneyline,,2.75,1.4,1642065192,100.0
+2026-12-18T17:09:58+00:00,1028173967,sweden/basketligan__w_,Visby Ladies (W),Uppsala Basket (W),2026-12-18T17:30:00+00:00,spread,3.5,2.1,1.66,1642065192,100.0
