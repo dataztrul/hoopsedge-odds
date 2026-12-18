@@ -673,3 +673,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T21:49:59+00:00,1029005732,brazil/nbb,Minas Tênis Clube,Mogi das Cruzes,2026-12-18T22:00:00+00:00,total,157.5,1.91,1.79,,47.2
 2026-12-18T21:49:59+00:00,1028646363,germany/bbl,BV Chemnitz 99,EWE Baskets Oldenburg,2026-12-19T17:30:00+00:00,moneyline,,1.32,3.05,1642162181,100.0
 2026-12-18T21:49:59+00:00,1028646363,germany/bbl,BV Chemnitz 99,EWE Baskets Oldenburg,2026-12-19T17:30:00+00:00,spread,-6.5,1.84,1.86,1642162181,100.0
+2026-12-18T22:05:14+00:00,1029005737,brazil/nbb,Franca Basquetebol Clube,Unifacisa,2026-12-18T22:30:00+00:00,total,154.5,1.75,1.97,,40.2
+2026-12-18T22:05:14+00:00,1028300968,denmark/basketligaen,BMS Herlev Wolfpack,EBAA,2026-12-19T13:00:00+00:00,moneyline,,2.4,1.5,,67.6
+2026-12-18T22:05:14+00:00,1028300968,denmark/basketligaen,BMS Herlev Wolfpack,EBAA,2026-12-19T13:00:00+00:00,spread,3.5,1.9,1.81,,67.6
+2026-12-18T22:05:14+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,moneyline,,1.74,2.04,1642170207,81.6
+2026-12-18T22:05:14+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,spread,-1.5,1.87,1.89,1642170207,81.6
