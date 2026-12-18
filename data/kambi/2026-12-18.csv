@@ -362,3 +362,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-18T14:46:09+00:00,1029837900,poland/plk,Polski Cukier Start Lublin,Zastal Zielona Góra,2026-12-18T19:15:00+00:00,spread,3.5,1.81,1.89,1642220414,94.4
 2026-12-18T14:56:41+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,spread,-17.5,1.86,1.84,1642042409,100.0
 2026-12-18T14:56:41+00:00,1028280611,czech_republic/nbl,Basket Brno,Lokomotiva Plzeň,2026-12-18T15:30:00+00:00,total,167.5,2.1,1.65,1642042409,100.0
+2026-12-18T15:01:57+00:00,1029396600,turkey/tbl,Harem Spor Kulübü,OGM Ormanspor,2026-12-19T15:00:00+00:00,moneyline,,1.17,4.35,1642252740,100.0
+2026-12-18T15:01:57+00:00,1029396600,turkey/tbl,Harem Spor Kulübü,OGM Ormanspor,2026-12-19T15:00:00+00:00,spread,-9.5,1.8,1.91,1642252740,100.0
+2026-12-18T15:01:57+00:00,1029396600,turkey/tbl,Harem Spor Kulübü,OGM Ormanspor,2026-12-19T15:00:00+00:00,total,157.5,1.84,1.86,1642252740,100.0
