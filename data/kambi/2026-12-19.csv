@@ -18,3 +18,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T02:27:21+00:00,1028646342,germany/bbl,Science City Jena,FC Bayern München,2026-12-20T14:00:00+00:00,moneyline,,8.0,1.05,,42.4
 2026-12-19T02:27:21+00:00,1028646342,germany/bbl,Science City Jena,FC Bayern München,2026-12-20T14:00:00+00:00,spread,16.5,1.85,1.85,,42.4
 2026-12-19T02:27:21+00:00,1028646342,germany/bbl,Science City Jena,FC Bayern München,2026-12-20T14:00:00+00:00,total,164.5,1.83,1.87,,42.4
+2026-12-19T02:42:36+00:00,1028646365,germany/bbl,Gladiators Trier,Rostock Seawolves,2026-12-20T14:00:00+00:00,moneyline,,1.32,3.1,,45.7
+2026-12-19T02:42:36+00:00,1028646365,germany/bbl,Gladiators Trier,Rostock Seawolves,2026-12-20T14:00:00+00:00,spread,-6.5,1.81,1.9,,45.7
+2026-12-19T02:42:36+00:00,1028646365,germany/bbl,Gladiators Trier,Rostock Seawolves,2026-12-20T14:00:00+00:00,total,178.5,1.88,1.82,,45.7
