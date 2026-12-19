@@ -803,3 +803,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T20:12:42+00:00,1029153086,greece/gbl,AEK B.C.,Olympiacos BC,2026-12-20T11:00:00+00:00,spread,13.5,1.78,1.9,1642179535,75.0
 2026-12-19T20:34:27+00:00,1028992864,france/elite,Le Mans BC,Limoges CSP,2026-12-20T15:00:00+00:00,moneyline,,1.16,4.9,1642191002,100.0
 2026-12-19T20:34:27+00:00,1028992864,france/elite,Le Mans BC,Limoges CSP,2026-12-20T15:00:00+00:00,spread,-10.5,1.81,1.95,1642191002,100.0
+2026-12-19T21:16:14+00:00,1029336309,portugal/lfb__w_,CDEF Franco (W),Uniao Sportiva (W),2026-12-19T21:30:00+00:00,moneyline,,1.65,2.1,1642166500,85.5
+2026-12-19T21:16:14+00:00,1029336309,portugal/lfb__w_,CDEF Franco (W),Uniao Sportiva (W),2026-12-19T21:30:00+00:00,spread,-2.5,1.88,1.82,1642166500,85.5
+2026-12-19T21:16:14+00:00,1029336309,portugal/lfb__w_,CDEF Franco (W),Uniao Sportiva (W),2026-12-19T21:30:00+00:00,total,145.5,1.89,1.81,1642166500,85.5
+2026-12-19T21:16:14+00:00,1028697573,spain/leb_oro,Lucentum Alicante,Coto Córdoba CB,2026-12-20T11:30:00+00:00,moneyline,,1.1,5.2,1642180872,90.0
+2026-12-19T21:16:14+00:00,1028697573,spain/leb_oro,Lucentum Alicante,Coto Córdoba CB,2026-12-20T11:30:00+00:00,spread,-11.5,1.77,1.88,1642180872,90.0
+2026-12-19T21:16:14+00:00,1028697573,spain/leb_oro,Lucentum Alicante,Coto Córdoba CB,2026-12-20T11:30:00+00:00,total,155.5,1.85,1.79,1642180872,90.0
