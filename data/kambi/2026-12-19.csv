@@ -298,3 +298,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T11:47:18+00:00,1029396631,turkey/tbl,TED Ankara Kolejliler,Gaziantep Basketbol,2026-12-19T12:00:00+00:00,total,152.5,1.85,1.85,1642252739,100.0
 2026-12-19T11:57:52+00:00,1029396631,turkey/tbl,TED Ankara Kolejliler,Gaziantep Basketbol,2026-12-19T12:02:00+00:00,moneyline,,4.8,1.14,1642252739,100.0
 2026-12-19T11:57:52+00:00,1029396631,turkey/tbl,TED Ankara Kolejliler,Gaziantep Basketbol,2026-12-19T12:02:00+00:00,spread,10.5,1.89,1.81,1642252739,100.0
+2026-12-19T12:03:09+00:00,1028300968,denmark/basketligaen,BMS Herlev Wolfpack,EBAA,2026-12-19T13:00:00+00:00,spread,3.5,1.9,1.8,,67.6
+2026-12-19T12:03:09+00:00,1028300968,denmark/basketligaen,BMS Herlev Wolfpack,EBAA,2026-12-19T13:00:00+00:00,total,170.5,1.77,1.94,,67.6
+2026-12-19T12:03:09+00:00,1028312587,finland/korisliiga,Bisons Loimaa,Kouvot,2026-12-19T13:00:00+00:00,moneyline,,4.75,1.17,1642113987,100.0
+2026-12-19T12:03:09+00:00,1028312587,finland/korisliiga,Bisons Loimaa,Kouvot,2026-12-19T13:00:00+00:00,spread,10.5,1.91,1.85,1642113987,100.0
