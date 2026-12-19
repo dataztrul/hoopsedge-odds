@@ -821,3 +821,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T22:07:52+00:00,1029682627,turkey/super_league,Tofaş,Cayirova Belediyesi,2026-12-20T10:00:00+00:00,total,169.5,1.77,1.94,1642179504,100.0
 2026-12-19T22:23:04+00:00,1030277791,spain/liga_acb,Saski Baskonia,MoraBanc Andorra,2026-12-20T11:30:00+00:00,spread,-15.5,1.89,1.87,1642180874,86.4
 2026-12-19T22:23:04+00:00,1030277791,spain/liga_acb,Saski Baskonia,MoraBanc Andorra,2026-12-20T11:30:00+00:00,total,186.5,1.94,1.77,1642180874,86.4
+2026-12-19T22:38:29+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,moneyline,,1.38,2.8,1642180870,96.4
+2026-12-19T22:38:29+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,spread,-5.5,1.84,1.86,1642180870,96.4
+2026-12-19T22:38:29+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,total,180.5,1.81,1.89,1642180870,96.4
