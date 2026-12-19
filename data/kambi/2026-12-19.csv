@@ -277,3 +277,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T11:20:37+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,moneyline,,1.01,19.0,1642192731,100.0
 2026-12-19T11:20:37+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,spread,-22.5,1.8,1.9,1642192731,100.0
 2026-12-19T11:20:37+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,total,171.5,1.75,1.96,1642192731,100.0
+2026-12-19T11:31:12+00:00,1028304639,poland/plk,Arka Gdynia,King Szczecin,2026-12-19T11:36:00+00:00,moneyline,,1.47,2.48,1642110938,85.3
+2026-12-19T11:31:12+00:00,1028304639,poland/plk,Arka Gdynia,King Szczecin,2026-12-19T11:36:00+00:00,spread,-4.5,1.9,1.8,1642110938,85.3
+2026-12-19T11:31:12+00:00,1028304639,poland/plk,Arka Gdynia,King Szczecin,2026-12-19T11:36:00+00:00,total,168.5,1.87,1.83,1642110938,85.3
+2026-12-19T11:31:12+00:00,1029682625,turkey/super_league,Anadolu Efes,Bahcesehir Koleji,2026-12-20T15:00:00+00:00,moneyline,,1.66,2.08,1642192864,100.0
+2026-12-19T11:31:12+00:00,1029682625,turkey/super_league,Anadolu Efes,Bahcesehir Koleji,2026-12-20T15:00:00+00:00,spread,-1.5,1.76,1.95,1642192864,100.0
