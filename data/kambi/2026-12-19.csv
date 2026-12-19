@@ -472,3 +472,21 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T14:37:41+00:00,1028435576,portugal/lpb,SL Benfica,CD Povoa,2026-12-19T15:00:00+00:00,spread,-18.5,1.87,1.83,1642345139,100.0
 2026-12-19T14:43:29+00:00,1028312564,finland/korisliiga,Kauhajoki,Helsinki Seagulls,2026-12-19T16:00:00+00:00,total,164.5,1.98,1.73,1642159117,100.0
 2026-12-19T14:43:29+00:00,1028727079,lithuania/lkl,Gargždai SC,BC Rytas Vilnius,2026-12-19T14:50:00+00:00,total,181.5,1.75,1.96,1642131181,100.0
+2026-12-19T14:48:47+00:00,1030035803,sweden/basketligan__w_,Onsala Pirates (W),Alvik Basket (W),2026-12-19T15:00:00+00:00,moneyline,,2.02,1.71,1642148916,100.0
+2026-12-19T14:48:47+00:00,1030035803,sweden/basketligan__w_,Onsala Pirates (W),Alvik Basket (W),2026-12-19T15:00:00+00:00,spread,-1.5,2.2,1.6,1642148916,100.0
+2026-12-19T14:48:47+00:00,1030035803,sweden/basketligan__w_,Onsala Pirates (W),Alvik Basket (W),2026-12-19T15:00:00+00:00,total,146.5,1.75,1.97,1642148916,100.0
+2026-12-19T14:48:47+00:00,1028902639,bulgaria/nbl,Academic Bultex 99 Plovdiv,Rilski Sportist,2026-12-19T15:00:00+00:00,spread,10.5,1.83,1.87,1642148883,100.0
+2026-12-19T14:48:47+00:00,1028902639,bulgaria/nbl,Academic Bultex 99 Plovdiv,Rilski Sportist,2026-12-19T15:00:00+00:00,total,169.5,1.88,1.82,1642148883,100.0
+2026-12-19T14:48:47+00:00,1028312581,finland/korisliiga,Tampereen Pyrintö,Kataja Basket,2026-12-19T15:00:00+00:00,moneyline,,2.7,1.44,1642146515,100.0
+2026-12-19T14:48:47+00:00,1028312581,finland/korisliiga,Tampereen Pyrintö,Kataja Basket,2026-12-19T15:00:00+00:00,spread,4.5,1.93,1.83,1642146515,100.0
+2026-12-19T14:48:47+00:00,1028312581,finland/korisliiga,Tampereen Pyrintö,Kataja Basket,2026-12-19T15:00:00+00:00,total,159.5,1.88,1.82,1642146515,100.0
+2026-12-19T14:48:47+00:00,1028435576,portugal/lpb,SL Benfica,CD Povoa,2026-12-19T15:00:00+00:00,total,159.5,1.84,1.86,1642345139,100.0
+2026-12-19T14:48:47+00:00,1028435642,portugal/lpb,Sporting,Clube Atletico Queluz,2026-12-19T15:00:00+00:00,moneyline,,1.2,4.0,1642146540,90.0
+2026-12-19T14:48:47+00:00,1028435642,portugal/lpb,Sporting,Clube Atletico Queluz,2026-12-19T15:00:00+00:00,spread,-9.5,1.87,1.83,1642146540,90.0
+2026-12-19T14:48:47+00:00,1028435642,portugal/lpb,Sporting,Clube Atletico Queluz,2026-12-19T15:00:00+00:00,total,165.5,1.82,1.88,1642146540,90.0
+2026-12-19T14:48:47+00:00,1028435637,portugal/lpb,SC Braga,CAB Madeira,2026-12-19T15:00:00+00:00,spread,-5.5,1.81,1.9,1642146559,100.0
+2026-12-19T14:48:47+00:00,1028435637,portugal/lpb,SC Braga,CAB Madeira,2026-12-19T15:00:00+00:00,total,171.5,1.88,1.82,1642146559,100.0
+2026-12-19T14:48:47+00:00,1029682624,turkey/super_league,Yukatel Merkezefendi Belediyesi Denizli Basket,Bordo BK,2026-12-19T15:00:00+00:00,moneyline,,2.16,1.62,1642149074,100.0
+2026-12-19T14:48:47+00:00,1029682624,turkey/super_league,Yukatel Merkezefendi Belediyesi Denizli Basket,Bordo BK,2026-12-19T15:00:00+00:00,spread,1.5,2.0,1.72,1642149074,100.0
+2026-12-19T14:48:47+00:00,1029682624,turkey/super_league,Yukatel Merkezefendi Belediyesi Denizli Basket,Bordo BK,2026-12-19T15:00:00+00:00,total,172.5,1.87,1.83,1642149074,100.0
+2026-12-19T14:48:47+00:00,1029396600,turkey/tbl,Harem Spor Kulübü,OGM Ormanspor,2026-12-19T15:00:00+00:00,moneyline,,1.33,3.0,1642252740,100.0
