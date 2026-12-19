@@ -523,3 +523,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T15:32:20+00:00,1028280619,czech_republic/nbl,NH Ostrava,Sokol Pisek,2026-12-19T16:30:00+00:00,total,178.5,1.74,1.98,1642159125,81.8
 2026-12-19T15:32:20+00:00,1028280614,czech_republic/nbl,BK Opava,USK Praha,2026-12-19T16:30:00+00:00,moneyline,,1.48,2.48,1642161532,86.8
 2026-12-19T15:32:20+00:00,1028280614,czech_republic/nbl,BK Opava,USK Praha,2026-12-19T16:30:00+00:00,spread,-3.5,1.75,1.96,1642161532,86.8
+2026-12-19T15:37:38+00:00,1028304669,poland/plk,WKS Śląsk Wrocław,Energa Icon Sea Czarni Słupsk,2026-12-19T16:30:00+00:00,moneyline,,1.25,3.5,1642159121,73.0
+2026-12-19T15:37:38+00:00,1028304669,poland/plk,WKS Śląsk Wrocław,Energa Icon Sea Czarni Słupsk,2026-12-19T16:30:00+00:00,spread,-7.5,1.8,1.9,1642159121,73.0
+2026-12-19T15:37:38+00:00,1030216504,portugal/proliga,Maia Basket,Galitos Barreiro,2026-12-19T16:00:00+00:00,total,155.5,1.78,1.92,1642148961,100.0
+2026-12-19T15:37:38+00:00,1030216505,portugal/proliga,Ginásio Clube Olhanense,Clube dos Galitos,2026-12-19T16:30:00+00:00,moneyline,,2.0,1.72,1642159128,100.0
+2026-12-19T15:37:38+00:00,1030216505,portugal/proliga,Ginásio Clube Olhanense,Clube dos Galitos,2026-12-19T16:30:00+00:00,spread,1.5,1.86,1.84,1642159128,100.0
+2026-12-19T15:37:38+00:00,1030216505,portugal/proliga,Ginásio Clube Olhanense,Clube dos Galitos,2026-12-19T16:30:00+00:00,total,154.5,1.81,1.9,1642159128,100.0
