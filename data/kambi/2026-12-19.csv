@@ -357,3 +357,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T13:12:21+00:00,1029396601,turkey/tbl,Mersin Spor,Demir İnşaat Büyükçekmece,2026-12-20T13:00:00+00:00,moneyline,,7.0,1.06,1642215913,73.4
 2026-12-19T13:12:21+00:00,1029396601,turkey/tbl,Mersin Spor,Demir İnşaat Büyükçekmece,2026-12-20T13:00:00+00:00,spread,15.5,1.85,1.85,1642215913,73.4
 2026-12-19T13:12:21+00:00,1029396601,turkey/tbl,Mersin Spor,Demir İnşaat Büyükçekmece,2026-12-20T13:00:00+00:00,total,164.5,1.86,1.84,1642215913,73.4
+2026-12-19T13:17:39+00:00,1029396599,turkey/tbl,Keçiören Belediyesi,Konya Buyuksehir Belediye Spor Kulubu,2026-12-19T13:30:00+00:00,moneyline,,1.5,2.4,,68.1
+2026-12-19T13:17:39+00:00,1029396599,turkey/tbl,Keçiören Belediyesi,Konya Buyuksehir Belediye Spor Kulubu,2026-12-19T13:30:00+00:00,spread,-4.5,1.92,1.78,,68.1
+2026-12-19T13:17:39+00:00,1029396599,turkey/tbl,Keçiören Belediyesi,Konya Buyuksehir Belediye Spor Kulubu,2026-12-19T13:30:00+00:00,total,174.5,1.68,2.06,,68.1
