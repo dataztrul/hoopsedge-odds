@@ -561,3 +561,20 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T16:04:22+00:00,1028750518,spain/liga_acb,Monbus Obradoiro,Leyma Coruña,2026-12-20T11:00:00+00:00,moneyline,,1.5,2.5,,41.3
 2026-12-19T16:04:22+00:00,1028750518,spain/liga_acb,Monbus Obradoiro,Leyma Coruña,2026-12-20T11:00:00+00:00,spread,-4.5,1.9,1.86,,41.3
 2026-12-19T16:04:22+00:00,1028750489,spain/liga_acb,Casademont Zaragoza,Real Madrid Baloncesto,2026-12-20T18:00:00+00:00,total,187.5,1.82,1.88,,41.9
+2026-12-19T16:09:40+00:00,1028435624,portugal/lpb,Vitória S.C.,CP Esgueira,2026-12-19T17:00:00+00:00,moneyline,,1.53,2.33,1642161564,88.9
+2026-12-19T16:09:40+00:00,1028435624,portugal/lpb,Vitória S.C.,CP Esgueira,2026-12-19T17:00:00+00:00,spread,-3.5,1.85,1.85,1642161564,88.9
+2026-12-19T16:09:40+00:00,1028750518,spain/liga_acb,Monbus Obradoiro,Leyma Coruña,2026-12-20T11:00:00+00:00,moneyline,,1.5,2.5,1642184234,90.9
+2026-12-19T16:09:40+00:00,1028750518,spain/liga_acb,Monbus Obradoiro,Leyma Coruña,2026-12-20T11:00:00+00:00,spread,-4.5,1.9,1.86,1642184234,90.9
+2026-12-19T16:09:40+00:00,1028750518,spain/liga_acb,Monbus Obradoiro,Leyma Coruña,2026-12-20T11:00:00+00:00,total,190.5,1.85,1.85,1642184234,90.9
+2026-12-19T16:09:40+00:00,1028750504,spain/liga_acb,BAXI Manresa,Club Basquet Girona 2014,2026-12-20T11:00:00+00:00,moneyline,,1.53,2.45,1642179527,86.8
+2026-12-19T16:09:40+00:00,1028750504,spain/liga_acb,BAXI Manresa,Club Basquet Girona 2014,2026-12-20T11:00:00+00:00,spread,-3.5,1.83,1.93,1642179527,86.8
+2026-12-19T16:09:40+00:00,1028750504,spain/liga_acb,BAXI Manresa,Club Basquet Girona 2014,2026-12-20T11:00:00+00:00,total,182.5,1.84,1.86,1642179527,86.8
+2026-12-19T16:09:40+00:00,1028750517,spain/liga_acb,Valencia Basket Club,La Laguna Tenerife,2026-12-20T11:30:00+00:00,moneyline,,1.18,4.6,1642184251,100.0
+2026-12-19T16:09:40+00:00,1028750517,spain/liga_acb,Valencia Basket Club,La Laguna Tenerife,2026-12-20T11:30:00+00:00,spread,-10.5,1.84,1.92,1642184251,100.0
+2026-12-19T16:09:40+00:00,1028750517,spain/liga_acb,Valencia Basket Club,La Laguna Tenerife,2026-12-20T11:30:00+00:00,total,183.5,1.85,1.85,1642184251,100.0
+2026-12-19T16:09:40+00:00,1028750521,spain/liga_acb,Bilbao Basket,FC Barcelona,2026-12-20T16:00:00+00:00,moneyline,,2.17,1.66,1642192810,100.0
+2026-12-19T16:09:40+00:00,1028750521,spain/liga_acb,Bilbao Basket,FC Barcelona,2026-12-20T16:00:00+00:00,spread,2.5,1.87,1.89,1642192810,100.0
+2026-12-19T16:09:40+00:00,1028750521,spain/liga_acb,Bilbao Basket,FC Barcelona,2026-12-20T16:00:00+00:00,total,181.5,1.81,1.89,1642192810,100.0
+2026-12-19T16:09:40+00:00,1028750489,spain/liga_acb,Casademont Zaragoza,Real Madrid Baloncesto,2026-12-20T18:00:00+00:00,moneyline,,4.0,1.23,1642197674,100.0
+2026-12-19T16:09:40+00:00,1028750489,spain/liga_acb,Casademont Zaragoza,Real Madrid Baloncesto,2026-12-20T18:00:00+00:00,spread,8.5,2.0,1.78,1642197674,100.0
+2026-12-19T16:09:40+00:00,1028750489,spain/liga_acb,Casademont Zaragoza,Real Madrid Baloncesto,2026-12-20T18:00:00+00:00,total,187.5,1.82,1.88,1642197674,100.0
