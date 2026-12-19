@@ -666,3 +666,17 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T17:08:18+00:00,1028304633,poland/plk,Górnik Zamek Książ Wałbrzych,Trefl Sopot,2026-12-20T16:30:00+00:00,total,167.5,1.88,1.82,1642197512,84.9
 2026-12-19T17:08:18+00:00,1028697571,spain/leb_oro,Rio Ourense Termal,CDE Albacete Basket,2026-12-19T18:00:00+00:00,spread,-10.5,1.8,1.84,1642162214,78.0
 2026-12-19T17:08:18+00:00,1028697571,spain/leb_oro,Rio Ourense Termal,CDE Albacete Basket,2026-12-19T18:00:00+00:00,total,157.5,1.61,2.08,1642162214,78.0
+2026-12-19T17:18:51+00:00,1028992858,france/elite,Gravelines-Dunkerque,Cholet,2026-12-19T17:30:00+00:00,total,170.5,1.82,1.88,1642159180,100.0
+2026-12-19T17:18:51+00:00,1030260697,germany/bbl,Bamberg Baskets,Phoenix Hagen,2026-12-19T17:30:00+00:00,spread,-11.5,1.88,1.82,1642159181,89.3
+2026-12-19T17:18:51+00:00,1030260697,germany/bbl,Bamberg Baskets,Phoenix Hagen,2026-12-19T17:30:00+00:00,total,176.5,1.87,1.83,1642159181,89.3
+2026-12-19T17:18:51+00:00,1028646363,germany/bbl,BV Chemnitz 99,EWE Baskets Oldenburg,2026-12-19T17:30:00+00:00,moneyline,,1.48,2.48,1642162181,100.0
+2026-12-19T17:18:51+00:00,1028646363,germany/bbl,BV Chemnitz 99,EWE Baskets Oldenburg,2026-12-19T17:30:00+00:00,spread,-4.5,1.9,1.8,1642162181,100.0
+2026-12-19T17:18:51+00:00,1028646363,germany/bbl,BV Chemnitz 99,EWE Baskets Oldenburg,2026-12-19T17:30:00+00:00,total,166.5,1.83,1.87,1642162181,100.0
+2026-12-19T17:18:51+00:00,1030159671,germany/pro_a,BG Göttingen,Orange Academy,2026-12-19T17:30:00+00:00,moneyline,,1.08,6.5,1642162187,100.0
+2026-12-19T17:18:51+00:00,1030159671,germany/pro_a,BG Göttingen,Orange Academy,2026-12-19T17:30:00+00:00,spread,-14.5,1.88,1.83,1642162187,100.0
+2026-12-19T17:18:51+00:00,1030159671,germany/pro_a,BG Göttingen,Orange Academy,2026-12-19T17:30:00+00:00,total,167.5,1.87,1.83,1642162187,100.0
+2026-12-19T17:18:51+00:00,1028697575,spain/leb_oro,Baloncesto Fuenlabrada,Palmer Basket Mallorca,2026-12-19T17:30:00+00:00,spread,-6.5,1.88,1.77,1642159188,100.0
+2026-12-19T17:18:51+00:00,1028697575,spain/leb_oro,Baloncesto Fuenlabrada,Palmer Basket Mallorca,2026-12-19T17:30:00+00:00,total,160.5,1.83,1.81,1642159188,100.0
+2026-12-19T17:18:51+00:00,1028495840,spain/liga_femenina__w_,Hozono Global Jairis (W),ADB Araski (W),2026-12-19T17:30:00+00:00,spread,-21.5,1.86,1.84,1642159183,87.5
+2026-12-19T17:18:51+00:00,1028495827,spain/liga_femenina__w_,Spar Citylift Girona (W),Baloncesto Leganes (W),2026-12-19T17:30:00+00:00,spread,-17.5,1.85,1.85,1642162184,100.0
+2026-12-19T17:18:51+00:00,1028495827,spain/liga_femenina__w_,Spar Citylift Girona (W),Baloncesto Leganes (W),2026-12-19T17:30:00+00:00,total,149.5,1.86,1.84,1642162184,100.0
