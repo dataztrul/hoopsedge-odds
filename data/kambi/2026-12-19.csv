@@ -48,3 +48,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T04:20:45+00:00,1028750521,spain/liga_acb,Bilbao Basket,FC Barcelona,2026-12-20T16:00:00+00:00,moneyline,,2.17,1.66,,41.4
 2026-12-19T04:20:45+00:00,1028750521,spain/liga_acb,Bilbao Basket,FC Barcelona,2026-12-20T16:00:00+00:00,spread,2.5,1.87,1.89,,41.4
 2026-12-19T04:20:45+00:00,1028750521,spain/liga_acb,Bilbao Basket,FC Barcelona,2026-12-20T16:00:00+00:00,total,181.5,1.81,1.89,,41.4
+2026-12-19T04:51:51+00:00,1028635225,italy/lega_a,Umana Reyer Venezia,Milano,2026-12-20T15:00:00+00:00,moneyline,,2.25,1.61,,45.7
+2026-12-19T04:51:51+00:00,1028635225,italy/lega_a,Umana Reyer Venezia,Milano,2026-12-20T15:00:00+00:00,spread,2.5,1.94,1.83,,45.7
+2026-12-19T04:51:51+00:00,1028635225,italy/lega_a,Umana Reyer Venezia,Milano,2026-12-20T15:00:00+00:00,total,169.5,1.88,1.82,,45.7
