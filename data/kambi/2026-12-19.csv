@@ -824,3 +824,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T22:38:29+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,moneyline,,1.38,2.8,1642180870,96.4
 2026-12-19T22:38:29+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,spread,-5.5,1.84,1.86,1642180870,96.4
 2026-12-19T22:38:29+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,total,180.5,1.81,1.89,1642180870,96.4
+2026-12-19T22:53:40+00:00,1028927672,aba_league,KK Crvena Zvezda Belgrade,FMP Beograd,2026-12-20T12:00:00+00:00,spread,-18.5,1.82,1.88,1642180889,100.0
+2026-12-19T22:53:40+00:00,1028927672,aba_league,KK Crvena Zvezda Belgrade,FMP Beograd,2026-12-20T12:00:00+00:00,total,171.5,1.85,1.85,1642180889,100.0
+2026-12-19T22:53:40+00:00,1028646348,germany/bbl,Baskets Bonn,Skyliners Frankfurt,2026-12-20T14:00:00+00:00,moneyline,,1.3,3.2,1642184312,100.0
+2026-12-19T22:53:40+00:00,1028646348,germany/bbl,Baskets Bonn,Skyliners Frankfurt,2026-12-20T14:00:00+00:00,spread,-6.5,1.8,1.91,1642184312,100.0
+2026-12-19T22:53:40+00:00,1028646348,germany/bbl,Baskets Bonn,Skyliners Frankfurt,2026-12-20T14:00:00+00:00,total,165.5,1.81,1.9,1642184312,100.0
+2026-12-19T22:53:40+00:00,1029082754,israel/super_league,Hapoel Jerusalem,Ironi Ramat Gan,2026-12-20T18:55:00+00:00,spread,-16.5,1.81,1.89,1642197681,100.0
+2026-12-19T22:53:40+00:00,1029082754,israel/super_league,Hapoel Jerusalem,Ironi Ramat Gan,2026-12-20T18:55:00+00:00,total,159.5,1.78,1.92,1642197681,100.0
