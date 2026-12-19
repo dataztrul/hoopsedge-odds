@@ -851,3 +851,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T23:24:52+00:00,1028697577,spain/leb_oro,C.B. Granada,Menorca Bàsquet,2026-12-20T11:30:00+00:00,moneyline,,1.24,3.45,1642184253,100.0
 2026-12-19T23:24:52+00:00,1028697577,spain/leb_oro,C.B. Granada,Menorca Bàsquet,2026-12-20T11:30:00+00:00,spread,-7.5,1.8,1.84,1642184253,100.0
 2026-12-19T23:24:52+00:00,1028697577,spain/leb_oro,C.B. Granada,Menorca Bàsquet,2026-12-20T11:30:00+00:00,total,152.5,1.81,1.83,1642184253,100.0
+2026-12-19T23:40:15+00:00,1029218348,lithuania/lkl,KK Taurage,BC Neptūnas,2026-12-20T17:10:00+00:00,moneyline,,1.58,2.23,1642197539,100.0
+2026-12-19T23:40:15+00:00,1029218348,lithuania/lkl,KK Taurage,BC Neptūnas,2026-12-20T17:10:00+00:00,spread,-3.5,1.91,1.8,1642197539,100.0
+2026-12-19T23:40:15+00:00,1029218348,lithuania/lkl,KK Taurage,BC Neptūnas,2026-12-20T17:10:00+00:00,total,171.5,1.83,1.87,1642197539,100.0
+2026-12-19T23:40:15+00:00,1029336308,portugal/lfb__w_,Quinta Dos Lombos (W),Gdessa Barreiro (W),2026-12-20T11:45:00+00:00,moneyline,,1.25,3.55,1642179553,100.0
+2026-12-19T23:40:15+00:00,1029336308,portugal/lfb__w_,Quinta Dos Lombos (W),Gdessa Barreiro (W),2026-12-20T11:45:00+00:00,spread,-9.5,2.1,1.66,1642179553,100.0
+2026-12-19T23:40:15+00:00,1030277791,spain/liga_acb,Saski Baskonia,MoraBanc Andorra,2026-12-20T11:30:00+00:00,moneyline,,1.09,7.0,1642180874,86.4
+2026-12-19T23:40:15+00:00,1030277791,spain/liga_acb,Saski Baskonia,MoraBanc Andorra,2026-12-20T11:30:00+00:00,spread,-14.5,1.93,1.83,1642180874,86.4
+2026-12-19T23:40:15+00:00,1030277791,spain/liga_acb,Saski Baskonia,MoraBanc Andorra,2026-12-20T11:30:00+00:00,total,186.5,1.98,1.74,1642180874,86.4
