@@ -747,3 +747,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T18:27:41+00:00,1028927788,aba_league,Basketclubs Vienna,BC Dubai,2026-12-20T17:00:00+00:00,moneyline,,7.5,1.06,1642460896,100.0
 2026-12-19T18:27:41+00:00,1028927788,aba_league,Basketclubs Vienna,BC Dubai,2026-12-20T17:00:00+00:00,spread,14.5,1.89,1.81,1642460896,100.0
 2026-12-19T18:27:41+00:00,1028927788,aba_league,Basketclubs Vienna,BC Dubai,2026-12-20T17:00:00+00:00,total,168.5,1.85,1.85,1642460896,100.0
+2026-12-19T18:32:55+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,spread,-1.5,1.87,1.9,1642170207,81.6
+2026-12-19T18:32:55+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,total,171.5,1.83,1.87,1642170207,81.6
+2026-12-19T18:32:55+00:00,1028635523,italy/serie_a2,Basket Mestre,Giorgio Tesi Group Pistoia,2026-12-19T19:30:00+00:00,total,150.5,1.71,1.95,1642322550,100.0
