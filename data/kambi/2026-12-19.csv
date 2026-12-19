@@ -253,3 +253,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T10:37:55+00:00,1028697571,spain/leb_oro,Rio Ourense Termal,CDE Albacete Basket,2026-12-19T18:00:00+00:00,moneyline,,1.14,4.5,1642162214,78.0
 2026-12-19T10:37:55+00:00,1028697571,spain/leb_oro,Rio Ourense Termal,CDE Albacete Basket,2026-12-19T18:00:00+00:00,spread,-10.5,1.81,1.83,1642162214,78.0
 2026-12-19T10:37:55+00:00,1028697571,spain/leb_oro,Rio Ourense Termal,CDE Albacete Basket,2026-12-19T18:00:00+00:00,total,157.5,1.8,1.85,1642162214,78.0
+2026-12-19T10:43:24+00:00,1028312579,finland/korisliiga,Lahti Basketball,Kipina,2026-12-19T14:00:00+00:00,moneyline,,1.68,2.14,1642122794,100.0
+2026-12-19T10:43:24+00:00,1028312579,finland/korisliiga,Lahti Basketball,Kipina,2026-12-19T14:00:00+00:00,spread,-2.5,1.91,1.85,1642122794,100.0
+2026-12-19T10:43:24+00:00,1028312581,finland/korisliiga,Tampereen Pyrintö,Kataja Basket,2026-12-19T15:00:00+00:00,total,160.5,1.96,1.75,1642146515,100.0
+2026-12-19T10:43:24+00:00,1029741117,turkey/kbsl__w_,CBK Mersin Yenisehir Bld (W),Botas Spor (W),2026-12-19T11:00:00+00:00,moneyline,,1.16,4.5,1642122722,100.0
+2026-12-19T10:43:24+00:00,1029741117,turkey/kbsl__w_,CBK Mersin Yenisehir Bld (W),Botas Spor (W),2026-12-19T11:00:00+00:00,spread,-10.5,1.88,1.82,1642122722,100.0
+2026-12-19T10:43:24+00:00,1029741117,turkey/kbsl__w_,CBK Mersin Yenisehir Bld (W),Botas Spor (W),2026-12-19T11:00:00+00:00,total,150.5,1.81,1.89,1642122722,100.0
