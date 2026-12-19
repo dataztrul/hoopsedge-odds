@@ -285,3 +285,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T11:36:30+00:00,1028646343,germany/bbl,Alba Berlin,SC Rasta Vechta,2026-12-20T15:30:00+00:00,moneyline,,1.19,4.1,,47.5
 2026-12-19T11:36:30+00:00,1028646343,germany/bbl,Alba Berlin,SC Rasta Vechta,2026-12-20T15:30:00+00:00,spread,-10.5,1.91,1.79,,47.5
 2026-12-19T11:36:30+00:00,1028646343,germany/bbl,Alba Berlin,SC Rasta Vechta,2026-12-20T15:30:00+00:00,total,175.5,1.88,1.82,,47.5
+2026-12-19T11:41:49+00:00,1028280614,czech_republic/nbl,BK Opava,USK Praha,2026-12-19T16:30:00+00:00,total,174.5,1.75,1.96,1642161532,86.8
+2026-12-19T11:41:49+00:00,1029269557,italy/lega_a,APU Old Wild West Udine,BC Roma,2026-12-19T19:00:00+00:00,moneyline,,1.57,2.33,1642170295,100.0
+2026-12-19T11:41:49+00:00,1029269557,italy/lega_a,APU Old Wild West Udine,BC Roma,2026-12-19T19:00:00+00:00,spread,-2.5,1.77,2.0,1642170295,100.0
+2026-12-19T11:41:49+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,moneyline,,1.91,1.85,1642170207,81.6
+2026-12-19T11:41:49+00:00,1030266115,italy/lega_a,Pallacanestro Cantù,Dolomiti Energia Trento,2026-12-19T19:30:00+00:00,spread,-0.5,1.91,1.85,1642170207,81.6
+2026-12-19T11:41:49+00:00,1028697571,spain/leb_oro,Rio Ourense Termal,CDE Albacete Basket,2026-12-19T18:00:00+00:00,total,157.5,1.7,1.96,1642162214,78.0
