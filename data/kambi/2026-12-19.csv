@@ -143,3 +143,12 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T07:48:18+00:00,1028435641,portugal/lpb,Ovarense,Portimonense SC,2026-12-19T16:00:00+00:00,total,165.5,1.83,1.87,1642148957,100.0
 2026-12-19T07:58:36+00:00,1030160307,germany/pro_a,Artland Dragons,Crailsheim Merlins,2026-12-19T18:30:00+00:00,moneyline,,2.85,1.36,1642166433,100.0
 2026-12-19T07:58:36+00:00,1030160307,germany/pro_a,Artland Dragons,Crailsheim Merlins,2026-12-19T18:30:00+00:00,spread,3.5,2.2,1.58,1642166433,100.0
+2026-12-19T08:09:07+00:00,1028312572,finland/korisliiga,Korihait,KTP-Basket,2026-12-19T16:00:00+00:00,moneyline,,1.91,1.85,1642149145,100.0
+2026-12-19T08:09:07+00:00,1028312572,finland/korisliiga,Korihait,KTP-Basket,2026-12-19T16:00:00+00:00,spread,-0.5,1.91,1.85,1642149145,100.0
+2026-12-19T08:09:07+00:00,1028312572,finland/korisliiga,Korihait,KTP-Basket,2026-12-19T16:00:00+00:00,total,176.5,1.85,1.85,1642149145,100.0
+2026-12-19T08:09:07+00:00,1028312564,finland/korisliiga,Kauhajoki,Helsinki Seagulls,2026-12-19T16:00:00+00:00,moneyline,,1.38,2.88,1642159117,100.0
+2026-12-19T08:09:07+00:00,1028312564,finland/korisliiga,Kauhajoki,Helsinki Seagulls,2026-12-19T16:00:00+00:00,spread,-5.5,1.87,1.89,1642159117,100.0
+2026-12-19T08:09:07+00:00,1028312564,finland/korisliiga,Kauhajoki,Helsinki Seagulls,2026-12-19T16:00:00+00:00,total,164.5,1.86,1.84,1642159117,100.0
+2026-12-19T08:09:07+00:00,1028635533,italy/serie_a2,IVPC Del Fes Avellino,Libertas Livorno,2026-12-20T19:45:00+00:00,moneyline,,1.72,1.93,1642318252,100.0
+2026-12-19T08:09:07+00:00,1028635533,italy/serie_a2,IVPC Del Fes Avellino,Libertas Livorno,2026-12-20T19:45:00+00:00,spread,-1.5,1.86,1.78,1642318252,100.0
+2026-12-19T08:09:07+00:00,1028635533,italy/serie_a2,IVPC Del Fes Avellino,Libertas Livorno,2026-12-20T19:45:00+00:00,total,151.5,1.78,1.86,1642318252,100.0
