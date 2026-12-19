@@ -782,3 +782,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T19:20:21+00:00,1028635525,italy/serie_a2,Urania Milano,Nouva Pallacanestro Vigevano,2026-12-19T19:30:00+00:00,spread,0.5,1.87,1.77,1642322551,86.4
 2026-12-19T19:20:21+00:00,1028635523,italy/serie_a2,Basket Mestre,Giorgio Tesi Group Pistoia,2026-12-19T19:30:00+00:00,spread,1.5,1.87,1.77,1642322550,100.0
 2026-12-19T19:20:21+00:00,1028635523,italy/serie_a2,Basket Mestre,Giorgio Tesi Group Pistoia,2026-12-19T19:30:00+00:00,total,153.5,1.86,1.78,1642322550,100.0
+2026-12-19T19:25:34+00:00,1028130328,bnxt_league,Leuven Bears,CB Liege,2026-12-19T19:30:00+00:00,moneyline,,1.63,2.1,1642166463,100.0
+2026-12-19T19:25:34+00:00,1028130328,bnxt_league,Leuven Bears,CB Liege,2026-12-19T19:30:00+00:00,spread,-2.5,1.87,1.81,1642166463,100.0
+2026-12-19T19:25:34+00:00,1028130336,bnxt_league,Kangoeroes Basket Mechelen,Spirou Basket,2026-12-19T19:30:00+00:00,moneyline,,1.94,1.75,1642170302,100.0
+2026-12-19T19:25:34+00:00,1028130336,bnxt_league,Kangoeroes Basket Mechelen,Spirou Basket,2026-12-19T19:30:00+00:00,spread,-0.5,1.94,1.75,1642170302,100.0
