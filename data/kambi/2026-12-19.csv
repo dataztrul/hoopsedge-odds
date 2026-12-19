@@ -607,3 +607,13 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-19T16:30:52+00:00,1028803937,united_kingdom/super_league_basketball,Leicester Riders,Cheshire Phoenix,2026-12-20T16:00:00+00:00,moneyline,,1.95,1.76,1642196789,100.0
 2026-12-19T16:30:52+00:00,1028803937,united_kingdom/super_league_basketball,Leicester Riders,Cheshire Phoenix,2026-12-20T16:00:00+00:00,spread,1.5,1.82,1.88,1642196789,100.0
 2026-12-19T16:30:52+00:00,1028803937,united_kingdom/super_league_basketball,Leicester Riders,Cheshire Phoenix,2026-12-20T16:00:00+00:00,total,175.5,1.85,1.85,1642196789,100.0
+2026-12-19T16:36:22+00:00,1028280607,czech_republic/nbl,BK Děčín,Hradec Kralove,2026-12-19T17:00:00+00:00,moneyline,,1.06,7.0,1642159169,100.0
+2026-12-19T16:36:22+00:00,1028280607,czech_republic/nbl,BK Děčín,Hradec Kralove,2026-12-19T17:00:00+00:00,spread,-14.5,1.77,1.93,1642159169,100.0
+2026-12-19T16:36:22+00:00,1029508958,france/elite,Paris Basket,Dijon JDA,2026-12-20T18:00:00+00:00,moneyline,,1.19,4.5,1642196833,100.0
+2026-12-19T16:36:22+00:00,1029508958,france/elite,Paris Basket,Dijon JDA,2026-12-20T18:00:00+00:00,spread,-10.5,1.88,1.88,1642196833,100.0
+2026-12-19T16:36:22+00:00,1030159671,germany/pro_a,BG Göttingen,Orange Academy,2026-12-19T17:30:00+00:00,total,164.5,1.63,2.15,1642162187,100.0
+2026-12-19T16:36:22+00:00,1029082765,israel/super_league,Hapoel Haemek,Maccabi Tel Aviv,2026-12-20T16:30:00+00:00,moneyline,,4.5,1.16,1642192945,100.0
+2026-12-19T16:36:22+00:00,1029082765,israel/super_league,Hapoel Haemek,Maccabi Tel Aviv,2026-12-20T16:30:00+00:00,spread,10.5,1.83,1.87,1642192945,100.0
+2026-12-19T16:36:22+00:00,1029082765,israel/super_league,Hapoel Haemek,Maccabi Tel Aviv,2026-12-20T16:30:00+00:00,total,162.5,1.91,1.8,1642192945,100.0
+2026-12-19T16:36:22+00:00,1028495840,spain/liga_femenina__w_,Hozono Global Jairis (W),ADB Araski (W),2026-12-19T17:30:00+00:00,spread,-21.5,1.85,1.85,1642159183,87.5
+2026-12-19T16:36:22+00:00,1028495840,spain/liga_femenina__w_,Hozono Global Jairis (W),ADB Araski (W),2026-12-19T17:30:00+00:00,total,138.5,1.9,1.8,1642159183,87.5
