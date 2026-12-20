@@ -167,3 +167,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T10:35:09+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,moneyline,,1.3,3.2,1642180870,96.4
 2026-12-20T10:35:09+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,spread,-6.5,1.78,1.92,1642180870,96.4
 2026-12-20T10:35:09+00:00,1028750504,spain/liga_acb,BAXI Manresa,Club Basquet Girona 2014,2026-12-20T11:00:00+00:00,total,183.5,1.83,1.87,1642179527,86.8
+2026-12-20T10:45:36+00:00,1028750518,spain/liga_acb,Monbus Obradoiro,Leyma Coruña,2026-12-20T11:00:00+00:00,spread,-4.5,1.9,1.87,1642184234,90.9
+2026-12-20T10:45:36+00:00,1028750504,spain/liga_acb,BAXI Manresa,Club Basquet Girona 2014,2026-12-20T11:00:00+00:00,spread,-5.5,1.9,1.86,1642179527,86.8
+2026-12-20T10:45:36+00:00,1028750504,spain/liga_acb,BAXI Manresa,Club Basquet Girona 2014,2026-12-20T11:00:00+00:00,total,183.5,1.82,1.88,1642179527,86.8
+2026-12-20T10:45:36+00:00,1029741118,turkey/kbsl__w_,Emlak Konut Spor Kulubu (W),Fenerbahçe Beko (W),2026-12-20T11:00:00+00:00,spread,15.5,1.88,1.82,1642210367,100.0
+2026-12-20T10:45:36+00:00,1029741118,turkey/kbsl__w_,Emlak Konut Spor Kulubu (W),Fenerbahçe Beko (W),2026-12-20T11:00:00+00:00,total,158.5,1.97,1.75,1642210367,100.0
