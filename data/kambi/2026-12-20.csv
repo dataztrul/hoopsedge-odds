@@ -275,3 +275,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T14:37:34+00:00,1028803919,united_kingdom/super_league_basketball,Manchester Basketball,Newcastle Eagles,2026-12-20T15:00:00+00:00,moneyline,,1.95,1.76,1642192871,100.0
 2026-12-20T14:37:34+00:00,1028803919,united_kingdom/super_league_basketball,Manchester Basketball,Newcastle Eagles,2026-12-20T15:00:00+00:00,spread,1.5,1.82,1.88,1642192871,100.0
 2026-12-20T14:37:34+00:00,1028803919,united_kingdom/super_league_basketball,Manchester Basketball,Newcastle Eagles,2026-12-20T15:00:00+00:00,total,169.5,1.85,1.85,1642192871,100.0
+2026-12-20T14:42:47+00:00,1029298349,euroleague,KK Crvena Zvezda Belgrade,Saski Baskonia,2026-12-23T19:00:00+00:00,total,173.5,1.9,1.9,,0.0
+2026-12-20T14:42:47+00:00,1028646343,germany/bbl,Alba Berlin,SC Rasta Vechta,2026-12-20T15:30:00+00:00,moneyline,,1.13,5.1,1642196763,100.0
+2026-12-20T14:42:47+00:00,1028646343,germany/bbl,Alba Berlin,SC Rasta Vechta,2026-12-20T15:30:00+00:00,spread,-12.5,1.9,1.8,1642196763,100.0
+2026-12-20T14:42:47+00:00,1028646343,germany/bbl,Alba Berlin,SC Rasta Vechta,2026-12-20T15:30:00+00:00,total,179.5,1.75,1.97,1642196763,100.0
+2026-12-20T14:42:47+00:00,1028635211,italy/lega_a,Unahotels Reggio Emilia,Virtus Bologna,2026-12-20T18:30:00+00:00,total,175.5,1.75,1.96,1642197680,72.6
