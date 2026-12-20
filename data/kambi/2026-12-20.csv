@@ -254,3 +254,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T13:50:16+00:00,1029005733,brazil/nbb,Franca Basquetebol Clube,Basquete Cearense,2026-12-20T14:00:00+00:00,spread,-31.5,1.8,1.9,,46.2
 2026-12-20T13:50:16+00:00,1028646342,germany/bbl,Science City Jena,FC Bayern München,2026-12-20T14:00:00+00:00,moneyline,,9.5,1.02,1642180937,70.9
 2026-12-20T13:50:16+00:00,1028646342,germany/bbl,Science City Jena,FC Bayern München,2026-12-20T14:00:00+00:00,total,164.5,1.93,1.77,1642180937,70.9
+2026-12-20T14:00:54+00:00,1028902649,bulgaria/nbl,Botev 2012,Lokomotiv Plovdiv 1926,2026-12-20T16:00:00+00:00,moneyline,,8.0,1.04,1642192813,100.0
+2026-12-20T14:00:54+00:00,1028902649,bulgaria/nbl,Botev 2012,Lokomotiv Plovdiv 1926,2026-12-20T16:00:00+00:00,spread,16.5,1.8,1.9,1642192813,100.0
+2026-12-20T14:00:54+00:00,1028902649,bulgaria/nbl,Botev 2012,Lokomotiv Plovdiv 1926,2026-12-20T16:00:00+00:00,total,171.5,1.68,2.05,1642192813,100.0
+2026-12-20T14:00:54+00:00,1028646348,germany/bbl,Baskets Bonn,Skyliners Frankfurt,2026-12-20T14:06:00+00:00,moneyline,,1.24,3.6,1642184312,100.0
+2026-12-20T14:00:54+00:00,1028646348,germany/bbl,Baskets Bonn,Skyliners Frankfurt,2026-12-20T14:06:00+00:00,spread,-7.5,1.75,1.97,1642184312,100.0
+2026-12-20T14:00:54+00:00,1028646342,germany/bbl,Science City Jena,FC Bayern München,2026-12-20T14:06:00+00:00,total,163.5,1.85,1.85,1642180937,70.9
+2026-12-20T14:00:54+00:00,1029396604,turkey/tbl,Darüşşafaka,Goztepe SK,2026-12-20T15:00:00+00:00,spread,4.5,1.82,1.88,1642215914,100.0
+2026-12-20T14:00:54+00:00,1029396604,turkey/tbl,Darüşşafaka,Goztepe SK,2026-12-20T15:00:00+00:00,total,163.5,1.68,2.05,1642215914,100.0
