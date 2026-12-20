@@ -301,3 +301,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T14:53:13+00:00,1028803919,united_kingdom/super_league_basketball,Manchester Basketball,Newcastle Eagles,2026-12-20T15:00:00+00:00,spread,3.5,1.9,1.8,1642192871,100.0
 2026-12-20T14:58:26+00:00,1028992805,france/elite,ASVEL Lyon-Villeurbanne,Nanterre,2026-12-20T15:30:00+00:00,moneyline,,1.67,2.15,1642196761,100.0
 2026-12-20T14:58:26+00:00,1029396604,turkey/tbl,Darüşşafaka,Goztepe SK,2026-12-20T15:02:00+00:00,total,165.5,1.84,1.86,1642215914,100.0
+2026-12-20T15:09:02+00:00,1028992805,france/elite,ASVEL Lyon-Villeurbanne,Nanterre,2026-12-20T15:30:00+00:00,moneyline,,1.82,1.95,1642196761,100.0
+2026-12-20T15:09:02+00:00,1028992805,france/elite,ASVEL Lyon-Villeurbanne,Nanterre,2026-12-20T15:30:00+00:00,spread,0.5,1.82,1.95,1642196761,100.0
+2026-12-20T15:09:02+00:00,1029336311,portugal/lfb__w_,SL Benfica (W),Sporting CP (W),2026-12-20T17:00:00+00:00,moneyline,,1.05,8.5,1642197533,100.0
+2026-12-20T15:09:02+00:00,1029336311,portugal/lfb__w_,SL Benfica (W),Sporting CP (W),2026-12-20T17:00:00+00:00,spread,-16.5,1.84,1.86,1642197533,100.0
+2026-12-20T15:09:02+00:00,1029336311,portugal/lfb__w_,SL Benfica (W),Sporting CP (W),2026-12-20T17:00:00+00:00,total,140.5,1.87,1.83,1642197533,100.0
