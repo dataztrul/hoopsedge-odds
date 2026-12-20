@@ -268,3 +268,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T14:32:21+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,moneyline,,1.02,18.0,1642192731,100.0
 2026-12-20T14:32:21+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,spread,-23.5,1.86,1.84,1642192731,100.0
 2026-12-20T14:32:21+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,total,174.5,1.87,1.83,1642192731,100.0
+2026-12-20T14:37:34+00:00,1028902626,bulgaria/nbl,BC Levski Sofia,Spartak-Pleven,2026-12-20T15:00:00+00:00,moneyline,,5.4,1.12,1642191014,100.0
+2026-12-20T14:37:34+00:00,1028902626,bulgaria/nbl,BC Levski Sofia,Spartak-Pleven,2026-12-20T15:00:00+00:00,spread,12.5,1.85,1.85,1642191014,100.0
+2026-12-20T14:37:34+00:00,1029396604,turkey/tbl,Darüşşafaka,Goztepe SK,2026-12-20T15:00:00+00:00,moneyline,,2.8,1.38,1642215914,100.0
+2026-12-20T14:37:34+00:00,1029396604,turkey/tbl,Darüşşafaka,Goztepe SK,2026-12-20T15:00:00+00:00,spread,5.5,1.87,1.83,1642215914,100.0
+2026-12-20T14:37:34+00:00,1028803919,united_kingdom/super_league_basketball,Manchester Basketball,Newcastle Eagles,2026-12-20T15:00:00+00:00,moneyline,,1.95,1.76,1642192871,100.0
+2026-12-20T14:37:34+00:00,1028803919,united_kingdom/super_league_basketball,Manchester Basketball,Newcastle Eagles,2026-12-20T15:00:00+00:00,spread,1.5,1.82,1.88,1642192871,100.0
+2026-12-20T14:37:34+00:00,1028803919,united_kingdom/super_league_basketball,Manchester Basketball,Newcastle Eagles,2026-12-20T15:00:00+00:00,total,169.5,1.85,1.85,1642192871,100.0
