@@ -416,3 +416,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T17:14:17+00:00,1028750489,spain/liga_acb,Casademont Zaragoza,Real Madrid Baloncesto,2026-12-20T18:00:00+00:00,total,187.5,1.71,2.02,1642197674,100.0
 2026-12-20T17:14:17+00:00,1029887042,turkey/super_league,Esenler Erokspor,Besiktas,2026-12-20T17:30:00+00:00,moneyline,,1.91,1.8,1642197665,100.0
 2026-12-20T17:14:17+00:00,1029887042,turkey/super_league,Esenler Erokspor,Besiktas,2026-12-20T17:30:00+00:00,spread,0.5,1.91,1.8,1642197665,100.0
+2026-12-20T17:19:25+00:00,1028304667,poland/plk,GTK Gliwice,Anwil Włocławek,2026-12-21T17:00:00+00:00,moneyline,,2.85,1.37,1642215948,96.4
+2026-12-20T17:19:25+00:00,1028304667,poland/plk,GTK Gliwice,Anwil Włocławek,2026-12-21T17:00:00+00:00,spread,3.5,2.17,1.62,1642215948,96.4
+2026-12-20T17:19:25+00:00,1028304667,poland/plk,GTK Gliwice,Anwil Włocławek,2026-12-21T17:00:00+00:00,total,161.5,1.83,1.87,1642215948,96.4
+2026-12-20T17:19:25+00:00,1029887042,turkey/super_league,Esenler Erokspor,Besiktas,2026-12-20T17:30:00+00:00,moneyline,,1.92,1.79,1642197665,100.0
+2026-12-20T17:19:25+00:00,1029887042,turkey/super_league,Esenler Erokspor,Besiktas,2026-12-20T17:30:00+00:00,spread,0.5,1.92,1.79,1642197665,100.0
