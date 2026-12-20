@@ -159,3 +159,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T10:29:56+00:00,1029153086,greece/gbl,AEK B.C.,Olympiacos BC,2026-12-20T11:00:00+00:00,total,158.5,1.85,1.85,1642179535,75.0
 2026-12-20T10:29:56+00:00,1029218348,lithuania/lkl,KK Taurage,BC Neptūnas,2026-12-20T17:10:00+00:00,moneyline,,2.45,1.49,1642197539,100.0
 2026-12-20T10:29:56+00:00,1029218348,lithuania/lkl,KK Taurage,BC Neptūnas,2026-12-20T17:10:00+00:00,spread,3.5,1.92,1.78,1642197539,100.0
+2026-12-20T10:35:09+00:00,1028562684,euroleague,Virtus Bologna,Real Madrid Baloncesto,2026-12-22T19:30:00+00:00,total,180.5,1.86,1.94,,0.0
+2026-12-20T10:35:09+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,moneyline,,1.52,2.55,,0.0
+2026-12-20T10:35:09+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,spread,-4.5,1.94,1.86,,0.0
+2026-12-20T10:35:09+00:00,1029153086,greece/gbl,AEK B.C.,Olympiacos BC,2026-12-20T11:00:00+00:00,spread,12.5,1.9,1.78,1642179535,75.0
+2026-12-20T10:35:09+00:00,1029153086,greece/gbl,AEK B.C.,Olympiacos BC,2026-12-20T11:00:00+00:00,total,158.5,1.96,1.75,1642179535,75.0
+2026-12-20T10:35:09+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,moneyline,,1.3,3.2,1642180870,96.4
+2026-12-20T10:35:09+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,spread,-6.5,1.78,1.92,1642180870,96.4
+2026-12-20T10:35:09+00:00,1028750504,spain/liga_acb,BAXI Manresa,Club Basquet Girona 2014,2026-12-20T11:00:00+00:00,total,183.5,1.83,1.87,1642179527,86.8
