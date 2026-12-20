@@ -235,3 +235,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T13:03:06+00:00,1029335942,portugal/lfb__w_,CAB Madeira Funchal (W),Uniao Sportiva (W),2026-12-21T12:30:00+00:00,moneyline,,1.09,6.0,1642252761,100.0
 2026-12-20T13:03:06+00:00,1029335942,portugal/lfb__w_,CAB Madeira Funchal (W),Uniao Sportiva (W),2026-12-21T12:30:00+00:00,spread,-12.5,1.8,1.9,1642252761,100.0
 2026-12-20T13:03:06+00:00,1029335942,portugal/lfb__w_,CAB Madeira Funchal (W),Uniao Sportiva (W),2026-12-21T12:30:00+00:00,total,145.5,1.88,1.82,1642252761,100.0
+2026-12-20T13:18:44+00:00,1029396628,turkey/tbl,Balikesir Buyuksehir Belediyespor,iLab Basketbol,2026-12-20T13:30:00+00:00,moneyline,,1.82,1.88,1642184300,89.3
+2026-12-20T13:18:44+00:00,1029396628,turkey/tbl,Balikesir Buyuksehir Belediyespor,iLab Basketbol,2026-12-20T13:30:00+00:00,spread,-0.5,1.82,1.88,1642184300,89.3
+2026-12-20T13:18:44+00:00,1029396628,turkey/tbl,Balikesir Buyuksehir Belediyespor,iLab Basketbol,2026-12-20T13:30:00+00:00,total,165.5,1.88,1.82,1642184300,89.3
