@@ -240,3 +240,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T13:18:44+00:00,1029396628,turkey/tbl,Balikesir Buyuksehir Belediyespor,iLab Basketbol,2026-12-20T13:30:00+00:00,total,165.5,1.88,1.82,1642184300,89.3
 2026-12-20T13:23:57+00:00,1028646338,germany/bbl,Basketball Löwen Braunschweig,Ulm Basketball,2026-12-20T17:00:00+00:00,moneyline,,2.8,1.38,1642197524,100.0
 2026-12-20T13:23:57+00:00,1028646338,germany/bbl,Basketball Löwen Braunschweig,Ulm Basketball,2026-12-20T17:00:00+00:00,spread,6.5,1.77,1.94,1642197524,100.0
+2026-12-20T13:39:48+00:00,1028646342,germany/bbl,Science City Jena,FC Bayern München,2026-12-20T14:00:00+00:00,spread,17.5,1.88,1.82,1642180937,70.9
+2026-12-20T13:39:48+00:00,1028646342,germany/bbl,Science City Jena,FC Bayern München,2026-12-20T14:00:00+00:00,total,164.5,1.95,1.76,1642180937,70.9
