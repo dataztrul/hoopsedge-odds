@@ -350,3 +350,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T16:17:03+00:00,1029082765,israel/super_league,Hapoel Haemek,Maccabi Tel Aviv,2026-12-20T16:30:00+00:00,total,162.5,1.92,1.78,1642192945,100.0
 2026-12-20T16:17:03+00:00,1028304633,poland/plk,Górnik Zamek Książ Wałbrzych,Trefl Sopot,2026-12-20T16:30:00+00:00,moneyline,,1.16,4.6,1642197512,84.9
 2026-12-20T16:17:03+00:00,1028304633,poland/plk,Górnik Zamek Książ Wałbrzych,Trefl Sopot,2026-12-20T16:30:00+00:00,spread,-10.5,1.84,1.86,1642197512,84.9
+2026-12-20T16:22:13+00:00,1028646338,germany/bbl,Basketball Löwen Braunschweig,Ulm Basketball,2026-12-20T17:00:00+00:00,moneyline,,3.25,1.29,1642197524,100.0
+2026-12-20T16:22:13+00:00,1028646338,germany/bbl,Basketball Löwen Braunschweig,Ulm Basketball,2026-12-20T17:00:00+00:00,spread,7.5,1.84,1.86,1642197524,100.0
+2026-12-20T16:22:13+00:00,1028635223,italy/lega_a,Treviso Basket,Tezenis Verona,2026-12-20T17:00:00+00:00,moneyline,,1.38,2.9,1642197534,80.0
+2026-12-20T16:22:13+00:00,1028635223,italy/lega_a,Treviso Basket,Tezenis Verona,2026-12-20T17:00:00+00:00,spread,-6.5,1.97,1.8,1642197534,80.0
