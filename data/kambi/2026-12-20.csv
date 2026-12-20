@@ -265,3 +265,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T14:11:19+00:00,1028635225,italy/lega_a,Umana Reyer Venezia,Milano,2026-12-20T15:00:00+00:00,total,168.5,2.02,1.71,1642192785,100.0
 2026-12-20T14:16:31+00:00,1028992864,france/elite,Le Mans BC,Limoges CSP,2026-12-20T15:00:00+00:00,total,175.5,1.71,2.0,1642191002,100.0
 2026-12-20T14:16:31+00:00,1028635225,italy/lega_a,Umana Reyer Venezia,Milano,2026-12-20T15:00:00+00:00,total,168.5,1.9,1.8,1642192785,100.0
+2026-12-20T14:32:21+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,moneyline,,1.02,18.0,1642192731,100.0
+2026-12-20T14:32:21+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,spread,-23.5,1.86,1.84,1642192731,100.0
+2026-12-20T14:32:21+00:00,1028727085,lithuania/lkl,Žalgiris Kaunas,BC Nevėžis,2026-12-20T14:50:00+00:00,total,174.5,1.87,1.83,1642192731,100.0
