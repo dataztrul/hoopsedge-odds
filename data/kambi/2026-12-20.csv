@@ -193,3 +193,12 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T11:11:54+00:00,1028635223,italy/lega_a,Treviso Basket,Tezenis Verona,2026-12-20T17:00:00+00:00,total,179.5,1.7,2.02,1642197534,80.0
 2026-12-20T11:11:54+00:00,1028697573,spain/leb_oro,Lucentum Alicante,Coto Córdoba CB,2026-12-20T11:30:00+00:00,spread,-11.5,1.76,1.88,1642180872,90.0
 2026-12-20T11:11:54+00:00,1028750517,spain/liga_acb,Valencia Basket Club,La Laguna Tenerife,2026-12-20T11:30:00+00:00,spread,-9.5,1.88,1.88,1642184251,100.0
+2026-12-20T11:17:08+00:00,1028562669,euroleague,Milano,Paris Basket,2026-12-23T19:30:00+00:00,moneyline,,1.67,2.2,,0.0
+2026-12-20T11:17:08+00:00,1028562669,euroleague,Milano,Paris Basket,2026-12-23T19:30:00+00:00,spread,-2.5,1.9,1.9,,0.0
+2026-12-20T11:17:08+00:00,1028635223,italy/lega_a,Treviso Basket,Tezenis Verona,2026-12-20T17:00:00+00:00,spread,-7.5,1.92,1.84,1642197534,80.0
+2026-12-20T11:17:08+00:00,1028635223,italy/lega_a,Treviso Basket,Tezenis Verona,2026-12-20T17:00:00+00:00,total,180.5,1.85,1.85,1642197534,80.0
+2026-12-20T11:17:08+00:00,1028304642,poland/plk,Dziki Warszawa,MKS Dabrowa Gornicza,2026-12-20T11:30:00+00:00,spread,-7.5,1.91,1.79,1642180870,96.4
+2026-12-20T11:17:08+00:00,1028697577,spain/leb_oro,C.B. Granada,Menorca Bàsquet,2026-12-20T11:30:00+00:00,moneyline,,1.23,3.5,1642184253,100.0
+2026-12-20T11:17:08+00:00,1028697577,spain/leb_oro,C.B. Granada,Menorca Bàsquet,2026-12-20T11:30:00+00:00,spread,-7.5,1.79,1.86,1642184253,100.0
+2026-12-20T11:17:08+00:00,1030277791,spain/liga_acb,Saski Baskonia,MoraBanc Andorra,2026-12-20T11:30:00+00:00,spread,-15.5,1.88,1.88,1642180874,86.4
+2026-12-20T11:17:08+00:00,1030277791,spain/liga_acb,Saski Baskonia,MoraBanc Andorra,2026-12-20T11:30:00+00:00,total,185.5,1.87,1.83,1642180874,86.4
