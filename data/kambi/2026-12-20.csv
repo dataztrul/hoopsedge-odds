@@ -226,3 +226,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T12:30:55+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,moneyline,,1.48,2.63,,0.0
 2026-12-20T12:30:55+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,spread,-4.5,1.9,1.9,,0.0
 2026-12-20T12:30:55+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,total,171.5,1.91,1.89,,0.0
+2026-12-20T12:47:13+00:00,1029741120,turkey/kbsl__w_,Kayseri Basketbol (W),Beşiktaş JK İstanbul (W),2026-12-20T13:00:00+00:00,spread,9.5,1.84,1.86,1642190962,79.4
+2026-12-20T12:47:13+00:00,1029741120,turkey/kbsl__w_,Kayseri Basketbol (W),Beşiktaş JK İstanbul (W),2026-12-20T13:00:00+00:00,total,141.5,1.85,1.85,1642190962,79.4
+2026-12-20T12:47:13+00:00,1029396601,turkey/tbl,Mersin Spor,Demir İnşaat Büyükçekmece,2026-12-20T13:00:00+00:00,moneyline,,5.5,1.11,1642215913,73.4
+2026-12-20T12:47:13+00:00,1029396601,turkey/tbl,Mersin Spor,Demir İnşaat Büyükçekmece,2026-12-20T13:00:00+00:00,spread,12.5,1.86,1.84,1642215913,73.4
+2026-12-20T12:47:13+00:00,1029396601,turkey/tbl,Mersin Spor,Demir İnşaat Büyükçekmece,2026-12-20T13:00:00+00:00,total,161.5,1.83,1.87,1642215913,73.4
