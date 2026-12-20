@@ -47,3 +47,18 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-20T02:59:50+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,moneyline,,1.77,2.05,,0.0
 2026-12-20T02:59:50+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,spread,-1.5,1.89,1.91,,0.0
 2026-12-20T02:59:50+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,total,179.5,1.93,1.87,,0.0
+2026-12-20T03:15:19+00:00,1028562685,euroleague,BC Dubai,Panathinaikos,2026-12-23T16:00:00+00:00,moneyline,,1.84,1.97,,20.5
+2026-12-20T03:15:19+00:00,1028562685,euroleague,BC Dubai,Panathinaikos,2026-12-23T16:00:00+00:00,spread,0.5,1.84,1.97,,20.5
+2026-12-20T03:15:19+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,moneyline,,1.82,1.98,,0.0
+2026-12-20T03:15:19+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,spread,-1.5,1.95,1.85,,0.0
+2026-12-20T03:15:19+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,total,179.5,1.9,1.9,,0.0
+2026-12-20T03:15:19+00:00,1029298349,euroleague,KK Crvena Zvezda Belgrade,Saski Baskonia,2026-12-23T19:00:00+00:00,moneyline,,1.24,4.0,,0.0
+2026-12-20T03:15:19+00:00,1029298349,euroleague,KK Crvena Zvezda Belgrade,Saski Baskonia,2026-12-23T19:00:00+00:00,spread,-9.5,1.96,1.84,,0.0
+2026-12-20T03:15:19+00:00,1029298349,euroleague,KK Crvena Zvezda Belgrade,Saski Baskonia,2026-12-23T19:00:00+00:00,total,172.5,1.93,1.87,,0.0
+2026-12-20T03:15:19+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,moneyline,,1.42,2.88,,0.0
+2026-12-20T03:15:19+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,spread,-5.5,1.89,1.9,,0.0
+2026-12-20T03:15:19+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,total,171.5,1.9,1.9,,0.0
+2026-12-20T03:15:19+00:00,1028562669,euroleague,Milano,Paris Basket,2026-12-23T19:30:00+00:00,moneyline,,1.79,2.02,,0.0
+2026-12-20T03:15:19+00:00,1028562669,euroleague,Milano,Paris Basket,2026-12-23T19:30:00+00:00,spread,-1.5,1.92,1.88,,0.0
+2026-12-20T03:15:19+00:00,1028562669,euroleague,Milano,Paris Basket,2026-12-23T19:30:00+00:00,total,174.5,1.92,1.88,,0.0
+2026-12-20T03:15:19+00:00,1029682625,turkey/super_league,Anadolu Efes,Bahcesehir Koleji,2026-12-20T15:00:00+00:00,total,169.5,1.8,1.91,1642192864,100.0
