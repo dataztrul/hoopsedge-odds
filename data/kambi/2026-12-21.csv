@@ -324,3 +324,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-21T17:51:38+00:00,1029082750,israel/super_league,Ironi Ness Ziona,Hapoel Eilat B.C,2026-12-21T18:00:00+00:00,moneyline,,1.32,3.05,1642215957,100.0
 2026-12-21T17:51:38+00:00,1029082750,israel/super_league,Ironi Ness Ziona,Hapoel Eilat B.C,2026-12-21T18:00:00+00:00,total,160.5,1.88,1.82,1642215957,100.0
 2026-12-21T18:02:06+00:00,1030290575,israel/super_league,Ironi Kiryat Ata,Hapoel Galil Elyon,2026-12-21T18:15:00+00:00,total,174.5,1.85,1.85,1642215958,84.4
+2026-12-21T18:07:14+00:00,1030195349,germany/pro_a,Kirchheim Knights,BG Göttingen,2026-12-22T18:00:00+00:00,moneyline,,1.25,3.5,1642253313,100.0
+2026-12-21T18:07:14+00:00,1030195349,germany/pro_a,Kirchheim Knights,BG Göttingen,2026-12-22T18:00:00+00:00,spread,-7.5,1.79,1.91,1642253313,100.0
+2026-12-21T18:07:14+00:00,1030195349,germany/pro_a,Kirchheim Knights,BG Göttingen,2026-12-22T18:00:00+00:00,total,162.5,1.88,1.82,1642253313,100.0
+2026-12-21T18:07:14+00:00,1030195346,germany/pro_a,Orange Academy,Giessen 46ers,2026-12-22T18:00:00+00:00,moneyline,,3.8,1.22,1642269477,100.0
+2026-12-21T18:07:14+00:00,1030195346,germany/pro_a,Orange Academy,Giessen 46ers,2026-12-22T18:00:00+00:00,spread,8.5,1.89,1.81,1642269477,100.0
+2026-12-21T18:07:14+00:00,1030195346,germany/pro_a,Orange Academy,Giessen 46ers,2026-12-22T18:00:00+00:00,total,160.5,1.85,1.85,1642269477,100.0
