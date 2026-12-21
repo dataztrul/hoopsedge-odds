@@ -101,3 +101,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-21T10:57:02+00:00,1028492486,fiba_champions_league,Openjobmetis Varese,UCAM Murcia,2026-12-22T17:30:00+00:00,moneyline,,2.0,1.77,1642265599,100.0
 2026-12-21T10:57:02+00:00,1028492486,fiba_champions_league,Openjobmetis Varese,UCAM Murcia,2026-12-22T17:30:00+00:00,spread,1.5,1.87,1.89,1642265599,100.0
 2026-12-21T10:57:02+00:00,1028492486,fiba_champions_league,Openjobmetis Varese,UCAM Murcia,2026-12-22T17:30:00+00:00,total,165.5,1.77,1.94,1642265599,100.0
+2026-12-21T11:07:09+00:00,1028992856,france/elite,EB Pau-Lacq-Orthez,Boulazac,2026-12-22T19:00:00+00:00,moneyline,,1.54,2.4,,36.4
+2026-12-21T11:07:09+00:00,1028992856,france/elite,EB Pau-Lacq-Orthez,Boulazac,2026-12-22T19:00:00+00:00,spread,-3.5,1.85,1.91,,36.4
+2026-12-21T11:07:09+00:00,1028992856,france/elite,EB Pau-Lacq-Orthez,Boulazac,2026-12-22T19:00:00+00:00,total,165.5,1.83,1.87,,36.4
+2026-12-21T11:07:09+00:00,1029504611,france/elite_2,Hyères-Toulon,Poitiers Basket 86,2026-12-22T19:00:00+00:00,moneyline,,1.34,2.85,1642265622,100.0
+2026-12-21T11:07:09+00:00,1029504611,france/elite_2,Hyères-Toulon,Poitiers Basket 86,2026-12-22T19:00:00+00:00,spread,-5.5,1.78,1.87,1642265622,100.0
+2026-12-21T11:07:09+00:00,1029504611,france/elite_2,Hyères-Toulon,Poitiers Basket 86,2026-12-22T19:00:00+00:00,total,168.5,1.84,1.8,1642265622,100.0
