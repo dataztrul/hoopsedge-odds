@@ -292,3 +292,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-21T16:28:58+00:00,1029082750,israel/super_league,Ironi Ness Ziona,Hapoel Eilat B.C,2026-12-21T18:00:00+00:00,total,163.5,2.0,1.72,1642215957,100.0
 2026-12-21T16:28:58+00:00,1030290575,israel/super_league,Ironi Kiryat Ata,Hapoel Galil Elyon,2026-12-21T18:15:00+00:00,total,171.5,1.63,2.12,1642215958,84.4
 2026-12-21T16:28:58+00:00,1029335940,portugal/lfb__w_,CDEF Franco (W),Barcelos (W),2026-12-21T16:34:00+00:00,total,152.5,2.0,1.71,1642210451,85.5
+2026-12-21T16:34:07+00:00,1028405562,eurocup,BC Neptūnas,Budućnost Podgorica,2026-12-22T17:00:00+00:00,spread,4.5,1.96,1.81,1642269458,89.1
+2026-12-21T16:34:07+00:00,1028405562,eurocup,BC Neptūnas,Budućnost Podgorica,2026-12-22T17:00:00+00:00,total,173.5,1.76,1.95,1642269458,89.1
+2026-12-21T16:34:07+00:00,1028405603,eurocup,BC Lietkabelis,Balkan Botevgrad,2026-12-22T17:00:00+00:00,moneyline,,1.19,4.2,1642269450,100.0
+2026-12-21T16:34:07+00:00,1028405603,eurocup,BC Lietkabelis,Balkan Botevgrad,2026-12-22T17:00:00+00:00,total,161.5,2.0,1.71,1642269450,100.0
+2026-12-21T16:34:07+00:00,1028405552,eurocup,WKS Śląsk Wrocław,BV Chemnitz 99,2026-12-22T18:00:00+00:00,moneyline,,2.65,1.43,1642269472,91.4
+2026-12-21T16:34:07+00:00,1028405552,eurocup,WKS Śląsk Wrocław,BV Chemnitz 99,2026-12-22T18:00:00+00:00,spread,4.5,1.95,1.81,1642269472,91.4
