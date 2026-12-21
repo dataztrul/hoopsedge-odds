@@ -366,3 +366,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-21T18:53:44+00:00,1028495792,spain/liga_femenina__w_,Gernika Bizkaia (W),IDK Gipuzkoa (W),2026-12-22T18:00:00+00:00,spread,2.5,1.84,1.86,,59.5
 2026-12-21T18:58:53+00:00,1030299785,fiba_champions_league,Bamberg Baskets,Peristeri,2026-12-22T17:30:00+00:00,spread,-1.5,1.89,1.87,1642253303,89.3
 2026-12-21T18:58:53+00:00,1030299785,fiba_champions_league,Bamberg Baskets,Peristeri,2026-12-22T17:30:00+00:00,total,168.5,1.75,1.96,1642253303,89.3
+2026-12-21T19:29:59+00:00,1029005729,brazil/nbb,Flamengo,AERC Osasco,2026-12-21T23:00:00+00:00,spread,-22.5,1.82,1.88,,0.0
+2026-12-21T19:29:59+00:00,1029005729,brazil/nbb,Flamengo,AERC Osasco,2026-12-21T23:00:00+00:00,total,162.5,1.94,1.77,,0.0
