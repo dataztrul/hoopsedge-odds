@@ -245,3 +245,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-21T13:57:48+00:00,1028492418,fiba_champions_league,Bilbao Basket,Igokea,2026-12-22T19:00:00+00:00,total,171.5,1.84,1.86,1642265628,100.0
 2026-12-21T14:02:57+00:00,1028562684,euroleague,Virtus Bologna,Real Madrid Baloncesto,2026-12-22T19:30:00+00:00,moneyline,,2.6,1.49,,50.0
 2026-12-21T14:02:57+00:00,1028562684,euroleague,Virtus Bologna,Real Madrid Baloncesto,2026-12-22T19:30:00+00:00,total,181.5,1.94,1.86,,50.0
+2026-12-21T14:08:06+00:00,1028562684,euroleague,Virtus Bologna,Real Madrid Baloncesto,2026-12-22T19:30:00+00:00,moneyline,,2.55,1.5,,50.0
+2026-12-21T14:08:06+00:00,1028562684,euroleague,Virtus Bologna,Real Madrid Baloncesto,2026-12-22T19:30:00+00:00,spread,4.5,1.89,1.91,,50.0
+2026-12-21T14:08:06+00:00,1028562684,euroleague,Virtus Bologna,Real Madrid Baloncesto,2026-12-22T19:30:00+00:00,total,181.5,1.93,1.87,,50.0
