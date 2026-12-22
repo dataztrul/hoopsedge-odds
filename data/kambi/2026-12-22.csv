@@ -127,3 +127,29 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T07:35:18+00:00,1028635519,italy/serie_a2,Juvi Cremona,Unieuro Forlì,2026-12-23T19:30:00+00:00,total,158.5,1.81,1.83,1642472404,100.0
 2026-12-22T07:35:18+00:00,1028635516,italy/serie_a2,Tramec Cento,Reale Mutua Torino,2026-12-23T19:30:00+00:00,spread,4.5,1.87,1.77,1642465689,79.4
 2026-12-22T07:35:18+00:00,1028635516,italy/serie_a2,Tramec Cento,Reale Mutua Torino,2026-12-23T19:30:00+00:00,total,151.5,1.81,1.83,1642465689,79.4
+2026-12-22T07:50:31+00:00,1028562669,euroleague,Milano,Paris Basket,2026-12-23T19:30:00+00:00,moneyline,,2.05,1.77,,39.6
+2026-12-22T07:50:31+00:00,1028562669,euroleague,Milano,Paris Basket,2026-12-23T19:30:00+00:00,spread,1.5,1.91,1.89,,39.6
+2026-12-22T07:50:31+00:00,1028562669,euroleague,Milano,Paris Basket,2026-12-23T19:30:00+00:00,total,175.5,1.94,1.86,,39.6
+2026-12-22T07:50:31+00:00,1028130315,bnxt_league,Circus Brussels,Rotterdam City Basketball,2026-12-23T19:30:00+00:00,moneyline,,1.07,6.5,1642313436,100.0
+2026-12-22T07:50:31+00:00,1028130315,bnxt_league,Circus Brussels,Rotterdam City Basketball,2026-12-23T19:30:00+00:00,spread,-14.5,1.86,1.83,1642313436,100.0
+2026-12-22T07:50:31+00:00,1028130315,bnxt_league,Circus Brussels,Rotterdam City Basketball,2026-12-23T19:30:00+00:00,total,156.5,1.71,2.0,1642313436,100.0
+2026-12-22T07:50:31+00:00,1028130323,bnxt_league,Spirou Basket,Hubo Limburg United,2026-12-23T19:30:00+00:00,moneyline,,2.05,1.67,1642313505,100.0
+2026-12-22T07:50:31+00:00,1028130323,bnxt_league,Spirou Basket,Hubo Limburg United,2026-12-23T19:30:00+00:00,spread,1.5,1.9,1.78,1642313505,100.0
+2026-12-22T07:50:31+00:00,1028130323,bnxt_league,Spirou Basket,Hubo Limburg United,2026-12-23T19:30:00+00:00,total,169.5,1.89,1.8,1642313505,100.0
+2026-12-22T07:50:31+00:00,1029336664,fiba_europe_cup,CS Dinamo Bucuresti,Zastal Zielona Góra,2026-12-22T17:00:00+00:00,moneyline,,2.3,1.55,,51.6
+2026-12-22T07:50:31+00:00,1029336664,fiba_europe_cup,CS Dinamo Bucuresti,Zastal Zielona Góra,2026-12-22T17:00:00+00:00,spread,2.5,1.96,1.75,,51.6
+2026-12-22T07:50:31+00:00,1028635519,italy/serie_a2,Juvi Cremona,Unieuro Forlì,2026-12-23T19:30:00+00:00,total,159.5,1.79,1.85,1642472404,100.0
+2026-12-22T07:50:31+00:00,1028635535,italy/serie_a2,Giorgio Tesi Group Pistoia,Banco di Sardegna Sassari,2026-12-23T19:30:00+00:00,moneyline,,1.49,2.35,1642466388,83.3
+2026-12-22T07:50:31+00:00,1028635535,italy/serie_a2,Giorgio Tesi Group Pistoia,Banco di Sardegna Sassari,2026-12-23T19:30:00+00:00,spread,-3.5,1.8,1.83,1642466388,83.3
+2026-12-22T07:50:31+00:00,1028635535,italy/serie_a2,Giorgio Tesi Group Pistoia,Banco di Sardegna Sassari,2026-12-23T19:30:00+00:00,total,148.5,1.83,1.81,1642466388,83.3
+2026-12-22T07:50:31+00:00,1028635516,italy/serie_a2,Tramec Cento,Reale Mutua Torino,2026-12-23T19:30:00+00:00,moneyline,,2.38,1.48,1642465689,79.4
+2026-12-22T07:50:31+00:00,1028635516,italy/serie_a2,Tramec Cento,Reale Mutua Torino,2026-12-23T19:30:00+00:00,spread,3.5,1.84,1.8,1642465689,79.4
+2026-12-22T07:50:31+00:00,1028635547,italy/serie_a2,Happy Casa Brindisi,Virtus Ruvo di Puglia,2026-12-23T19:30:00+00:00,moneyline,,1.14,4.5,1642472405,77.9
+2026-12-22T07:50:31+00:00,1028635547,italy/serie_a2,Happy Casa Brindisi,Virtus Ruvo di Puglia,2026-12-23T19:30:00+00:00,spread,-10.5,1.83,1.81,1642472405,77.9
+2026-12-22T07:50:31+00:00,1028635547,italy/serie_a2,Happy Casa Brindisi,Virtus Ruvo di Puglia,2026-12-23T19:30:00+00:00,total,155.5,1.82,1.82,1642472405,77.9
+2026-12-22T07:50:31+00:00,1028635546,italy/serie_a2,Fortitudo Lavoropiù Bologna,Cividale,2026-12-23T19:30:00+00:00,moneyline,,1.33,2.9,1642466386,100.0
+2026-12-22T07:50:31+00:00,1028635546,italy/serie_a2,Fortitudo Lavoropiù Bologna,Cividale,2026-12-23T19:30:00+00:00,spread,-5.5,1.77,1.87,1642466386,100.0
+2026-12-22T07:50:31+00:00,1028635546,italy/serie_a2,Fortitudo Lavoropiù Bologna,Cividale,2026-12-23T19:30:00+00:00,total,149.5,1.84,1.8,1642466386,100.0
+2026-12-22T07:50:31+00:00,1028635524,italy/serie_a2,Montecatiniterme Basket,Urania Milano,2026-12-23T19:30:00+00:00,moneyline,,1.63,2.06,1642466387,84.4
+2026-12-22T07:50:31+00:00,1028635524,italy/serie_a2,Montecatiniterme Basket,Urania Milano,2026-12-23T19:30:00+00:00,spread,-2.5,1.88,1.76,1642466387,84.4
+2026-12-22T07:50:31+00:00,1028635524,italy/serie_a2,Montecatiniterme Basket,Urania Milano,2026-12-23T19:30:00+00:00,total,148.5,1.81,1.83,1642466387,84.4
