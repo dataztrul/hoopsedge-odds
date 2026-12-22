@@ -290,3 +290,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T13:03:31+00:00,1028405501,eurocup,La Laguna Tenerife,Skyliners Frankfurt,2026-12-23T20:00:00+00:00,spread,-14.5,1.82,1.95,,38.3
 2026-12-22T13:03:31+00:00,1029410919,fiba_europe_cup,Gence BK,SCM Craiova,2026-12-22T14:00:00+00:00,moneyline,,1.79,1.91,1642253231,88.9
 2026-12-22T13:03:31+00:00,1029410919,fiba_europe_cup,Gence BK,SCM Craiova,2026-12-22T14:00:00+00:00,spread,-0.5,1.79,1.91,1642253231,88.9
+2026-12-22T13:04:28+00:00,1028492425,fiba_champions_league,BK Pardubice,Unahotels Reggio Emilia,2026-12-23T19:30:00+00:00,moneyline,,3.45,1.29,1642313506,72.6
+2026-12-22T13:04:28+00:00,1028492425,fiba_champions_league,BK Pardubice,Unahotels Reggio Emilia,2026-12-23T19:30:00+00:00,spread,7.5,1.89,1.87,1642313506,72.6
+2026-12-22T13:04:28+00:00,1028492425,fiba_champions_league,BK Pardubice,Unahotels Reggio Emilia,2026-12-23T19:30:00+00:00,total,165.5,1.83,1.87,1642313506,72.6
