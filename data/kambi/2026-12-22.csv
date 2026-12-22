@@ -553,3 +553,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T18:34:40+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,moneyline,,1.08,6.5,1642306936,100.0
 2026-12-22T18:34:40+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,spread,-14.5,1.87,1.83,1642306936,100.0
 2026-12-22T18:34:40+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,total,159.5,1.85,1.85,1642306936,100.0
+2026-12-22T18:39:53+00:00,1028722026,fiba_champions_league,Alba Berlin,BLK Slavia Praha,2026-12-22T19:00:00+00:00,moneyline,,1.05,8.5,1642269503,85.1
+2026-12-22T18:39:53+00:00,1028722026,fiba_champions_league,Alba Berlin,BLK Slavia Praha,2026-12-22T19:00:00+00:00,spread,-19.5,2.2,1.64,1642269503,85.1
+2026-12-22T18:39:53+00:00,1028722026,fiba_champions_league,Alba Berlin,BLK Slavia Praha,2026-12-22T19:00:00+00:00,total,175.5,1.89,1.81,1642269503,85.1
+2026-12-22T18:39:53+00:00,1028492418,fiba_champions_league,Bilbao Basket,Igokea,2026-12-22T19:00:00+00:00,spread,-16.5,1.93,1.83,1642265628,100.0
+2026-12-22T18:39:53+00:00,1028492418,fiba_champions_league,Bilbao Basket,Igokea,2026-12-22T19:00:00+00:00,total,171.5,1.95,1.76,1642265628,100.0
