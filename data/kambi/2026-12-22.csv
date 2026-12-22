@@ -122,3 +122,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T07:34:46+00:00,1028635524,italy/serie_a2,Montecatiniterme Basket,Urania Milano,2026-12-23T19:30:00+00:00,total,151.5,1.84,1.8,1642466387,84.4
 2026-12-22T07:34:46+00:00,1028495817,spain/liga_femenina__w_,Star Center-Uni Ferrol (W),Celta Baloncesto (W),2026-12-22T20:00:00+00:00,moneyline,,1.32,3.1,1642271786,100.0
 2026-12-22T07:34:46+00:00,1028495817,spain/liga_femenina__w_,Star Center-Uni Ferrol (W),Celta Baloncesto (W),2026-12-22T20:00:00+00:00,spread,-6.5,1.86,1.84,1642271786,100.0
+2026-12-22T07:35:18+00:00,1028635519,italy/serie_a2,Juvi Cremona,Unieuro Forlì,2026-12-23T19:30:00+00:00,moneyline,,1.97,1.68,1642472404,100.0
+2026-12-22T07:35:18+00:00,1028635519,italy/serie_a2,Juvi Cremona,Unieuro Forlì,2026-12-23T19:30:00+00:00,spread,1.5,1.83,1.8,1642472404,100.0
+2026-12-22T07:35:18+00:00,1028635519,italy/serie_a2,Juvi Cremona,Unieuro Forlì,2026-12-23T19:30:00+00:00,total,158.5,1.81,1.83,1642472404,100.0
+2026-12-22T07:35:18+00:00,1028635516,italy/serie_a2,Tramec Cento,Reale Mutua Torino,2026-12-23T19:30:00+00:00,spread,4.5,1.87,1.77,1642465689,79.4
+2026-12-22T07:35:18+00:00,1028635516,italy/serie_a2,Tramec Cento,Reale Mutua Torino,2026-12-23T19:30:00+00:00,total,151.5,1.81,1.83,1642465689,79.4
