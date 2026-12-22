@@ -482,3 +482,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T17:31:21+00:00,1030195348,germany/pro_a,ETB Miners Essen,Paderborn Baskets,2026-12-22T18:30:00+00:00,moneyline,,1.74,1.98,1642306856,100.0
 2026-12-22T17:31:21+00:00,1030195348,germany/pro_a,ETB Miners Essen,Paderborn Baskets,2026-12-22T18:30:00+00:00,spread,-1.5,1.85,1.85,1642306856,100.0
 2026-12-22T17:31:21+00:00,1030195345,germany/pro_a,Eisbären Bremerhaven,Artland Dragons,2026-12-22T18:30:00+00:00,total,164.5,1.64,2.12,1642265612,100.0
+2026-12-22T17:36:31+00:00,1028562683,euroleague,FC Bayern München,Olympiacos BC,2026-12-22T19:00:00+00:00,total,166.5,1.87,1.93,1642241917,89.4
+2026-12-22T17:36:31+00:00,1029231378,fiba_champions_league,Antwerp Giants,AEK B.C.,2026-12-22T18:30:00+00:00,moneyline,,1.67,2.15,1642265611,80.0
+2026-12-22T17:36:31+00:00,1029231378,fiba_champions_league,Antwerp Giants,AEK B.C.,2026-12-22T18:30:00+00:00,spread,-2.5,1.91,1.85,1642265611,80.0
+2026-12-22T17:36:31+00:00,1029396128,fiba_europe_cup,BK Levickí Patrioti,Club Basquet Girona 2014,2026-12-22T18:00:00+00:00,moneyline,,4.9,1.14,1642253309,94.1
+2026-12-22T17:36:31+00:00,1029396128,fiba_europe_cup,BK Levickí Patrioti,Club Basquet Girona 2014,2026-12-22T18:00:00+00:00,spread,11.5,1.84,1.86,1642253309,94.1
+2026-12-22T17:36:31+00:00,1030195346,germany/pro_a,Orange Academy,Giessen 46ers,2026-12-22T18:00:00+00:00,total,160.5,1.75,1.97,1642269477,100.0
