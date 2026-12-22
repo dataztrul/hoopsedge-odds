@@ -381,3 +381,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T15:51:49+00:00,1030292511,eurocup,Bahcesehir Koleji,KK Bosna,2026-12-22T16:00:00+00:00,total,167.5,1.86,1.84,1642244426,100.0
 2026-12-22T15:57:01+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,moneyline,,2.0,1.81,1642313430,100.0
 2026-12-22T15:57:01+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,spread,1.5,1.87,1.93,1642313430,100.0
+2026-12-22T16:02:12+00:00,1030195346,germany/pro_a,Orange Academy,Giessen 46ers,2026-12-22T18:00:00+00:00,moneyline,,4.3,1.17,1642269477,100.0
+2026-12-22T16:02:12+00:00,1030195346,germany/pro_a,Orange Academy,Giessen 46ers,2026-12-22T18:00:00+00:00,spread,9.5,1.93,1.78,1642269477,100.0
+2026-12-22T16:02:12+00:00,1028495817,spain/liga_femenina__w_,Star Center-Uni Ferrol (W),Celta Baloncesto (W),2026-12-22T20:00:00+00:00,moneyline,,1.21,3.95,1642271786,100.0
+2026-12-22T16:02:12+00:00,1028495817,spain/liga_femenina__w_,Star Center-Uni Ferrol (W),Celta Baloncesto (W),2026-12-22T20:00:00+00:00,spread,-8.5,1.81,1.89,1642271786,100.0
