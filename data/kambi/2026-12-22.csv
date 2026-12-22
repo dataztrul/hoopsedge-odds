@@ -269,3 +269,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T11:41:25+00:00,1028635498,italy/serie_a2,Nouva Pallacanestro Vigevano,Basket Mestre,2026-12-23T20:00:00+00:00,moneyline,,1.43,2.5,1642460958,86.4
 2026-12-22T11:41:25+00:00,1028635498,italy/serie_a2,Nouva Pallacanestro Vigevano,Basket Mestre,2026-12-23T20:00:00+00:00,spread,-2.5,1.6,2.12,1642460958,86.4
 2026-12-22T11:41:25+00:00,1028495809,spain/liga_femenina__w_,Porta XI Ensino (W),Perfumerías Avenida (W),2026-12-22T20:00:00+00:00,total,144.5,2.02,1.7,1642271785,100.0
+2026-12-22T11:51:37+00:00,1028405603,eurocup,BC Lietkabelis,Balkan Botevgrad,2026-12-22T17:00:00+00:00,total,161.5,2.14,1.63,1642269450,100.0
+2026-12-22T11:51:37+00:00,1028495792,spain/liga_femenina__w_,Gernika Bizkaia (W),IDK Gipuzkoa (W),2026-12-22T18:00:00+00:00,moneyline,,1.97,1.75,,59.5
+2026-12-22T11:51:37+00:00,1028495792,spain/liga_femenina__w_,Gernika Bizkaia (W),IDK Gipuzkoa (W),2026-12-22T18:00:00+00:00,spread,2.5,1.7,2.02,,59.5
