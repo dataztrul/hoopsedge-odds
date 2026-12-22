@@ -584,3 +584,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T18:50:14+00:00,1029504611,france/elite_2,Hyères-Toulon,Poitiers Basket 86,2026-12-22T19:00:00+00:00,spread,-7.5,1.85,1.78,1642265622,100.0
 2026-12-22T18:50:14+00:00,1029504611,france/elite_2,Hyères-Toulon,Poitiers Basket 86,2026-12-22T19:00:00+00:00,total,167.5,1.86,1.79,1642265622,100.0
 2026-12-22T18:50:14+00:00,1028475106,france/elite_2,Alliance Sport Alsace,Rouen,2026-12-22T19:30:00+00:00,total,167.5,1.87,1.78,1642265631,79.3
+2026-12-22T18:55:39+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,moneyline,,2.14,1.63,1642313411,100.0
+2026-12-22T18:55:39+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,spread,2.5,1.84,1.86,1642313411,100.0
+2026-12-22T18:55:39+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,total,153.5,1.9,1.8,1642313411,100.0
