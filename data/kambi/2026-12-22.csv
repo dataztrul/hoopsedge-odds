@@ -56,3 +56,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T05:17:07+00:00,1029299318,fiba_europe_cup,Keravnos Nicosia,Nancy SLUC,2026-12-22T17:00:00+00:00,moneyline,,3.65,1.24,,48.6
 2026-12-22T05:17:07+00:00,1029299318,fiba_europe_cup,Keravnos Nicosia,Nancy SLUC,2026-12-22T17:00:00+00:00,spread,8.5,1.85,1.85,,48.6
 2026-12-22T05:17:07+00:00,1029299318,fiba_europe_cup,Keravnos Nicosia,Nancy SLUC,2026-12-22T17:00:00+00:00,total,161.5,1.85,1.85,,48.6
+2026-12-22T05:32:31+00:00,1028562683,euroleague,FC Bayern München,Olympiacos BC,2026-12-22T19:00:00+00:00,spread,6.5,1.91,1.89,1642241917,89.4
+2026-12-22T05:32:31+00:00,1028562683,euroleague,FC Bayern München,Olympiacos BC,2026-12-22T19:00:00+00:00,total,168.5,1.95,1.85,1642241917,89.4
+2026-12-22T05:32:31+00:00,1028562684,euroleague,Virtus Bologna,Real Madrid Baloncesto,2026-12-22T19:30:00+00:00,spread,4.5,1.92,1.88,1642244386,100.0
+2026-12-22T05:32:31+00:00,1028562684,euroleague,Virtus Bologna,Real Madrid Baloncesto,2026-12-22T19:30:00+00:00,total,185.5,1.91,1.89,1642244386,100.0
+2026-12-22T05:32:31+00:00,1028492466,fiba_champions_league,Nanterre,Trabzonspor BK,2026-12-22T17:00:00+00:00,moneyline,,1.34,3.15,1642269451,100.0
+2026-12-22T05:32:31+00:00,1028492466,fiba_champions_league,Nanterre,Trabzonspor BK,2026-12-22T17:00:00+00:00,spread,-6.5,1.87,1.89,1642269451,100.0
+2026-12-22T05:32:31+00:00,1028492418,fiba_champions_league,Bilbao Basket,Igokea,2026-12-22T19:00:00+00:00,spread,-16.5,1.91,1.85,1642265628,100.0
+2026-12-22T05:32:31+00:00,1028492418,fiba_champions_league,Bilbao Basket,Igokea,2026-12-22T19:00:00+00:00,total,171.5,1.84,1.87,1642265628,100.0
