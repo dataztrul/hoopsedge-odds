@@ -94,3 +94,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T07:04:10+00:00,1028130317,bnxt_league,New Heroes Den Bosch,ZZ Leiden,2026-12-23T19:00:00+00:00,moneyline,,1.43,2.6,1642313501,90.0
 2026-12-22T07:04:10+00:00,1028130317,bnxt_league,New Heroes Den Bosch,ZZ Leiden,2026-12-23T19:00:00+00:00,spread,-4.5,1.82,1.86,1642313501,90.0
 2026-12-22T07:04:10+00:00,1028130317,bnxt_league,New Heroes Den Bosch,ZZ Leiden,2026-12-23T19:00:00+00:00,total,160.5,1.8,1.88,1642313501,90.0
+2026-12-22T07:19:21+00:00,1028562685,euroleague,BC Dubai,Panathinaikos,2026-12-23T16:00:00+00:00,moneyline,,1.85,1.95,,32.8
+2026-12-22T07:19:21+00:00,1028562685,euroleague,BC Dubai,Panathinaikos,2026-12-23T16:00:00+00:00,spread,0.5,1.85,1.95,,32.8
+2026-12-22T07:19:21+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,moneyline,,1.68,2.17,,45.4
+2026-12-22T07:19:21+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,spread,-2.5,1.93,1.87,,45.4
+2026-12-22T07:19:21+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,total,172.5,1.92,1.88,,45.4
+2026-12-22T07:19:21+00:00,1030304965,spain/liga_femenina__w_,Movistar Estudiantes (W),FCB Mallorca (W),2026-12-22T18:30:00+00:00,moneyline,,6.75,1.07,1642253319,89.5
+2026-12-22T07:19:21+00:00,1030304965,spain/liga_femenina__w_,Movistar Estudiantes (W),FCB Mallorca (W),2026-12-22T18:30:00+00:00,spread,14.5,1.84,1.86,1642253319,89.5
+2026-12-22T07:19:21+00:00,1030304965,spain/liga_femenina__w_,Movistar Estudiantes (W),FCB Mallorca (W),2026-12-22T18:30:00+00:00,total,151.5,1.88,1.82,1642253319,89.5
