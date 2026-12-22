@@ -307,3 +307,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T13:30:28+00:00,1028405448,eurocup,San Pablo Burgos,Bertram Tortona,2026-12-22T19:30:00+00:00,total,170.5,1.83,1.87,1642271782,76.1
 2026-12-22T13:30:28+00:00,1028280608,czech_republic/nbl,USK Praha,Basket Brno,2026-12-22T17:00:00+00:00,moneyline,,1.57,2.25,1642253300,86.8
 2026-12-22T13:30:28+00:00,1028280608,czech_republic/nbl,USK Praha,Basket Brno,2026-12-22T17:00:00+00:00,spread,-2.5,1.78,1.92,1642253300,86.8
+2026-12-22T13:35:40+00:00,1028562685,euroleague,BC Dubai,Panathinaikos,2026-12-23T16:00:00+00:00,total,167.5,1.95,1.85,1642271800,100.0
+2026-12-22T13:35:40+00:00,1028492456,fiba_champions_league,Galatasaray S.K.,Cibona Zagreb,2026-12-23T17:00:00+00:00,moneyline,,1.15,5.1,1642306916,100.0
+2026-12-22T13:35:40+00:00,1028492456,fiba_champions_league,Galatasaray S.K.,Cibona Zagreb,2026-12-23T17:00:00+00:00,spread,-11.5,1.89,1.87,1642306916,100.0
+2026-12-22T13:35:40+00:00,1028280608,czech_republic/nbl,USK Praha,Basket Brno,2026-12-22T17:00:00+00:00,moneyline,,1.47,2.5,1642253300,86.8
+2026-12-22T13:35:40+00:00,1028280608,czech_republic/nbl,USK Praha,Basket Brno,2026-12-22T17:00:00+00:00,spread,-4.5,1.87,1.83,1642253300,86.8
+2026-12-22T13:35:40+00:00,1028280608,czech_republic/nbl,USK Praha,Basket Brno,2026-12-22T17:00:00+00:00,total,171.5,1.88,1.82,1642253300,86.8
