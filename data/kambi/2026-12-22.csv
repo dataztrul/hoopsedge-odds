@@ -587,3 +587,12 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-22T18:55:39+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,moneyline,,2.14,1.63,1642313411,100.0
 2026-12-22T18:55:39+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,spread,2.5,1.84,1.86,1642313411,100.0
 2026-12-22T18:55:39+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,total,153.5,1.9,1.8,1642313411,100.0
+2026-12-22T19:16:20+00:00,1028405448,eurocup,San Pablo Burgos,Bertram Tortona,2026-12-22T19:30:00+00:00,total,170.5,1.86,1.84,1642271782,76.1
+2026-12-22T19:16:20+00:00,1029507059,france/elite_2,Levallois Basketball,Evreux,2026-12-22T19:30:00+00:00,moneyline,,1.75,1.89,1642271779,100.0
+2026-12-22T19:16:20+00:00,1029507059,france/elite_2,Levallois Basketball,Evreux,2026-12-22T19:30:00+00:00,spread,-1.5,1.88,1.76,1642271779,100.0
+2026-12-22T19:16:20+00:00,1028475106,france/elite_2,Alliance Sport Alsace,Rouen,2026-12-22T19:30:00+00:00,moneyline,,1.63,2.06,1642265631,79.3
+2026-12-22T19:16:20+00:00,1028475106,france/elite_2,Alliance Sport Alsace,Rouen,2026-12-22T19:30:00+00:00,spread,-2.5,1.86,1.78,1642265631,79.3
+2026-12-22T19:16:20+00:00,1028475106,france/elite_2,Alliance Sport Alsace,Rouen,2026-12-22T19:30:00+00:00,total,166.5,1.79,1.86,1642265631,79.3
+2026-12-22T19:16:20+00:00,1030303094,france/elite_2,Vichy,Fos Ouest Provence Basket,2026-12-22T19:30:00+00:00,moneyline,,1.15,4.3,1642271780,100.0
+2026-12-22T19:16:20+00:00,1030303094,france/elite_2,Vichy,Fos Ouest Provence Basket,2026-12-22T19:30:00+00:00,spread,-9.5,1.77,1.88,1642271780,100.0
+2026-12-22T19:16:20+00:00,1030303094,france/elite_2,Vichy,Fos Ouest Provence Basket,2026-12-22T19:30:00+00:00,total,164.5,1.81,1.83,1642271780,100.0
