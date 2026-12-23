@@ -420,3 +420,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T17:45:09+00:00,1029299382,fiba_europe_cup,KB Bashkimi,Manisa Buyuksehir Belediye,2026-12-23T18:00:00+00:00,total,174.5,1.89,1.81,,56.2
 2026-12-23T17:45:09+00:00,1030206141,germany/pro_a,Nuremberg Falcons BC,VfL SparkassenStars Bochum,2026-12-23T18:00:00+00:00,moneyline,,1.48,2.48,1642313487,88.3
 2026-12-23T17:45:09+00:00,1030206141,germany/pro_a,Nuremberg Falcons BC,VfL SparkassenStars Bochum,2026-12-23T18:00:00+00:00,total,162.5,1.9,1.8,1642313487,88.3
+2026-12-23T17:50:19+00:00,1028405610,eurocup,Ulm Basketball,PAOK Thessaloniki BC,2026-12-23T18:00:00+00:00,total,168.5,1.81,1.9,1642313486,100.0
+2026-12-23T17:50:19+00:00,1029005736,brazil/nbb,União Corinthians,Mogi das Cruzes,2026-12-23T22:30:00+00:00,moneyline,,3.2,1.3,,37.9
+2026-12-23T17:50:19+00:00,1029005736,brazil/nbb,União Corinthians,Mogi das Cruzes,2026-12-23T22:30:00+00:00,spread,7.5,1.79,1.91,,37.9
+2026-12-23T17:50:19+00:00,1029336714,fiba_europe_cup,BC Prievidza,Les Lions de Genève,2026-12-23T18:00:00+00:00,spread,-5.5,1.83,1.87,1642313482,95.8
