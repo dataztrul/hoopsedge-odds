@@ -560,3 +560,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T22:23:59+00:00,1029005736,brazil/nbb,União Corinthians,Mogi das Cruzes,2026-12-23T22:30:00+00:00,total,157.5,1.9,1.8,,37.9
 2026-12-23T22:23:59+00:00,1029005723,brazil/nbb,Brasília Basquete,Franca Basquetebol Clube,2026-12-24T00:00:00+00:00,moneyline,,2.85,1.37,,28.1
 2026-12-23T22:23:59+00:00,1029005723,brazil/nbb,Brasília Basquete,Franca Basquetebol Clube,2026-12-24T00:00:00+00:00,spread,5.5,1.86,1.84,,28.1
+2026-12-23T22:54:17+00:00,1029005715,brazil/nbb,Flamengo,EC Pinheiros B,2026-12-23T23:00:00+00:00,spread,-7.5,1.91,1.79,,35.6
+2026-12-23T22:54:17+00:00,1029005715,brazil/nbb,Flamengo,EC Pinheiros B,2026-12-23T23:00:00+00:00,total,163.5,1.78,1.93,,35.6
+2026-12-23T22:54:17+00:00,1029005711,brazil/nbb,Corinthians-SP,Minas Tênis Clube,2026-12-23T23:00:00+00:00,moneyline,,3.95,1.2,,39.4
+2026-12-23T22:54:17+00:00,1029005711,brazil/nbb,Corinthians-SP,Minas Tênis Clube,2026-12-23T23:00:00+00:00,spread,9.5,1.8,1.9,,39.4
+2026-12-23T22:54:17+00:00,1029005711,brazil/nbb,Corinthians-SP,Minas Tênis Clube,2026-12-23T23:00:00+00:00,total,159.5,1.91,1.8,,39.4
+2026-12-23T22:54:17+00:00,1029005707,brazil/nbb,Botafogo,AERC Osasco,2026-12-23T23:00:00+00:00,moneyline,,1.36,2.88,,28.2
+2026-12-23T22:54:17+00:00,1029005707,brazil/nbb,Botafogo,AERC Osasco,2026-12-23T23:00:00+00:00,total,160.5,2.0,1.73,,28.2
