@@ -67,3 +67,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T05:56:21+00:00,1029250736,fiba_europe_cup,KB Trepça,Gladiators Trier,2026-12-23T17:30:00+00:00,total,170.5,1.88,1.82,,42.6
 2026-12-23T05:56:21+00:00,1029268309,fiba_europe_cup,KK Split,Batumi,2026-12-23T17:30:00+00:00,spread,-21.5,1.83,1.87,,41.1
 2026-12-23T05:56:21+00:00,1029268309,fiba_europe_cup,KK Split,Batumi,2026-12-23T17:30:00+00:00,total,164.5,1.87,1.83,,41.1
+2026-12-23T06:06:31+00:00,1029336714,fiba_europe_cup,BC Prievidza,Les Lions de Genève,2026-12-23T18:00:00+00:00,moneyline,,1.47,2.5,,41.7
+2026-12-23T06:06:31+00:00,1029336714,fiba_europe_cup,BC Prievidza,Les Lions de Genève,2026-12-23T18:00:00+00:00,spread,-4.5,1.87,1.83,,41.7
+2026-12-23T06:06:31+00:00,1029336714,fiba_europe_cup,BC Prievidza,Les Lions de Genève,2026-12-23T18:00:00+00:00,total,168.5,1.89,1.81,,41.7
