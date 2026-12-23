@@ -433,3 +433,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T18:05:51+00:00,1028635539,italy/serie_a2,Real Sebastiani Rieti,IVPC Del Fes Avellino,2026-12-23T20:00:00+00:00,total,154.5,1.84,1.8,1642465691,100.0
 2026-12-23T18:11:01+00:00,1030305740,eurocup,Umana Reyer Venezia,Maxima Roma,2026-12-23T19:00:00+00:00,moneyline,,1.46,2.55,1642313424,100.0
 2026-12-23T18:11:01+00:00,1030305740,eurocup,Umana Reyer Venezia,Maxima Roma,2026-12-23T19:00:00+00:00,spread,-4.5,1.88,1.88,1642313424,100.0
+2026-12-23T18:16:26+00:00,1029299380,fiba_europe_cup,Manchester Basketball,Valmiera Glass VIA,2026-12-23T19:00:00+00:00,total,174.5,1.67,2.08,1642313423,100.0
+2026-12-23T18:16:26+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,spread,-17.5,1.9,1.8,1642306936,100.0
+2026-12-23T18:16:26+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,total,160.5,1.83,1.87,1642306936,100.0
