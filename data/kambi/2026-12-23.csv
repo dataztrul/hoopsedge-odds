@@ -277,3 +277,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T14:47:36+00:00,1029299247,fiba_europe_cup,BK Opava,ASP Promitheas,2026-12-23T17:30:00+00:00,spread,5.5,1.64,2.12,1642313380,91.9
 2026-12-23T14:52:45+00:00,1028492453,fiba_champions_league,Legia Warszawa,Strasbourg,2026-12-23T17:00:00+00:00,moneyline,,2.3,1.58,1642306917,100.0
 2026-12-23T14:52:45+00:00,1028492453,fiba_champions_league,Legia Warszawa,Strasbourg,2026-12-23T17:00:00+00:00,spread,2.5,1.97,1.8,1642306917,100.0
+2026-12-23T14:57:55+00:00,1028492453,fiba_champions_league,Legia Warszawa,Strasbourg,2026-12-23T17:00:00+00:00,moneyline,,2.6,1.48,1642306917,100.0
+2026-12-23T14:57:55+00:00,1028492453,fiba_champions_league,Legia Warszawa,Strasbourg,2026-12-23T17:00:00+00:00,spread,2.5,2.17,1.66,1642306917,100.0
