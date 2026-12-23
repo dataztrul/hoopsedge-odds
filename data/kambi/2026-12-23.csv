@@ -44,3 +44,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T05:35:48+00:00,1029299374,fiba_europe_cup,Bigbank/Kalev,Elan Chalon,2026-12-23T17:30:00+00:00,moneyline,,4.3,1.17,,43.1
 2026-12-23T05:35:48+00:00,1029299374,fiba_europe_cup,Bigbank/Kalev,Elan Chalon,2026-12-23T17:30:00+00:00,spread,10.5,1.82,1.88,,43.1
 2026-12-23T05:35:48+00:00,1029299374,fiba_europe_cup,Bigbank/Kalev,Elan Chalon,2026-12-23T17:30:00+00:00,total,167.5,1.84,1.86,,43.1
+2026-12-23T05:45:58+00:00,1029299247,fiba_europe_cup,BK Opava,ASP Promitheas,2026-12-23T17:30:00+00:00,moneyline,,3.0,1.34,,43.9
+2026-12-23T05:45:58+00:00,1029299247,fiba_europe_cup,BK Opava,ASP Promitheas,2026-12-23T17:30:00+00:00,spread,6.5,1.82,1.88,,43.9
+2026-12-23T05:45:58+00:00,1029299247,fiba_europe_cup,BK Opava,ASP Promitheas,2026-12-23T17:30:00+00:00,total,169.5,1.85,1.85,,43.9
+2026-12-23T05:45:58+00:00,1029335939,portugal/lfb__w_,SC Coimbroes (W),CP Esgueira (W),2026-12-23T21:15:00+00:00,moneyline,,3.45,1.26,1642313531,100.0
+2026-12-23T05:45:58+00:00,1029335939,portugal/lfb__w_,SC Coimbroes (W),CP Esgueira (W),2026-12-23T21:15:00+00:00,spread,7.5,1.86,1.84,1642313531,100.0
+2026-12-23T05:45:58+00:00,1029335939,portugal/lfb__w_,SC Coimbroes (W),CP Esgueira (W),2026-12-23T21:15:00+00:00,total,144.5,1.83,1.87,1642313531,100.0
