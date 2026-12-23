@@ -436,3 +436,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T18:16:26+00:00,1029299380,fiba_europe_cup,Manchester Basketball,Valmiera Glass VIA,2026-12-23T19:00:00+00:00,total,174.5,1.67,2.08,1642313423,100.0
 2026-12-23T18:16:26+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,spread,-17.5,1.9,1.8,1642306936,100.0
 2026-12-23T18:16:26+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,total,160.5,1.83,1.87,1642306936,100.0
+2026-12-23T18:21:37+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,moneyline,,1.94,1.77,1642313411,100.0
+2026-12-23T18:21:37+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,spread,1.5,1.8,1.9,1642313411,100.0
+2026-12-23T18:21:37+00:00,1030206659,germany/pro_a,Walter Tigers Tübingen,Medi Bayreuth,2026-12-23T18:30:00+00:00,moneyline,,1.37,2.85,1642306935,100.0
+2026-12-23T18:21:37+00:00,1030206659,germany/pro_a,Walter Tigers Tübingen,Medi Bayreuth,2026-12-23T18:30:00+00:00,total,164.5,1.79,1.92,1642306935,100.0
