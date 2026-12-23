@@ -402,3 +402,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T17:19:01+00:00,1029268309,fiba_europe_cup,KK Split,Batumi,2026-12-23T17:30:00+00:00,total,170.5,1.83,1.88,1642313481,100.0
 2026-12-23T17:19:01+00:00,1029299374,fiba_europe_cup,Bigbank/Kalev,Elan Chalon,2026-12-23T17:30:00+00:00,moneyline,,3.45,1.26,1642313471,81.2
 2026-12-23T17:19:01+00:00,1029299374,fiba_europe_cup,Bigbank/Kalev,Elan Chalon,2026-12-23T17:30:00+00:00,spread,7.5,1.9,1.81,1642313471,81.2
+2026-12-23T17:24:11+00:00,1028492410,fiba_champions_league,Porto,Baskets Bonn,2026-12-23T17:30:00+00:00,total,161.5,1.85,1.85,1642306921,100.0
+2026-12-23T17:24:11+00:00,1029268309,fiba_europe_cup,KK Split,Batumi,2026-12-23T17:30:00+00:00,spread,-30.5,1.97,1.74,1642313481,100.0
+2026-12-23T17:24:11+00:00,1029268309,fiba_europe_cup,KK Split,Batumi,2026-12-23T17:30:00+00:00,total,170.5,1.85,1.85,1642313481,100.0
