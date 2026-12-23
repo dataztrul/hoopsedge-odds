@@ -172,3 +172,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T09:10:42+00:00,1029299247,fiba_europe_cup,BK Opava,ASP Promitheas,2026-12-23T17:30:00+00:00,spread,5.5,1.78,1.93,1642313380,91.9
 2026-12-23T09:10:42+00:00,1029299276,fiba_europe_cup,Sporting,Esenler Erokspor,2026-12-23T19:30:00+00:00,spread,11.5,1.82,1.89,,45.1
 2026-12-23T09:10:42+00:00,1029299276,fiba_europe_cup,Sporting,Esenler Erokspor,2026-12-23T19:30:00+00:00,total,163.5,1.65,2.1,,45.1
+2026-12-23T09:20:53+00:00,1029299276,fiba_europe_cup,Sporting,Esenler Erokspor,2026-12-23T19:30:00+00:00,moneyline,,4.2,1.18,1642313504,100.0
+2026-12-23T09:20:53+00:00,1029299276,fiba_europe_cup,Sporting,Esenler Erokspor,2026-12-23T19:30:00+00:00,spread,11.5,1.68,2.06,1642313504,100.0
+2026-12-23T09:20:53+00:00,1029299276,fiba_europe_cup,Sporting,Esenler Erokspor,2026-12-23T19:30:00+00:00,total,163.5,1.65,2.1,1642313504,100.0
+2026-12-23T09:20:53+00:00,1028992808,france/elite,Dijon JDA,Chorale Roanne,2026-12-23T19:30:00+00:00,moneyline,,1.82,1.94,1642306951,100.0
+2026-12-23T09:20:53+00:00,1028992808,france/elite,Dijon JDA,Chorale Roanne,2026-12-23T19:30:00+00:00,spread,-2.5,2.12,1.68,1642306951,100.0
