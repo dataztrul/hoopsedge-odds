@@ -539,3 +539,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T20:00:13+00:00,1028635498,italy/serie_a2,Nouva Pallacanestro Vigevano,Basket Mestre,2026-12-23T20:06:00+00:00,spread,-5.5,1.77,1.86,1642460958,86.4
 2026-12-23T20:36:20+00:00,1029005723,brazil/nbb,Brasília Basquete,Franca Basquetebol Clube,2026-12-24T00:00:00+00:00,moneyline,,2.85,1.37,,28.1
 2026-12-23T20:36:20+00:00,1029005723,brazil/nbb,Brasília Basquete,Franca Basquetebol Clube,2026-12-24T00:00:00+00:00,spread,5.5,1.86,1.84,,28.1
+2026-12-23T20:41:28+00:00,1029005723,brazil/nbb,Brasília Basquete,Franca Basquetebol Clube,2026-12-24T00:00:00+00:00,moneyline,,2.55,1.45,,28.1
+2026-12-23T20:41:28+00:00,1029005723,brazil/nbb,Brasília Basquete,Franca Basquetebol Clube,2026-12-24T00:00:00+00:00,spread,5.5,1.72,2.0,,28.1
