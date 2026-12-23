@@ -153,3 +153,14 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T08:50:10+00:00,1029336814,fiba_europe_cup,King Szczecin,Pärnu Sadam,2026-12-23T18:00:00+00:00,moneyline,,1.05,8.0,,47.2
 2026-12-23T08:50:10+00:00,1029336814,fiba_europe_cup,King Szczecin,Pärnu Sadam,2026-12-23T18:00:00+00:00,spread,-14.5,1.67,2.07,,47.2
 2026-12-23T08:50:10+00:00,1029336814,fiba_europe_cup,King Szczecin,Pärnu Sadam,2026-12-23T18:00:00+00:00,total,160.5,1.81,1.89,,47.2
+2026-12-23T09:00:33+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,moneyline,,1.81,2.0,1642269526,100.0
+2026-12-23T09:00:33+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,spread,-1.5,1.95,1.86,1642269526,100.0
+2026-12-23T09:00:33+00:00,1028562694,euroleague,Žalgiris Kaunas,Valencia Basket Club,2026-12-23T18:00:00+00:00,total,183.5,1.89,1.91,1642269526,100.0
+2026-12-23T09:00:33+00:00,1029336814,fiba_europe_cup,King Szczecin,Pärnu Sadam,2026-12-23T18:00:00+00:00,moneyline,,1.05,8.0,1642313484,100.0
+2026-12-23T09:00:33+00:00,1029336814,fiba_europe_cup,King Szczecin,Pärnu Sadam,2026-12-23T18:00:00+00:00,spread,-14.5,1.67,2.07,1642313484,100.0
+2026-12-23T09:00:33+00:00,1029336814,fiba_europe_cup,King Szczecin,Pärnu Sadam,2026-12-23T18:00:00+00:00,total,160.5,1.81,1.89,1642313484,100.0
+2026-12-23T09:00:33+00:00,1029299276,fiba_europe_cup,Sporting,Esenler Erokspor,2026-12-23T19:30:00+00:00,moneyline,,4.8,1.15,,45.1
+2026-12-23T09:00:33+00:00,1029299276,fiba_europe_cup,Sporting,Esenler Erokspor,2026-12-23T19:30:00+00:00,spread,11.5,1.81,1.9,,45.1
+2026-12-23T09:00:33+00:00,1029299276,fiba_europe_cup,Sporting,Esenler Erokspor,2026-12-23T19:30:00+00:00,total,163.5,1.74,1.98,,45.1
+2026-12-23T09:00:33+00:00,1030206659,germany/pro_a,Walter Tigers Tübingen,Medi Bayreuth,2026-12-23T18:30:00+00:00,moneyline,,1.24,3.65,1642306935,100.0
+2026-12-23T09:00:33+00:00,1030206659,germany/pro_a,Walter Tigers Tübingen,Medi Bayreuth,2026-12-23T18:30:00+00:00,spread,-8.5,1.86,1.84,1642306935,100.0
