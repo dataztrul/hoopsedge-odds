@@ -262,3 +262,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T13:45:27+00:00,1030206659,germany/pro_a,Walter Tigers Tübingen,Medi Bayreuth,2026-12-23T18:30:00+00:00,spread,-8.5,2.05,1.68,1642306935,100.0
 2026-12-23T13:55:45+00:00,1028405464,eurocup,Rigas Zelli,Hapoel Jerusalem,2026-12-23T17:00:00+00:00,moneyline,,7.0,1.07,1642306910,100.0
 2026-12-23T13:55:45+00:00,1028405464,eurocup,Rigas Zelli,Hapoel Jerusalem,2026-12-23T17:00:00+00:00,spread,14.5,1.86,1.9,1642306910,100.0
+2026-12-23T14:00:53+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,spread,2.5,1.91,1.89,1642313430,100.0
+2026-12-23T14:00:53+00:00,1028562667,euroleague,Maccabi Tel Aviv,Anadolu Efes,2026-12-23T19:05:00+00:00,total,170.5,1.88,1.92,1642313430,100.0
