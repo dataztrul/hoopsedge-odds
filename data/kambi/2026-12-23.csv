@@ -18,3 +18,20 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-23T04:44:10+00:00,1029336753,fiba_europe_cup,Neftchi IK,Lokomotiv Plovdiv 1926,2026-12-23T16:30:00+00:00,total,164.5,1.88,1.82,1642306891,100.0
 2026-12-23T04:59:32+00:00,1028304624,poland/plk,Stal Ostrów Wlkp.,Arriva Polski Cukier Toruń,2026-12-23T17:00:00+00:00,moneyline,,2.2,1.6,,64.1
 2026-12-23T04:59:32+00:00,1028304624,poland/plk,Stal Ostrów Wlkp.,Arriva Polski Cukier Toruń,2026-12-23T17:00:00+00:00,spread,2.5,1.89,1.81,,64.1
+2026-12-23T05:14:39+00:00,1028405610,eurocup,Ulm Basketball,PAOK Thessaloniki BC,2026-12-23T18:00:00+00:00,total,168.5,1.8,1.9,1642313486,100.0
+2026-12-23T05:14:39+00:00,1030305740,eurocup,Umana Reyer Venezia,Maxima Roma,2026-12-23T19:00:00+00:00,moneyline,,1.56,2.3,1642313424,100.0
+2026-12-23T05:14:39+00:00,1030305740,eurocup,Umana Reyer Venezia,Maxima Roma,2026-12-23T19:00:00+00:00,spread,-3.5,1.91,1.85,1642313424,100.0
+2026-12-23T05:14:39+00:00,1029250707,fiba_europe_cup,CSM Oradea,AO Mykonos BC,2026-12-23T17:00:00+00:00,moneyline,,1.5,2.38,1642306911,100.0
+2026-12-23T05:14:39+00:00,1029250707,fiba_europe_cup,CSM Oradea,AO Mykonos BC,2026-12-23T17:00:00+00:00,spread,-3.5,1.82,1.88,1642306911,100.0
+2026-12-23T05:14:39+00:00,1029250707,fiba_europe_cup,CSM Oradea,AO Mykonos BC,2026-12-23T17:00:00+00:00,total,163.5,1.85,1.85,1642306911,100.0
+2026-12-23T05:14:39+00:00,1029299314,fiba_europe_cup,AEK Larnaca,Iraklis,2026-12-23T17:00:00+00:00,moneyline,,2.95,1.34,1642313465,100.0
+2026-12-23T05:14:39+00:00,1029299314,fiba_europe_cup,AEK Larnaca,Iraklis,2026-12-23T17:00:00+00:00,spread,4.5,2.08,1.66,1642313465,100.0
+2026-12-23T05:14:39+00:00,1029299314,fiba_europe_cup,AEK Larnaca,Iraklis,2026-12-23T17:00:00+00:00,total,163.5,1.85,1.85,1642313465,100.0
+2026-12-23T05:14:39+00:00,1029299410,fiba_europe_cup,VEF Riga,Fribourg Olympic,2026-12-23T17:00:00+00:00,moneyline,,1.1,5.8,1642313382,100.0
+2026-12-23T05:14:39+00:00,1029299410,fiba_europe_cup,VEF Riga,Fribourg Olympic,2026-12-23T17:00:00+00:00,spread,-11.5,1.64,2.12,1642313382,100.0
+2026-12-23T05:14:39+00:00,1029299410,fiba_europe_cup,VEF Riga,Fribourg Olympic,2026-12-23T17:00:00+00:00,total,167.5,1.68,2.05,1642313382,100.0
+2026-12-23T05:14:39+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,moneyline,,1.95,1.75,1642313411,100.0
+2026-12-23T05:14:39+00:00,1030206660,germany/pro_a,PS Karlsruhe Lions,SBB Baskets Wolmirstedt,2026-12-23T18:30:00+00:00,spread,1.5,1.82,1.88,1642313411,100.0
+2026-12-23T05:14:39+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,moneyline,,1.05,8.5,1642306936,100.0
+2026-12-23T05:14:39+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,spread,-15.5,1.68,2.05,1642306936,100.0
+2026-12-23T05:14:39+00:00,1030206658,germany/pro_a,Crailsheim Merlins,Baskets Koblenz,2026-12-23T18:30:00+00:00,total,159.5,1.83,1.87,1642306936,100.0
