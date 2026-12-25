@@ -136,3 +136,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-25T11:00:36+00:00,1028475093,france/elite_2,Châlons-Reims,Nantes,2026-12-27T16:00:00+00:00,moneyline,,1.66,2.0,,45.7
 2026-12-25T11:00:36+00:00,1028475093,france/elite_2,Châlons-Reims,Nantes,2026-12-27T16:00:00+00:00,spread,-1.5,1.78,1.86,,45.7
 2026-12-25T11:00:36+00:00,1028475093,france/elite_2,Châlons-Reims,Nantes,2026-12-27T16:00:00+00:00,total,161.5,1.8,1.84,,45.7
+2026-12-25T11:05:45+00:00,1028130335,bnxt_league,CB Liege,Mons-Hainaut,2026-12-26T19:30:00+00:00,moneyline,,1.09,5.8,1642455974,100.0
+2026-12-25T11:05:45+00:00,1028130335,bnxt_league,CB Liege,Mons-Hainaut,2026-12-26T19:30:00+00:00,spread,-13.5,1.85,1.83,1642455974,100.0
+2026-12-25T11:05:45+00:00,1028130335,bnxt_league,CB Liege,Mons-Hainaut,2026-12-26T19:30:00+00:00,total,165.5,1.86,1.82,1642455974,100.0
+2026-12-25T11:05:45+00:00,1029396595,turkey/tbl,Fenerbache Koleji,TED Ankara Kolejliler,2026-12-26T11:00:00+00:00,moneyline,,1.68,2.04,1642429254,86.7
+2026-12-25T11:05:45+00:00,1029396595,turkey/tbl,Fenerbache Koleji,TED Ankara Kolejliler,2026-12-26T11:00:00+00:00,spread,-1.5,1.81,1.89,1642429254,86.7
+2026-12-25T11:05:45+00:00,1029396595,turkey/tbl,Fenerbache Koleji,TED Ankara Kolejliler,2026-12-26T11:00:00+00:00,total,155.5,1.9,1.8,1642429254,86.7
