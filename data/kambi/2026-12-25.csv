@@ -279,3 +279,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-25T21:11:49+00:00,1028992842,france/elite,Chorale Roanne,Elan Chalon,2026-12-26T17:30:00+00:00,spread,-1.5,1.81,1.96,1642455959,100.0
 2026-12-25T21:11:49+00:00,1028635241,italy/lega_a,Tezenis Verona,Umana Reyer Venezia,2026-12-26T19:30:00+00:00,moneyline,,2.23,1.63,1642455975,80.0
 2026-12-25T21:11:49+00:00,1028635241,italy/lega_a,Tezenis Verona,Umana Reyer Venezia,2026-12-26T19:30:00+00:00,spread,2.5,1.91,1.85,1642455975,80.0
+2026-12-25T21:57:56+00:00,1028646367,germany/bbl,SC Rasta Vechta,Baskets Bonn,2026-12-26T19:00:00+00:00,moneyline,,1.97,1.75,1642449874,100.0
+2026-12-25T21:57:56+00:00,1028646367,germany/bbl,SC Rasta Vechta,Baskets Bonn,2026-12-26T19:00:00+00:00,spread,1.5,1.83,1.87,1642449874,100.0
