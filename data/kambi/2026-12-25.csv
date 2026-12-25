@@ -271,3 +271,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-25T18:38:22+00:00,1030242347,germany/pro_a,Paderborn Baskets,BG Göttingen,2026-12-26T18:30:00+00:00,total,158.5,1.86,1.84,1642460906,100.0
 2026-12-25T19:24:35+00:00,1028475113,france/elite_2,ADA Blois Basket 41,Hyères-Toulon,2026-12-27T15:00:00+00:00,spread,-6.5,1.81,1.83,1642480796,100.0
 2026-12-25T19:24:35+00:00,1028475113,france/elite_2,ADA Blois Basket 41,Hyères-Toulon,2026-12-27T15:00:00+00:00,total,175.5,1.85,1.8,1642480796,100.0
+2026-12-25T20:25:56+00:00,1028475104,france/elite_2,Evreux,Aix-Maurienne,2026-12-27T16:00:00+00:00,spread,-4.5,1.84,1.79,1642486108,100.0
+2026-12-25T20:25:56+00:00,1028475104,france/elite_2,Evreux,Aix-Maurienne,2026-12-27T16:00:00+00:00,total,168.5,1.93,1.72,1642486108,100.0
+2026-12-25T20:25:56+00:00,1029396607,turkey/tbl,Ankaragucu Mamak,Cedi Osman Basketbol,2026-12-26T15:00:00+00:00,moneyline,,1.43,2.63,1642435162,86.2
+2026-12-25T20:25:56+00:00,1029396607,turkey/tbl,Ankaragucu Mamak,Cedi Osman Basketbol,2026-12-26T15:00:00+00:00,spread,-2.5,1.58,2.2,1642435162,86.2
