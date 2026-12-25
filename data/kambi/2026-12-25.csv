@@ -131,3 +131,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-25T10:50:17+00:00,1029082730,israel/super_league,Hapoel Tel Aviv,Hapoel Galil Elyon,2026-12-25T11:00:00+00:00,spread,-14.5,1.9,1.81,1642509096,97.2
 2026-12-25T10:50:17+00:00,1028660283,turkey/super_league,Besiktas,Manisa Buyuksehir Belediye,2026-12-26T15:00:00+00:00,spread,-11.5,1.89,1.81,,56.2
 2026-12-25T10:50:17+00:00,1028660283,turkey/super_league,Besiktas,Manisa Buyuksehir Belediye,2026-12-26T15:00:00+00:00,total,170.5,1.71,2.0,,56.2
+2026-12-25T11:00:36+00:00,1028130333,bnxt_league,Okapi Aalstar,Antwerp Giants,2026-12-26T19:30:00+00:00,moneyline,,3.4,1.26,1642460914,95.8
+2026-12-25T11:00:36+00:00,1028130333,bnxt_league,Okapi Aalstar,Antwerp Giants,2026-12-26T19:30:00+00:00,spread,7.5,1.89,1.79,1642460914,95.8
+2026-12-25T11:00:36+00:00,1028475093,france/elite_2,Châlons-Reims,Nantes,2026-12-27T16:00:00+00:00,moneyline,,1.66,2.0,,45.7
+2026-12-25T11:00:36+00:00,1028475093,france/elite_2,Châlons-Reims,Nantes,2026-12-27T16:00:00+00:00,spread,-1.5,1.78,1.86,,45.7
+2026-12-25T11:00:36+00:00,1028475093,france/elite_2,Châlons-Reims,Nantes,2026-12-27T16:00:00+00:00,total,161.5,1.8,1.84,,45.7
