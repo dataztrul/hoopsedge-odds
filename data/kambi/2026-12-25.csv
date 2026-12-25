@@ -82,3 +82,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-25T06:13:14+00:00,1028927683,aba_league,Budućnost Podgorica,FMP Beograd,2026-12-26T17:30:00+00:00,total,168.5,1.84,1.86,1642455960,89.1
 2026-12-25T06:13:14+00:00,1029688494,france/elite,Paris Basket,Saint-Quentin,2026-12-26T17:30:00+00:00,spread,-21.5,1.86,1.9,,39.7
 2026-12-25T06:13:14+00:00,1029688494,france/elite,Paris Basket,Saint-Quentin,2026-12-26T17:30:00+00:00,total,185.5,1.85,1.85,,39.7
+2026-12-25T07:24:43+00:00,1028646374,germany/bbl,Syntainics MBC,BV Chemnitz 99,2026-12-26T19:00:00+00:00,moneyline,,1.68,2.05,,34.8
+2026-12-25T07:24:43+00:00,1028646374,germany/bbl,Syntainics MBC,BV Chemnitz 99,2026-12-26T19:00:00+00:00,spread,-1.5,1.79,1.91,,34.8
+2026-12-25T07:24:43+00:00,1028646374,germany/bbl,Syntainics MBC,BV Chemnitz 99,2026-12-26T19:00:00+00:00,total,170.5,1.85,1.85,,34.8
