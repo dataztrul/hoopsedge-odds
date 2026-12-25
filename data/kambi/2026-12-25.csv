@@ -208,3 +208,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-25T14:22:43+00:00,1028660311,turkey/super_league,Bahcesehir Koleji,Trabzonspor BK,2026-12-25T16:00:00+00:00,total,172.5,1.8,1.91,1642362376,100.0
 2026-12-25T14:33:05+00:00,1028927797,aba_league,BC Dubai,KK Bosna,2026-12-25T15:30:00+00:00,moneyline,,1.02,9.5,1642378890,100.0
 2026-12-25T14:33:05+00:00,1028927797,aba_league,BC Dubai,KK Bosna,2026-12-25T15:30:00+00:00,spread,-17.5,1.8,1.9,1642378890,100.0
+2026-12-25T14:59:11+00:00,1028660311,turkey/super_league,Bahcesehir Koleji,Trabzonspor BK,2026-12-25T16:00:00+00:00,spread,-15.5,1.85,1.85,1642362376,100.0
+2026-12-25T14:59:11+00:00,1028660311,turkey/super_league,Bahcesehir Koleji,Trabzonspor BK,2026-12-25T16:00:00+00:00,total,172.5,1.7,2.02,1642362376,100.0
