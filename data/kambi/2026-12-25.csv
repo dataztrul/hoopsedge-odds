@@ -85,3 +85,14 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-25T07:24:43+00:00,1028646374,germany/bbl,Syntainics MBC,BV Chemnitz 99,2026-12-26T19:00:00+00:00,moneyline,,1.68,2.05,,34.8
 2026-12-25T07:24:43+00:00,1028646374,germany/bbl,Syntainics MBC,BV Chemnitz 99,2026-12-26T19:00:00+00:00,spread,-1.5,1.79,1.91,,34.8
 2026-12-25T07:24:43+00:00,1028646374,germany/bbl,Syntainics MBC,BV Chemnitz 99,2026-12-26T19:00:00+00:00,total,170.5,1.85,1.85,,34.8
+2026-12-25T07:34:51+00:00,1028927683,aba_league,Budućnost Podgorica,FMP Beograd,2026-12-26T17:30:00+00:00,moneyline,,1.06,7.0,1642455960,89.1
+2026-12-25T07:34:51+00:00,1028927683,aba_league,Budućnost Podgorica,FMP Beograd,2026-12-26T17:30:00+00:00,spread,-13.5,1.76,1.95,1642455960,89.1
+2026-12-25T07:34:51+00:00,1028130330,bnxt_league,BC Oostende,New Heroes Den Bosch,2026-12-26T19:30:00+00:00,moneyline,,1.19,4.1,1642465656,100.0
+2026-12-25T07:34:51+00:00,1028130330,bnxt_league,BC Oostende,New Heroes Den Bosch,2026-12-26T19:30:00+00:00,spread,-9.5,1.82,1.86,1642465656,100.0
+2026-12-25T07:34:51+00:00,1028130330,bnxt_league,BC Oostende,New Heroes Den Bosch,2026-12-26T19:30:00+00:00,total,156.5,1.84,1.85,1642465656,100.0
+2026-12-25T07:34:51+00:00,1028130333,bnxt_league,Okapi Aalstar,Antwerp Giants,2026-12-26T19:30:00+00:00,moneyline,,3.0,1.33,1642460914,95.8
+2026-12-25T07:34:51+00:00,1028130333,bnxt_league,Okapi Aalstar,Antwerp Giants,2026-12-26T19:30:00+00:00,spread,6.5,1.84,1.84,1642460914,95.8
+2026-12-25T07:34:51+00:00,1028130333,bnxt_league,Okapi Aalstar,Antwerp Giants,2026-12-26T19:30:00+00:00,total,180.5,1.85,1.83,1642460914,95.8
+2026-12-25T07:34:51+00:00,1028646367,germany/bbl,SC Rasta Vechta,Baskets Bonn,2026-12-26T19:00:00+00:00,moneyline,,2.18,1.6,,39.0
+2026-12-25T07:34:51+00:00,1028646367,germany/bbl,SC Rasta Vechta,Baskets Bonn,2026-12-26T19:00:00+00:00,spread,2.5,1.88,1.82,,39.0
+2026-12-25T07:34:51+00:00,1028646367,germany/bbl,SC Rasta Vechta,Baskets Bonn,2026-12-26T19:00:00+00:00,total,170.5,1.86,1.84,,39.0
