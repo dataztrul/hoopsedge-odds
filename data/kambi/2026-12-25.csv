@@ -124,3 +124,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-25T10:39:44+00:00,1028293029,austria/obl,WBC Raiffeisen Wels,Allianz Swans Gmunden,2026-12-26T16:30:00+00:00,total,166.5,1.86,1.84,1642530050,76.7
 2026-12-25T10:45:08+00:00,1029659325,israel/liga_leumit,Maccabi Raanana,Elitzur Yavne,2026-12-25T11:00:00+00:00,moneyline,,1.34,3.0,1642362333,100.0
 2026-12-25T10:45:08+00:00,1029659325,israel/liga_leumit,Maccabi Raanana,Elitzur Yavne,2026-12-25T11:00:00+00:00,spread,-6.5,1.9,1.81,1642362333,100.0
+2026-12-25T10:50:17+00:00,1028293029,austria/obl,WBC Raiffeisen Wels,Allianz Swans Gmunden,2026-12-26T16:30:00+00:00,moneyline,,1.5,2.4,1642530050,76.7
+2026-12-25T10:50:17+00:00,1028293029,austria/obl,WBC Raiffeisen Wels,Allianz Swans Gmunden,2026-12-26T16:30:00+00:00,spread,-3.5,1.8,1.9,1642530050,76.7
+2026-12-25T10:50:17+00:00,1028293029,austria/obl,WBC Raiffeisen Wels,Allianz Swans Gmunden,2026-12-26T16:30:00+00:00,total,166.5,1.75,1.96,1642530050,76.7
+2026-12-25T10:50:17+00:00,1029082730,israel/super_league,Hapoel Tel Aviv,Hapoel Galil Elyon,2026-12-25T11:00:00+00:00,moneyline,,1.08,6.25,1642509096,97.2
+2026-12-25T10:50:17+00:00,1029082730,israel/super_league,Hapoel Tel Aviv,Hapoel Galil Elyon,2026-12-25T11:00:00+00:00,spread,-14.5,1.9,1.81,1642509096,97.2
+2026-12-25T10:50:17+00:00,1028660283,turkey/super_league,Besiktas,Manisa Buyuksehir Belediye,2026-12-26T15:00:00+00:00,spread,-11.5,1.89,1.81,,56.2
+2026-12-25T10:50:17+00:00,1028660283,turkey/super_league,Besiktas,Manisa Buyuksehir Belediye,2026-12-26T15:00:00+00:00,total,170.5,1.71,2.0,,56.2
