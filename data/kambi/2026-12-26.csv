@@ -114,3 +114,16 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T04:16:16+00:00,1029288191,united_kingdom/super_league_basketball,Liverpool,Caledonia Gladiators,2026-12-27T16:00:00+00:00,total,170.5,1.66,2.08,1642480827,100.0
 2026-12-26T04:26:29+00:00,1028803929,united_kingdom/super_league_basketball,Leicester Riders,Newcastle Eagles,2026-12-27T16:00:00+00:00,moneyline,,2.6,1.44,1642486109,100.0
 2026-12-26T04:26:29+00:00,1028803929,united_kingdom/super_league_basketball,Leicester Riders,Newcastle Eagles,2026-12-27T16:00:00+00:00,spread,4.5,1.87,1.83,1642486109,100.0
+2026-12-26T04:36:53+00:00,1029688494,france/elite,Paris Basket,Saint-Quentin,2026-12-26T17:30:00+00:00,spread,-21.5,1.84,1.92,1642449861,100.0
+2026-12-26T04:36:53+00:00,1029688494,france/elite,Paris Basket,Saint-Quentin,2026-12-26T17:30:00+00:00,total,186.5,1.81,1.89,1642449861,100.0
+2026-12-26T04:36:53+00:00,1028475102,france/elite_2,Stade Rochelais Basket,Quimper,2026-12-27T16:00:00+00:00,moneyline,,1.55,2.2,1642480830,100.0
+2026-12-26T04:36:53+00:00,1028475102,france/elite_2,Stade Rochelais Basket,Quimper,2026-12-27T16:00:00+00:00,spread,-3.5,1.88,1.77,1642480830,100.0
+2026-12-26T04:36:53+00:00,1028475102,france/elite_2,Stade Rochelais Basket,Quimper,2026-12-27T16:00:00+00:00,total,173.5,1.81,1.83,1642480830,100.0
+2026-12-26T04:36:53+00:00,1028475099,france/elite_2,Orléans Loiret Basket,Caen Calvados,2026-12-27T16:00:00+00:00,moneyline,,1.06,6.4,1642480205,100.0
+2026-12-26T04:36:53+00:00,1028475099,france/elite_2,Orléans Loiret Basket,Caen Calvados,2026-12-27T16:00:00+00:00,spread,-13.5,1.77,1.86,1642480205,100.0
+2026-12-26T04:36:53+00:00,1028475099,france/elite_2,Orléans Loiret Basket,Caen Calvados,2026-12-27T16:00:00+00:00,total,171.5,1.82,1.82,1642480205,100.0
+2026-12-26T04:36:53+00:00,1028635220,italy/lega_a,Virtus Bologna,Bertram Tortona,2026-12-26T19:00:00+00:00,moneyline,,1.13,5.75,1642455971,76.1
+2026-12-26T04:36:53+00:00,1028635220,italy/lega_a,Virtus Bologna,Bertram Tortona,2026-12-26T19:00:00+00:00,spread,-12.5,1.84,1.93,1642455971,76.1
+2026-12-26T04:36:53+00:00,1028750562,spain/liga_acb,San Pablo Burgos,Casademont Zaragoza,2026-12-27T15:30:00+00:00,moneyline,,1.78,1.98,,46.1
+2026-12-26T04:36:53+00:00,1028750562,spain/liga_acb,San Pablo Burgos,Casademont Zaragoza,2026-12-27T15:30:00+00:00,spread,-1.5,1.9,1.86,,46.1
+2026-12-26T04:36:53+00:00,1028750562,spain/liga_acb,San Pablo Burgos,Casademont Zaragoza,2026-12-27T15:30:00+00:00,total,185.5,1.84,1.86,,46.1
