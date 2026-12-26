@@ -75,3 +75,19 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T03:19:13+00:00,1028803930,united_kingdom/super_league_basketball,Bristol Flyers,Sheffield Sharks,2026-12-27T15:00:00+00:00,moneyline,,1.85,1.85,1642480189,100.0
 2026-12-26T03:19:13+00:00,1028803930,united_kingdom/super_league_basketball,Bristol Flyers,Sheffield Sharks,2026-12-27T15:00:00+00:00,spread,-0.5,1.85,1.85,1642480189,100.0
 2026-12-26T03:19:13+00:00,1028803930,united_kingdom/super_league_basketball,Bristol Flyers,Sheffield Sharks,2026-12-27T15:00:00+00:00,total,157.5,1.85,1.85,1642480189,100.0
+2026-12-26T03:34:36+00:00,1028928146,aba_league,BC Slovan Bratislava,KK Crvena Zvezda Belgrade,2026-12-27T15:00:00+00:00,moneyline,,3.25,1.29,1642480800,100.0
+2026-12-26T03:34:36+00:00,1028928146,aba_league,BC Slovan Bratislava,KK Crvena Zvezda Belgrade,2026-12-27T15:00:00+00:00,spread,7.5,1.8,1.9,1642480800,100.0
+2026-12-26T03:34:36+00:00,1028928146,aba_league,BC Slovan Bratislava,KK Crvena Zvezda Belgrade,2026-12-27T15:00:00+00:00,total,167.5,1.82,1.88,1642480800,100.0
+2026-12-26T03:34:36+00:00,1028130340,bnxt_league,ZZ Leiden,Kortrijk Spurs Hse A,2026-12-27T14:30:00+00:00,moneyline,,2.1,1.64,1642480175,90.0
+2026-12-26T03:34:36+00:00,1028130340,bnxt_league,ZZ Leiden,Kortrijk Spurs Hse A,2026-12-27T14:30:00+00:00,spread,2.5,1.81,1.87,1642480175,90.0
+2026-12-26T03:34:36+00:00,1028130340,bnxt_league,ZZ Leiden,Kortrijk Spurs Hse A,2026-12-27T14:30:00+00:00,total,169.5,1.88,1.8,1642480175,90.0
+2026-12-26T03:34:36+00:00,1028992839,france/elite,Gravelines-Dunkerque,EB Pau-Lacq-Orthez,2026-12-27T15:00:00+00:00,moneyline,,1.97,1.8,,39.8
+2026-12-26T03:34:36+00:00,1028992839,france/elite,Gravelines-Dunkerque,EB Pau-Lacq-Orthez,2026-12-27T15:00:00+00:00,spread,1.5,1.84,1.93,,39.8
+2026-12-26T03:34:36+00:00,1028992839,france/elite,Gravelines-Dunkerque,EB Pau-Lacq-Orthez,2026-12-27T15:00:00+00:00,total,168.5,1.83,1.87,,39.8
+2026-12-26T03:34:36+00:00,1028992851,france/elite,Boulazac,Nanterre,2026-12-27T15:00:00+00:00,moneyline,,3.35,1.3,,34.7
+2026-12-26T03:34:36+00:00,1028992851,france/elite,Boulazac,Nanterre,2026-12-27T15:00:00+00:00,spread,7.5,1.85,1.92,,34.7
+2026-12-26T03:34:36+00:00,1028992851,france/elite,Boulazac,Nanterre,2026-12-27T15:00:00+00:00,total,167.5,1.85,1.85,,34.7
+2026-12-26T03:34:36+00:00,1029153111,greece/gbl,Maroussi,Kolossos Rhodes,2026-12-27T15:00:00+00:00,moneyline,,1.56,2.35,1642486099,100.0
+2026-12-26T03:34:36+00:00,1029153111,greece/gbl,Maroussi,Kolossos Rhodes,2026-12-27T15:00:00+00:00,spread,-3.5,1.86,1.82,1642486099,100.0
+2026-12-26T03:34:36+00:00,1029153111,greece/gbl,Maroussi,Kolossos Rhodes,2026-12-27T15:00:00+00:00,total,161.5,1.83,1.87,1642486099,100.0
+2026-12-26T03:34:36+00:00,1029153108,greece/gbl,AS Karditsas,Doxa Lefkadas,2026-12-27T15:00:00+00:00,total,154.5,1.84,1.86,1642480804,100.0
