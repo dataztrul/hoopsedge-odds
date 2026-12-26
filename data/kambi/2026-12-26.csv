@@ -378,3 +378,62 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T14:32:27+00:00,1028750544,spain/liga_acb,FC Barcelona,Real Madrid Baloncesto,2026-12-27T20:00:00+00:00,moneyline,,2.45,1.52,1642480864,100.0
 2026-12-26T14:32:27+00:00,1028750544,spain/liga_acb,FC Barcelona,Real Madrid Baloncesto,2026-12-27T20:00:00+00:00,spread,3.5,1.96,1.8,1642480864,100.0
 2026-12-26T14:32:27+00:00,1028750544,spain/liga_acb,FC Barcelona,Real Madrid Baloncesto,2026-12-27T20:00:00+00:00,total,187.5,1.85,1.85,1642480864,100.0
+2026-12-26T19:51:06+00:00,1028927775,aba_league,Basketclubs Vienna,KD Ilirija,2026-12-27T15:00:00+00:00,moneyline,,1.45,2.55,,42.9
+2026-12-26T19:51:06+00:00,1028927775,aba_league,Basketclubs Vienna,KD Ilirija,2026-12-27T15:00:00+00:00,spread,-4.5,1.88,1.83,,42.9
+2026-12-26T19:51:06+00:00,1028927775,aba_league,Basketclubs Vienna,KD Ilirija,2026-12-27T15:00:00+00:00,total,161.5,1.82,1.89,,42.9
+2026-12-26T19:51:06+00:00,1028927718,aba_league,KK Cedevita Olimpija,Široki WWin,2026-12-27T18:00:00+00:00,moneyline,,1.37,2.85,1642480851,100.0
+2026-12-26T19:51:06+00:00,1028927718,aba_league,KK Cedevita Olimpija,Široki WWin,2026-12-27T18:00:00+00:00,spread,-5.5,1.84,1.87,1642480851,100.0
+2026-12-26T19:51:06+00:00,1028927718,aba_league,KK Cedevita Olimpija,Široki WWin,2026-12-27T18:00:00+00:00,total,158.5,1.82,1.88,1642480851,100.0
+2026-12-26T19:51:06+00:00,1028130331,bnxt_league,Landstede Hammers,Leuven Bears,2026-12-27T13:00:00+00:00,moneyline,,1.5,2.4,1642472475,100.0
+2026-12-26T19:51:06+00:00,1028130331,bnxt_league,Landstede Hammers,Leuven Bears,2026-12-27T13:00:00+00:00,spread,-3.5,1.8,1.88,1642472475,100.0
+2026-12-26T19:51:06+00:00,1028475109,france/elite_2,Denain,St Chamond,2026-12-27T16:00:00+00:00,moneyline,,1.32,2.95,,63.3
+2026-12-26T19:51:06+00:00,1028475109,france/elite_2,Denain,St Chamond,2026-12-27T16:00:00+00:00,spread,-5.5,1.75,1.9,,63.3
+2026-12-26T19:51:06+00:00,1030355920,germany/bbl,Bamberg Baskets,Würzburg Baskets,2026-12-27T17:00:00+00:00,moneyline,,1.45,2.55,1642486122,89.3
+2026-12-26T19:51:06+00:00,1030355920,germany/bbl,Bamberg Baskets,Würzburg Baskets,2026-12-27T17:00:00+00:00,spread,-4.5,1.84,1.86,1642486122,89.3
+2026-12-26T19:51:06+00:00,1030355920,germany/bbl,Bamberg Baskets,Würzburg Baskets,2026-12-27T17:00:00+00:00,total,168.5,1.89,1.81,1642486122,89.3
+2026-12-26T19:51:06+00:00,1030355841,germany/pro_a,Giessen 46ers,Eisbären Bremerhaven,2026-12-27T14:00:00+00:00,moneyline,,1.15,4.7,1642472487,100.0
+2026-12-26T19:51:06+00:00,1030355841,germany/pro_a,Giessen 46ers,Eisbären Bremerhaven,2026-12-27T14:00:00+00:00,spread,-9.5,1.7,2.02,1642472487,100.0
+2026-12-26T19:51:06+00:00,1030355841,germany/pro_a,Giessen 46ers,Eisbären Bremerhaven,2026-12-27T14:00:00+00:00,total,158.5,1.79,1.92,1642472487,100.0
+2026-12-26T19:51:06+00:00,1030252187,germany/pro_a,Nuremberg Falcons BC,MLP Academics Heidelberg,2026-12-27T14:30:00+00:00,moneyline,,3.4,1.27,1642486092,100.0
+2026-12-26T19:51:06+00:00,1030252187,germany/pro_a,Nuremberg Falcons BC,MLP Academics Heidelberg,2026-12-27T14:30:00+00:00,spread,7.5,1.86,1.84,1642486092,100.0
+2026-12-26T19:51:06+00:00,1030252187,germany/pro_a,Nuremberg Falcons BC,MLP Academics Heidelberg,2026-12-27T14:30:00+00:00,total,154.5,1.85,1.85,1642486092,100.0
+2026-12-26T19:51:06+00:00,1030253000,germany/pro_a,Baskets Koblenz,Walter Tigers Tübingen,2026-12-27T16:00:00+00:00,moneyline,,2.35,1.52,1642480209,100.0
+2026-12-26T19:51:06+00:00,1030253000,germany/pro_a,Baskets Koblenz,Walter Tigers Tübingen,2026-12-27T16:00:00+00:00,spread,3.5,1.86,1.84,1642480209,100.0
+2026-12-26T19:51:06+00:00,1030253000,germany/pro_a,Baskets Koblenz,Walter Tigers Tübingen,2026-12-27T16:00:00+00:00,total,162.5,1.8,1.9,1642480209,100.0
+2026-12-26T19:51:06+00:00,1030238155,germany/pro_a,RheinStars Köln,PS Karlsruhe Lions,2026-12-27T16:00:00+00:00,moneyline,,2.15,1.62,1642480823,98.4
+2026-12-26T19:51:06+00:00,1030238155,germany/pro_a,RheinStars Köln,PS Karlsruhe Lions,2026-12-27T16:00:00+00:00,spread,2.5,1.86,1.84,1642480823,98.4
+2026-12-26T19:51:06+00:00,1030238155,germany/pro_a,RheinStars Köln,PS Karlsruhe Lions,2026-12-27T16:00:00+00:00,total,161.5,1.92,1.78,1642480823,98.4
+2026-12-26T19:51:06+00:00,1030252999,germany/pro_a,SBB Baskets Wolmirstedt,Crailsheim Merlins,2026-12-27T17:00:00+00:00,moneyline,,2.38,1.52,1642480845,100.0
+2026-12-26T19:51:06+00:00,1030252999,germany/pro_a,SBB Baskets Wolmirstedt,Crailsheim Merlins,2026-12-27T17:00:00+00:00,spread,2.5,2.0,1.72,1642480845,100.0
+2026-12-26T19:51:06+00:00,1030252999,germany/pro_a,SBB Baskets Wolmirstedt,Crailsheim Merlins,2026-12-27T17:00:00+00:00,total,151.5,1.86,1.84,1642480845,100.0
+2026-12-26T19:51:06+00:00,1029153108,greece/gbl,AS Karditsas,Doxa Lefkadas,2026-12-27T15:00:00+00:00,moneyline,,1.36,3.05,1642480804,100.0
+2026-12-26T19:51:06+00:00,1029153108,greece/gbl,AS Karditsas,Doxa Lefkadas,2026-12-27T15:00:00+00:00,spread,-6.5,1.89,1.79,1642480804,100.0
+2026-12-26T19:51:06+00:00,1029153108,greece/gbl,AS Karditsas,Doxa Lefkadas,2026-12-27T15:00:00+00:00,total,154.5,1.88,1.83,1642480804,100.0
+2026-12-26T19:51:06+00:00,1029082751,israel/super_league,Hapoel Eilat B.C,Hapoel Haemek,2026-12-27T16:30:00+00:00,moneyline,,1.74,1.97,1642480835,100.0
+2026-12-26T19:51:06+00:00,1029082751,israel/super_league,Hapoel Eilat B.C,Hapoel Haemek,2026-12-27T16:30:00+00:00,spread,-1.5,1.87,1.83,1642480835,100.0
+2026-12-26T19:51:06+00:00,1029082751,israel/super_league,Hapoel Eilat B.C,Hapoel Haemek,2026-12-27T16:30:00+00:00,total,156.5,1.83,1.87,1642480835,100.0
+2026-12-26T19:51:06+00:00,1028727078,lithuania/lkl,BC Nevėžis,BC Neptūnas,2026-12-27T17:10:00+00:00,moneyline,,2.95,1.34,1642480223,100.0
+2026-12-26T19:51:06+00:00,1028727078,lithuania/lkl,BC Nevėžis,BC Neptūnas,2026-12-27T17:10:00+00:00,spread,5.5,1.94,1.77,1642480223,100.0
+2026-12-26T19:51:06+00:00,1028304599,poland/plk,Polski Cukier Start Lublin,Górnik Zamek Książ Wałbrzych,2026-12-27T16:30:00+00:00,moneyline,,1.66,2.08,1642495703,79.3
+2026-12-26T19:51:06+00:00,1028304599,poland/plk,Polski Cukier Start Lublin,Górnik Zamek Książ Wałbrzych,2026-12-27T16:30:00+00:00,spread,-1.5,1.77,1.93,1642495703,79.3
+2026-12-26T19:51:06+00:00,1028304599,poland/plk,Polski Cukier Start Lublin,Górnik Zamek Książ Wałbrzych,2026-12-27T16:30:00+00:00,total,167.5,1.83,1.87,1642495703,79.3
+2026-12-26T19:51:06+00:00,1028304604,poland/plk,Enea Abramczyk Astoria Bydgoszcz,Dziki Warszawa,2026-12-27T19:00:00+00:00,moneyline,,2.8,1.38,1642480859,96.4
+2026-12-26T19:51:06+00:00,1028304604,poland/plk,Enea Abramczyk Astoria Bydgoszcz,Dziki Warszawa,2026-12-27T19:00:00+00:00,spread,5.5,1.86,1.84,1642480859,96.4
+2026-12-26T19:51:06+00:00,1028304604,poland/plk,Enea Abramczyk Astoria Bydgoszcz,Dziki Warszawa,2026-12-27T19:00:00+00:00,total,171.5,1.81,1.89,1642480859,96.4
+2026-12-26T19:51:06+00:00,1030205791,slovakia/extraliga,Lucenec,BK Levickí Patrioti,2026-12-27T17:00:00+00:00,moneyline,,3.0,1.34,1642480839,94.1
+2026-12-26T19:51:06+00:00,1030205791,slovakia/extraliga,Lucenec,BK Levickí Patrioti,2026-12-27T17:00:00+00:00,spread,6.5,1.83,1.87,1642480839,94.1
+2026-12-26T19:51:06+00:00,1030205791,slovakia/extraliga,Lucenec,BK Levickí Patrioti,2026-12-27T17:00:00+00:00,total,171.5,1.9,1.8,1642480839,94.1
+2026-12-26T19:51:06+00:00,1030205790,slovakia/extraliga,Spisski Rytieri,MBK Handlová,2026-12-27T17:00:00+00:00,moneyline,,1.95,1.76,1642480840,70.6
+2026-12-26T19:51:06+00:00,1030205790,slovakia/extraliga,Spisski Rytieri,MBK Handlová,2026-12-27T17:00:00+00:00,spread,1.5,1.81,1.89,1642480840,70.6
+2026-12-26T19:51:06+00:00,1030205790,slovakia/extraliga,Spisski Rytieri,MBK Handlová,2026-12-27T17:00:00+00:00,total,163.5,1.67,2.07,1642480840,70.6
+2026-12-26T19:51:06+00:00,1030355833,spain/liga_acb,Saski Baskonia,Rio Breogán,2026-12-27T11:00:00+00:00,moneyline,,1.24,3.9,1642472454,86.4
+2026-12-26T19:51:06+00:00,1030355833,spain/liga_acb,Saski Baskonia,Rio Breogán,2026-12-27T11:00:00+00:00,spread,-9.5,1.88,1.88,1642472454,86.4
+2026-12-26T19:51:06+00:00,1030355833,spain/liga_acb,Saski Baskonia,Rio Breogán,2026-12-27T11:00:00+00:00,total,196.5,1.86,1.84,1642472454,86.4
+2026-12-26T19:51:06+00:00,1029396608,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Final Gençlik,2026-12-27T12:00:00+00:00,moneyline,,1.71,2.0,1642465749,83.3
+2026-12-26T19:51:06+00:00,1029396608,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Final Gençlik,2026-12-27T12:00:00+00:00,spread,-0.5,1.71,2.0,1642465749,83.3
+2026-12-26T19:51:06+00:00,1029396596,turkey/tbl,Darüşşafaka,Kahramanmaras Istiklal,2026-12-27T15:00:00+00:00,moneyline,,3.1,1.32,1642480192,100.0
+2026-12-26T19:51:06+00:00,1029396596,turkey/tbl,Darüşşafaka,Kahramanmaras Istiklal,2026-12-27T15:00:00+00:00,spread,6.5,1.87,1.83,1642480192,100.0
+2026-12-26T19:51:06+00:00,1029396596,turkey/tbl,Darüşşafaka,Kahramanmaras Istiklal,2026-12-27T15:00:00+00:00,total,165.5,1.91,1.8,1642480192,100.0
+2026-12-26T19:51:06+00:00,1030355910,united_kingdom/super_league_basketball,Surrey 89ers,London Lions,2026-12-27T16:00:00+00:00,moneyline,,2.7,1.4,,43.7
+2026-12-26T19:51:06+00:00,1030355910,united_kingdom/super_league_basketball,Surrey 89ers,London Lions,2026-12-27T16:00:00+00:00,spread,5.5,1.82,1.88,,43.7
+2026-12-26T19:51:06+00:00,1030355910,united_kingdom/super_league_basketball,Surrey 89ers,London Lions,2026-12-27T16:00:00+00:00,total,159.5,1.87,1.83,,43.7
