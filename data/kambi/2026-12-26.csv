@@ -313,3 +313,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T13:44:51+00:00,1028646333,germany/bbl,Phoenix Hagen,FC Bayern München,2026-12-26T14:00:00+00:00,total,171.5,1.77,1.94,1642429311,94.4
 2026-12-26T13:44:51+00:00,1028646331,germany/bbl,Rostock Seawolves,Basketball Löwen Braunschweig,2026-12-26T14:00:00+00:00,spread,-16.5,1.9,1.8,1642435103,100.0
 2026-12-26T13:44:51+00:00,1028646331,germany/bbl,Rostock Seawolves,Basketball Löwen Braunschweig,2026-12-26T14:00:00+00:00,total,174.5,1.86,1.84,1642435103,100.0
+2026-12-26T13:50:05+00:00,1028646333,germany/bbl,Phoenix Hagen,FC Bayern München,2026-12-26T14:00:00+00:00,moneyline,,9.0,1.04,1642429311,94.4
+2026-12-26T13:50:05+00:00,1028646333,germany/bbl,Phoenix Hagen,FC Bayern München,2026-12-26T14:00:00+00:00,spread,17.5,1.91,1.8,1642429311,94.4
+2026-12-26T13:50:05+00:00,1028646333,germany/bbl,Phoenix Hagen,FC Bayern München,2026-12-26T14:00:00+00:00,total,171.5,1.78,1.93,1642429311,94.4
