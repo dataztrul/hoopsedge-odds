@@ -191,3 +191,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T07:11:11+00:00,1027960374,sweden/basketligan,Jämtland Basket,Södertälje Kings,2026-12-27T19:04:00+00:00,moneyline,,1.36,2.9,1642486141,91.7
 2026-12-26T07:11:11+00:00,1027960374,sweden/basketligan,Jämtland Basket,Södertälje Kings,2026-12-27T19:04:00+00:00,spread,-5.5,1.8,1.91,1642486141,91.7
 2026-12-26T07:11:11+00:00,1027960374,sweden/basketligan,Jämtland Basket,Södertälje Kings,2026-12-27T19:04:00+00:00,total,167.5,1.82,1.88,1642486141,91.7
+2026-12-26T07:21:25+00:00,1027960374,sweden/basketligan,Jämtland Basket,Södertälje Kings,2026-12-27T19:04:00+00:00,spread,-6.5,1.91,1.79,1642486141,91.7
+2026-12-26T07:21:25+00:00,1027960374,sweden/basketligan,Jämtland Basket,Södertälje Kings,2026-12-27T19:04:00+00:00,total,167.5,1.72,2.0,1642486141,91.7
+2026-12-26T07:21:25+00:00,1028660283,turkey/super_league,Besiktas,Manisa Buyuksehir Belediye,2026-12-26T15:00:00+00:00,moneyline,,1.24,3.65,,56.2
+2026-12-26T07:21:25+00:00,1028660283,turkey/super_league,Besiktas,Manisa Buyuksehir Belediye,2026-12-26T15:00:00+00:00,spread,-10.5,2.12,1.64,,56.2
