@@ -142,3 +142,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T04:57:18+00:00,1028304599,poland/plk,Polski Cukier Start Lublin,Górnik Zamek Książ Wałbrzych,2026-12-27T16:30:00+00:00,total,167.5,1.85,1.85,1642495703,79.3
 2026-12-26T04:57:18+00:00,1028660290,turkey/super_league,Cayirova Belediyesi,Anadolu Efes,2026-12-26T17:30:00+00:00,moneyline,,2.65,1.42,1642449862,100.0
 2026-12-26T04:57:18+00:00,1028660290,turkey/super_league,Cayirova Belediyesi,Anadolu Efes,2026-12-26T17:30:00+00:00,spread,5.5,1.8,1.9,1642449862,100.0
+2026-12-26T05:07:42+00:00,1027960376,sweden/basketligan,Norrköping Dolphins,Köping Stars,2026-12-27T17:00:00+00:00,moneyline,,1.02,9.5,1642480841,100.0
+2026-12-26T05:07:42+00:00,1027960376,sweden/basketligan,Norrköping Dolphins,Köping Stars,2026-12-27T17:00:00+00:00,spread,-18.5,1.9,1.8,1642480841,100.0
+2026-12-26T05:07:42+00:00,1027960376,sweden/basketligan,Norrköping Dolphins,Köping Stars,2026-12-27T17:00:00+00:00,total,177.5,1.87,1.83,1642480841,100.0
