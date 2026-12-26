@@ -227,3 +227,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T09:16:15+00:00,1028304609,poland/plk,Energa Icon Sea Czarni Słupsk,Trefl Sopot,2026-12-26T14:00:00+00:00,spread,1.5,2.23,1.58,1642429310,81.6
 2026-12-26T09:21:28+00:00,1028660275,turkey/super_league,Yukatel Merkezefendi Belediyesi Denizli Basket,Fenerbahce SK,2026-12-26T10:00:00+00:00,moneyline,,5.6,1.1,1642401415,100.0
 2026-12-26T09:21:28+00:00,1028660275,turkey/super_league,Yukatel Merkezefendi Belediyesi Denizli Basket,Fenerbahce SK,2026-12-26T10:00:00+00:00,spread,13.5,1.8,1.9,1642401415,100.0
+2026-12-26T09:31:55+00:00,1028992833,france/elite,Strasbourg,Nancy SLUC,2026-12-26T16:30:00+00:00,moneyline,,1.5,2.48,1642449843,100.0
+2026-12-26T09:31:55+00:00,1028992833,france/elite,Strasbourg,Nancy SLUC,2026-12-26T16:30:00+00:00,spread,-1.5,1.6,2.28,1642449843,100.0
