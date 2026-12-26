@@ -283,3 +283,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T12:36:15+00:00,1028660291,turkey/super_league,Bordo BK,Esenler Erokspor,2026-12-27T15:00:00+00:00,moneyline,,1.77,1.93,1642480801,100.0
 2026-12-26T12:36:15+00:00,1028660291,turkey/super_league,Bordo BK,Esenler Erokspor,2026-12-27T15:00:00+00:00,spread,-1.5,1.9,1.8,1642480801,100.0
 2026-12-26T12:36:15+00:00,1028660291,turkey/super_league,Bordo BK,Esenler Erokspor,2026-12-27T15:00:00+00:00,total,168.5,1.87,1.83,1642480801,100.0
+2026-12-26T12:41:29+00:00,1028130333,bnxt_league,Okapi Aalstar,Antwerp Giants,2026-12-26T19:30:00+00:00,moneyline,,3.0,1.33,1642460914,95.8
+2026-12-26T12:41:29+00:00,1028130333,bnxt_league,Okapi Aalstar,Antwerp Giants,2026-12-26T19:30:00+00:00,spread,6.5,1.84,1.84,1642460914,95.8
+2026-12-26T12:41:29+00:00,1028660291,turkey/super_league,Bordo BK,Esenler Erokspor,2026-12-27T15:00:00+00:00,moneyline,,1.64,2.12,1642480801,100.0
+2026-12-26T12:41:29+00:00,1028660291,turkey/super_league,Bordo BK,Esenler Erokspor,2026-12-27T15:00:00+00:00,spread,-1.5,1.75,1.96,1642480801,100.0
+2026-12-26T12:41:29+00:00,1028660291,turkey/super_league,Bordo BK,Esenler Erokspor,2026-12-27T15:00:00+00:00,total,168.5,1.76,1.95,1642480801,100.0
+2026-12-26T12:41:29+00:00,1029396598,turkey/tbl,Gaziantep Basketbol,Balikesir Buyuksehir Belediyespor,2026-12-26T13:00:00+00:00,moneyline,,1.07,7.0,1642416690,89.3
+2026-12-26T12:41:29+00:00,1029396598,turkey/tbl,Gaziantep Basketbol,Balikesir Buyuksehir Belediyespor,2026-12-26T13:00:00+00:00,spread,-14.5,1.85,1.85,1642416690,89.3
