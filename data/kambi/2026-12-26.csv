@@ -100,3 +100,12 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T03:55:39+00:00,1028646364,germany/bbl,Science City Jena,EWE Baskets Oldenburg,2026-12-27T15:30:00+00:00,spread,1.5,1.89,1.81,,47.6
 2026-12-26T03:55:39+00:00,1028646364,germany/bbl,Science City Jena,EWE Baskets Oldenburg,2026-12-27T15:30:00+00:00,total,159.5,1.85,1.85,,47.6
 2026-12-26T03:55:39+00:00,1028803930,united_kingdom/super_league_basketball,Bristol Flyers,Sheffield Sharks,2026-12-27T15:00:00+00:00,total,157.5,2.08,1.67,1642480189,100.0
+2026-12-26T04:06:04+00:00,1028992849,france/elite,Bourg-en-Bresse,Limoges CSP,2026-12-27T15:30:00+00:00,moneyline,,1.28,3.5,,41.5
+2026-12-26T04:06:04+00:00,1028992849,france/elite,Bourg-en-Bresse,Limoges CSP,2026-12-27T15:30:00+00:00,spread,-7.5,1.85,1.91,,41.5
+2026-12-26T04:06:04+00:00,1028992849,france/elite,Bourg-en-Bresse,Limoges CSP,2026-12-27T15:30:00+00:00,total,172.5,1.86,1.84,,41.5
+2026-12-26T04:06:04+00:00,1029153118,greece/gbl,PAOK Thessaloniki BC,Panathinaikos,2026-12-27T15:30:00+00:00,moneyline,,2.2,1.64,1642486105,100.0
+2026-12-26T04:06:04+00:00,1029153118,greece/gbl,PAOK Thessaloniki BC,Panathinaikos,2026-12-27T15:30:00+00:00,spread,2.5,1.84,1.84,1642486105,100.0
+2026-12-26T04:06:04+00:00,1029153118,greece/gbl,PAOK Thessaloniki BC,Panathinaikos,2026-12-27T15:30:00+00:00,total,160.5,1.88,1.82,1642486105,100.0
+2026-12-26T04:06:04+00:00,1028803929,united_kingdom/super_league_basketball,Leicester Riders,Newcastle Eagles,2026-12-27T16:00:00+00:00,moneyline,,2.32,1.54,1642486109,100.0
+2026-12-26T04:06:04+00:00,1028803929,united_kingdom/super_league_basketball,Leicester Riders,Newcastle Eagles,2026-12-27T16:00:00+00:00,spread,3.5,1.84,1.86,1642486109,100.0
+2026-12-26T04:06:04+00:00,1028803929,united_kingdom/super_league_basketball,Leicester Riders,Newcastle Eagles,2026-12-27T16:00:00+00:00,total,163.5,1.88,1.82,1642486109,100.0
