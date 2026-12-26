@@ -26,3 +26,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-26T01:47:30+00:00,1029153096,greece/gbl,Olympiacos BC,AO Mykonos BC,2026-12-27T11:00:00+00:00,spread,-21.5,1.83,1.85,1642466429,95.0
 2026-12-26T01:47:30+00:00,1029153096,greece/gbl,Olympiacos BC,AO Mykonos BC,2026-12-27T11:00:00+00:00,total,158.5,1.83,1.87,1642466429,95.0
 2026-12-26T01:47:30+00:00,1028697539,spain/leb_oro,CB Zamora,Rio Ourense Termal,2026-12-27T11:30:00+00:00,total,163.5,1.66,2.0,1642465745,78.0
+2026-12-26T02:02:52+00:00,1028750493,spain/liga_acb,Joventut Badalona,BAXI Manresa,2026-12-27T11:00:00+00:00,moneyline,,1.3,3.35,,45.0
+2026-12-26T02:02:52+00:00,1028750493,spain/liga_acb,Joventut Badalona,BAXI Manresa,2026-12-27T11:00:00+00:00,spread,-7.5,1.88,1.88,,45.0
+2026-12-26T02:02:52+00:00,1028750493,spain/liga_acb,Joventut Badalona,BAXI Manresa,2026-12-27T11:00:00+00:00,total,182.5,1.85,1.85,,45.0
+2026-12-26T02:02:52+00:00,1028750497,spain/liga_acb,La Laguna Tenerife,Bilbao Basket,2026-12-27T12:00:00+00:00,moneyline,,1.36,3.05,,38.3
+2026-12-26T02:02:52+00:00,1028750497,spain/liga_acb,La Laguna Tenerife,Bilbao Basket,2026-12-27T12:00:00+00:00,spread,-6.5,1.89,1.87,,38.3
+2026-12-26T02:02:52+00:00,1028750497,spain/liga_acb,La Laguna Tenerife,Bilbao Basket,2026-12-27T12:00:00+00:00,total,178.5,1.83,1.87,,38.3
