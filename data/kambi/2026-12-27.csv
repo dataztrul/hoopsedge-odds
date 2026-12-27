@@ -118,3 +118,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-27T06:15:52+00:00,1028300965,denmark/basketligaen,Team Fog Næstved,Vaerlose,2026-12-28T18:00:00+00:00,total,170.5,1.9,1.8,1642504501,95.5
 2026-12-27T06:26:06+00:00,1028300965,denmark/basketligaen,Team Fog Næstved,Vaerlose,2026-12-28T18:00:00+00:00,spread,-30.5,1.85,1.85,1642504501,95.5
 2026-12-27T06:26:06+00:00,1028300965,denmark/basketligaen,Team Fog Næstved,Vaerlose,2026-12-28T18:00:00+00:00,total,169.5,1.78,1.92,1642504501,95.5
+2026-12-27T06:47:24+00:00,1029005717,brazil/nbb,Cruzeiro Basquete,Botafogo,2026-12-27T14:00:00+00:00,moneyline,,1.42,2.65,,40.2
+2026-12-27T06:47:24+00:00,1029005717,brazil/nbb,Cruzeiro Basquete,Botafogo,2026-12-27T14:00:00+00:00,spread,-6.5,2.08,1.66,,40.2
