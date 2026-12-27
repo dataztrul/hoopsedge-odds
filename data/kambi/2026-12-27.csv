@@ -88,3 +88,13 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-27T04:43:06+00:00,1028312551,finland/korisliiga,Salon Vilpas,KTP-Basket,2026-12-28T16:30:00+00:00,moneyline,,1.4,2.85,1642495749,100.0
 2026-12-27T04:43:06+00:00,1028312551,finland/korisliiga,Salon Vilpas,KTP-Basket,2026-12-28T16:30:00+00:00,spread,-5.5,1.89,1.87,1642495749,100.0
 2026-12-27T04:43:06+00:00,1028312551,finland/korisliiga,Salon Vilpas,KTP-Basket,2026-12-28T16:30:00+00:00,total,173.5,1.86,1.84,1642495749,100.0
+2026-12-27T04:53:21+00:00,1029005713,brazil/nbb,São José Basketball,Brasília Basquete,2026-12-27T14:00:00+00:00,moneyline,,2.0,1.72,,43.5
+2026-12-27T04:53:21+00:00,1029005713,brazil/nbb,São José Basketball,Brasília Basquete,2026-12-27T14:00:00+00:00,spread,2.5,1.74,1.97,,43.5
+2026-12-27T04:53:21+00:00,1028312553,finland/korisliiga,Kipina,Tampereen Pyrintö,2026-12-28T16:30:00+00:00,moneyline,,1.46,2.65,1642504486,100.0
+2026-12-27T04:53:21+00:00,1028312553,finland/korisliiga,Kipina,Tampereen Pyrintö,2026-12-28T16:30:00+00:00,spread,-4.5,1.85,1.91,1642504486,100.0
+2026-12-27T04:53:21+00:00,1028312553,finland/korisliiga,Kipina,Tampereen Pyrintö,2026-12-28T16:30:00+00:00,total,170.5,1.82,1.88,1642504486,100.0
+2026-12-27T04:53:21+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,moneyline,,1.13,5.5,1642494674,100.0
+2026-12-27T04:53:21+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,spread,-11.5,1.86,1.9,1642494674,100.0
+2026-12-27T04:53:21+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,total,164.5,1.87,1.83,1642494674,100.0
+2026-12-27T04:53:21+00:00,1028697560,spain/leb_oro,Movistar Estudiantes,Baloncesto Fuenlabrada,2026-12-27T11:00:00+00:00,moneyline,,1.15,4.4,1642466430,100.0
+2026-12-27T04:53:21+00:00,1028697560,spain/leb_oro,Movistar Estudiantes,Baloncesto Fuenlabrada,2026-12-27T11:00:00+00:00,spread,-10.5,1.84,1.8,1642466430,100.0
