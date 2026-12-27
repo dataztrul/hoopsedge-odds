@@ -243,3 +243,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-27T10:57:17+00:00,1030364929,italy/lega_a,BC Roma,Pallacanestro Cantù,2026-12-27T11:02:00+00:00,total,176.5,1.82,1.88,1642472457,100.0
 2026-12-27T10:57:17+00:00,1028635250,italy/lega_a,APU Old Wild West Udine,GeVi Napoli,2026-12-27T11:02:00+00:00,moneyline,,1.91,1.85,1642466432,100.0
 2026-12-27T10:57:17+00:00,1028635250,italy/lega_a,APU Old Wild West Udine,GeVi Napoli,2026-12-27T11:02:00+00:00,spread,0.5,1.91,1.85,1642466432,100.0
+2026-12-27T11:02:32+00:00,1029316009,euroleague,Saski Baskonia,Valencia Basket Club,2026-12-29T19:30:00+00:00,moneyline,,2.88,1.41,,40.7
+2026-12-27T11:02:32+00:00,1029316009,euroleague,Saski Baskonia,Valencia Basket Club,2026-12-29T19:30:00+00:00,spread,5.5,1.93,1.87,,40.7
+2026-12-27T11:02:32+00:00,1029316009,euroleague,Saski Baskonia,Valencia Basket Club,2026-12-29T19:30:00+00:00,total,183.5,1.88,1.92,,40.7
+2026-12-27T11:02:32+00:00,1027960376,sweden/basketligan,Norrköping Dolphins,Köping Stars,2026-12-27T17:00:00+00:00,spread,-19.5,1.81,1.9,1642480841,100.0
+2026-12-27T11:02:32+00:00,1027960376,sweden/basketligan,Norrköping Dolphins,Köping Stars,2026-12-27T17:00:00+00:00,total,177.5,1.64,2.1,1642480841,100.0
+2026-12-27T11:02:32+00:00,1028927726,aba_league,Krka Novo Mesto,Cibona Zagreb,2026-12-27T12:00:00+00:00,total,165.5,1.88,1.82,1642466438,100.0
+2026-12-27T11:02:32+00:00,1029153118,greece/gbl,PAOK Thessaloniki BC,Panathinaikos,2026-12-27T15:30:00+00:00,moneyline,,2.43,1.53,1642486105,100.0
+2026-12-27T11:02:32+00:00,1029153118,greece/gbl,PAOK Thessaloniki BC,Panathinaikos,2026-12-27T15:30:00+00:00,spread,3.5,1.87,1.82,1642486105,100.0
