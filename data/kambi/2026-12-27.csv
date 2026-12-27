@@ -322,3 +322,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-27T13:36:39+00:00,1030252187,germany/pro_a,Nuremberg Falcons BC,MLP Academics Heidelberg,2026-12-27T14:30:00+00:00,total,154.5,1.95,1.76,1642486092,100.0
 2026-12-27T13:36:39+00:00,1030238155,germany/pro_a,RheinStars Köln,PS Karlsruhe Lions,2026-12-27T16:00:00+00:00,moneyline,,1.65,2.1,1642480823,98.4
 2026-12-27T13:36:39+00:00,1030238155,germany/pro_a,RheinStars Köln,PS Karlsruhe Lions,2026-12-27T16:00:00+00:00,spread,-0.5,1.65,2.1,1642480823,98.4
+2026-12-27T13:41:55+00:00,1030072360,slovakia/extraliga,BC Prievidza,MBK Rieker Komárno,2026-12-27T14:00:00+00:00,spread,-18.5,1.82,1.88,1642466451,100.0
+2026-12-27T13:41:55+00:00,1030072360,slovakia/extraliga,BC Prievidza,MBK Rieker Komárno,2026-12-27T14:00:00+00:00,total,166.5,1.83,1.87,1642466451,100.0
+2026-12-27T13:41:55+00:00,1028660291,turkey/super_league,Bordo BK,Esenler Erokspor,2026-12-27T15:00:00+00:00,total,168.5,1.67,2.08,1642480801,100.0
