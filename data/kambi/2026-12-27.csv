@@ -98,3 +98,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-27T04:53:21+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,total,164.5,1.87,1.83,1642494674,100.0
 2026-12-27T04:53:21+00:00,1028697560,spain/leb_oro,Movistar Estudiantes,Baloncesto Fuenlabrada,2026-12-27T11:00:00+00:00,moneyline,,1.15,4.4,1642466430,100.0
 2026-12-27T04:53:21+00:00,1028697560,spain/leb_oro,Movistar Estudiantes,Baloncesto Fuenlabrada,2026-12-27T11:00:00+00:00,spread,-10.5,1.84,1.8,1642466430,100.0
+2026-12-27T05:03:35+00:00,1029153099,greece/gbl,Peristeri,Aris,2026-12-27T11:00:00+00:00,moneyline,,2.55,1.49,1642465738,100.0
+2026-12-27T05:03:35+00:00,1029153099,greece/gbl,Peristeri,Aris,2026-12-27T11:00:00+00:00,spread,4.5,1.82,1.86,1642465738,100.0
