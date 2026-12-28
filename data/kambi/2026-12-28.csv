@@ -145,3 +145,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-28T14:08:52+00:00,1028562654,euroleague,Paris Basket,KK Crvena Zvezda Belgrade,2026-12-30T19:45:00+00:00,moneyline,,1.72,2.12,,0.0
 2026-12-28T14:08:52+00:00,1028562654,euroleague,Paris Basket,KK Crvena Zvezda Belgrade,2026-12-30T19:45:00+00:00,spread,-2.5,1.97,1.84,,0.0
 2026-12-28T14:08:52+00:00,1028562654,euroleague,Paris Basket,KK Crvena Zvezda Belgrade,2026-12-30T19:45:00+00:00,total,179.5,1.92,1.88,,0.0
+2026-12-28T14:14:04+00:00,1028562654,euroleague,Paris Basket,KK Crvena Zvezda Belgrade,2026-12-30T19:45:00+00:00,spread,-2.5,1.96,1.84,,0.0
+2026-12-28T14:14:04+00:00,1028562654,euroleague,Paris Basket,KK Crvena Zvezda Belgrade,2026-12-30T19:45:00+00:00,total,179.5,1.93,1.87,,0.0
+2026-12-28T14:14:04+00:00,1028312553,finland/korisliiga,Kipina,Tampereen Pyrintö,2026-12-28T16:30:00+00:00,moneyline,,1.55,2.38,1642504486,100.0
+2026-12-28T14:14:04+00:00,1028312553,finland/korisliiga,Kipina,Tampereen Pyrintö,2026-12-28T16:30:00+00:00,spread,-3.5,1.87,1.89,1642504486,100.0
+2026-12-28T14:14:04+00:00,1028312553,finland/korisliiga,Kipina,Tampereen Pyrintö,2026-12-28T16:30:00+00:00,total,171.5,1.9,1.81,1642504486,100.0
+2026-12-28T14:14:04+00:00,1030238154,turkey/super_league,Bursaspor,Aliaga Petkim Spor,2026-12-28T16:00:00+00:00,moneyline,,1.98,1.73,1642494666,100.0
+2026-12-28T14:14:04+00:00,1030238154,turkey/super_league,Bursaspor,Aliaga Petkim Spor,2026-12-28T16:00:00+00:00,spread,1.5,1.85,1.85,1642494666,100.0
+2026-12-28T14:14:04+00:00,1030238154,turkey/super_league,Bursaspor,Aliaga Petkim Spor,2026-12-28T16:00:00+00:00,total,167.5,1.87,1.83,1642494666,100.0
