@@ -273,3 +273,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-28T17:59:56+00:00,1028300965,denmark/basketligaen,Team Fog Næstved,Vaerlose,2026-12-28T18:04:00+00:00,total,169.5,1.84,1.87,1642504501,95.5
 2026-12-28T17:59:56+00:00,1029082744,israel/super_league,Maccabi Ashdod,Maccabi Rishon Le Zion,2026-12-28T18:05:00+00:00,moneyline,,2.2,1.58,1642504510,97.5
 2026-12-28T17:59:56+00:00,1029082744,israel/super_league,Maccabi Ashdod,Maccabi Rishon Le Zion,2026-12-28T18:05:00+00:00,spread,2.5,1.9,1.81,1642504510,97.5
+2026-12-28T18:05:07+00:00,1029082733,israel/super_league,Ironi Ramat Gan,Hapoel Beer Sheva,2026-12-28T18:15:00+00:00,moneyline,,1.54,2.3,1642509032,100.0
+2026-12-28T18:05:07+00:00,1029082733,israel/super_league,Ironi Ramat Gan,Hapoel Beer Sheva,2026-12-28T18:15:00+00:00,spread,-3.5,1.87,1.83,1642509032,100.0
+2026-12-28T18:05:07+00:00,1029082733,israel/super_league,Ironi Ramat Gan,Hapoel Beer Sheva,2026-12-28T18:15:00+00:00,total,171.5,1.93,1.78,1642509032,100.0
