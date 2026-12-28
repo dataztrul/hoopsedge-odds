@@ -254,3 +254,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-28T17:12:46+00:00,1030051372,france/elite,Elan Chalon,ASVEL Lyon-Villeurbanne,2026-12-28T17:30:00+00:00,spread,-1.5,1.85,1.92,1642505120,100.0
 2026-12-28T17:12:46+00:00,1029659390,israel/liga_leumit,Maccabi Kiryat Motzkin,Ironi Nahariya,2026-12-29T16:45:00+00:00,moneyline,,3.7,1.23,1642514847,100.0
 2026-12-28T17:12:46+00:00,1029659390,israel/liga_leumit,Maccabi Kiryat Motzkin,Ironi Nahariya,2026-12-29T16:45:00+00:00,spread,8.5,1.87,1.83,1642514847,100.0
+2026-12-28T17:17:57+00:00,1030051372,france/elite,Elan Chalon,ASVEL Lyon-Villeurbanne,2026-12-28T17:30:00+00:00,spread,-1.5,1.85,1.91,1642505120,100.0
+2026-12-28T17:17:57+00:00,1030051372,france/elite,Elan Chalon,ASVEL Lyon-Villeurbanne,2026-12-28T17:30:00+00:00,total,179.5,1.88,1.82,1642505120,100.0
