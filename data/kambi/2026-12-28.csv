@@ -241,3 +241,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-28T16:20:26+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,total,163.5,1.83,1.87,1642494674,100.0
 2026-12-28T16:25:52+00:00,1028312545,finland/korisliiga,Kataja Basket,Korihait,2026-12-28T16:30:00+00:00,moneyline,,1.48,2.55,1642504485,100.0
 2026-12-28T16:25:52+00:00,1028312545,finland/korisliiga,Kataja Basket,Korihait,2026-12-28T16:30:00+00:00,spread,-6.5,2.18,1.65,1642504485,100.0
+2026-12-28T16:31:03+00:00,1028405598,eurocup,BAXI Manresa,Balkan Botevgrad,2026-12-29T19:30:00+00:00,moneyline,,1.06,7.5,1642515962,86.8
+2026-12-28T16:31:03+00:00,1028405598,eurocup,BAXI Manresa,Balkan Botevgrad,2026-12-29T19:30:00+00:00,spread,-14.5,1.86,1.9,1642515962,86.8
