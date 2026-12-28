@@ -29,3 +29,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-28T08:18:52+00:00,1028312545,finland/korisliiga,Kataja Basket,Korihait,2026-12-28T16:30:00+00:00,spread,-5.5,1.85,1.92,1642504485,100.0
 2026-12-28T08:18:52+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,moneyline,,1.21,4.1,1642494674,100.0
 2026-12-28T08:18:52+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,spread,-10.5,2.08,1.71,1642494674,100.0
+2026-12-28T09:04:37+00:00,1028405598,eurocup,BAXI Manresa,Balkan Botevgrad,2026-12-29T19:30:00+00:00,moneyline,,1.07,6.75,,42.7
+2026-12-28T09:04:37+00:00,1028405598,eurocup,BAXI Manresa,Balkan Botevgrad,2026-12-29T19:30:00+00:00,spread,-14.5,1.94,1.82,,42.7
+2026-12-28T09:04:37+00:00,1028405598,eurocup,BAXI Manresa,Balkan Botevgrad,2026-12-29T19:30:00+00:00,total,164.5,1.89,1.81,,42.7
+2026-12-28T09:04:37+00:00,1028902617,bulgaria/nbl,Rilski Sportist,Minyor 2015,2026-12-28T15:00:00+00:00,moneyline,,1.1,5.8,1642495730,100.0
+2026-12-28T09:04:37+00:00,1028902617,bulgaria/nbl,Rilski Sportist,Minyor 2015,2026-12-28T15:00:00+00:00,spread,-16.5,2.15,1.63,1642495730,100.0
+2026-12-28T09:04:37+00:00,1028902617,bulgaria/nbl,Rilski Sportist,Minyor 2015,2026-12-28T15:00:00+00:00,total,190.5,1.73,1.98,1642495730,100.0
