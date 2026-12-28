@@ -17,3 +17,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-28T07:48:17+00:00,1028803943,united_kingdom/super_league_basketball,Caledonia Gladiators,Cheshire Phoenix,2026-12-29T19:30:00+00:00,moneyline,,2.65,1.42,1642529996,100.0
 2026-12-28T07:48:17+00:00,1028803943,united_kingdom/super_league_basketball,Caledonia Gladiators,Cheshire Phoenix,2026-12-29T19:30:00+00:00,spread,5.5,1.82,1.88,1642529996,100.0
 2026-12-28T07:48:17+00:00,1028803943,united_kingdom/super_league_basketball,Caledonia Gladiators,Cheshire Phoenix,2026-12-29T19:30:00+00:00,total,184.5,1.82,1.88,1642529996,100.0
+2026-12-28T08:03:27+00:00,1028312545,finland/korisliiga,Kataja Basket,Korihait,2026-12-28T16:30:00+00:00,moneyline,,1.25,3.75,1642504485,100.0
+2026-12-28T08:03:27+00:00,1028312545,finland/korisliiga,Kataja Basket,Korihait,2026-12-28T16:30:00+00:00,spread,-7.5,1.76,2.0,1642504485,100.0
+2026-12-28T08:03:27+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,moneyline,,1.17,4.8,1642494674,100.0
+2026-12-28T08:03:27+00:00,1028312561,finland/korisliiga,Helsinki Seagulls,Bisons Loimaa,2026-12-28T16:30:00+00:00,spread,-10.5,1.9,1.86,1642494674,100.0
