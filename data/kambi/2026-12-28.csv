@@ -76,3 +76,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-28T10:27:32+00:00,1028646351,germany/bbl,Gladiators Trier,Syntainics MBC,2026-12-29T17:30:00+00:00,moneyline,,1.23,3.75,,55.1
 2026-12-28T10:27:32+00:00,1028646351,germany/bbl,Gladiators Trier,Syntainics MBC,2026-12-29T17:30:00+00:00,spread,-8.5,1.8,1.9,,55.1
 2026-12-28T10:27:32+00:00,1028646351,germany/bbl,Gladiators Trier,Syntainics MBC,2026-12-29T17:30:00+00:00,total,176.5,1.9,1.8,,55.1
+2026-12-28T10:37:44+00:00,1028562670,euroleague,Fenerbahce SK,Panathinaikos,2026-12-29T17:45:00+00:00,total,162.5,1.86,1.94,,33.8
+2026-12-28T10:37:44+00:00,1028562655,euroleague,Partizan Belgrade,Žalgiris Kaunas,2026-12-29T19:45:00+00:00,moneyline,,1.77,2.06,,40.2
+2026-12-28T10:37:44+00:00,1028562655,euroleague,Partizan Belgrade,Žalgiris Kaunas,2026-12-29T19:45:00+00:00,total,166.5,1.89,1.91,,40.2
+2026-12-28T10:37:44+00:00,1029281499,eurocup,Maxima Roma,BC Šiauliai,2026-12-29T19:30:00+00:00,moneyline,,1.08,6.4,,45.0
+2026-12-28T10:37:44+00:00,1029281499,eurocup,Maxima Roma,BC Šiauliai,2026-12-29T19:30:00+00:00,spread,-13.5,1.89,1.87,,45.0
+2026-12-28T10:37:44+00:00,1029281499,eurocup,Maxima Roma,BC Šiauliai,2026-12-29T19:30:00+00:00,total,170.5,1.83,1.87,,45.0
