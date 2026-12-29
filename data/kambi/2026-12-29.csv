@@ -170,3 +170,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T08:09:36+00:00,1030382714,united_kingdom/super_league_basketball,Newcastle Eagles,London Lions,2026-12-29T19:30:00+00:00,moneyline,,1.35,2.9,,67.9
 2026-12-29T08:09:36+00:00,1030382714,united_kingdom/super_league_basketball,Newcastle Eagles,London Lions,2026-12-29T19:30:00+00:00,spread,-6.5,1.9,1.8,,67.9
 2026-12-29T08:09:36+00:00,1030382714,united_kingdom/super_league_basketball,Newcastle Eagles,London Lions,2026-12-29T19:30:00+00:00,total,158.5,1.91,1.79,,67.9
+2026-12-29T08:19:47+00:00,1028312533,finland/korisliiga,Korihait,Kipina,2026-12-30T16:30:00+00:00,total,180.5,1.78,1.92,1642535666,100.0
+2026-12-29T08:19:47+00:00,1028635512,italy/serie_a2,Virtus Ruvo di Puglia,Juvecaserta,2026-12-30T20:00:00+00:00,moneyline,,1.78,1.86,1642644374,87.9
+2026-12-29T08:19:47+00:00,1028635512,italy/serie_a2,Virtus Ruvo di Puglia,Juvecaserta,2026-12-30T20:00:00+00:00,spread,0.5,1.78,1.86,1642644374,87.9
+2026-12-29T08:19:47+00:00,1028635512,italy/serie_a2,Virtus Ruvo di Puglia,Juvecaserta,2026-12-30T20:00:00+00:00,total,160.5,1.83,1.81,1642644374,87.9
