@@ -417,3 +417,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T16:43:11+00:00,1029659390,israel/liga_leumit,Maccabi Kiryat Motzkin,Ironi Nahariya,2026-12-29T16:49:00+00:00,moneyline,,3.75,1.23,1642514847,100.0
 2026-12-29T16:43:11+00:00,1029659390,israel/liga_leumit,Maccabi Kiryat Motzkin,Ironi Nahariya,2026-12-29T16:49:00+00:00,total,171.5,1.78,1.92,1642514847,100.0
 2026-12-29T16:43:11+00:00,1030353640,israel/liga_leumit,Elitzur Ashkelon,Maccabi Raanana,2026-12-29T17:00:00+00:00,total,167.5,1.98,1.73,1642515924,100.0
+2026-12-29T16:48:24+00:00,1028304646,poland/plk,Górnik Zamek Książ Wałbrzych,Zastal Zielona Góra,2026-12-30T16:30:00+00:00,moneyline,,1.94,1.76,1642538815,84.9
+2026-12-29T16:48:24+00:00,1028304646,poland/plk,Górnik Zamek Książ Wałbrzych,Zastal Zielona Góra,2026-12-30T16:30:00+00:00,spread,1.5,1.81,1.89,1642538815,84.9
+2026-12-29T16:48:24+00:00,1028304646,poland/plk,Górnik Zamek Książ Wałbrzych,Zastal Zielona Góra,2026-12-30T16:30:00+00:00,total,169.5,1.88,1.82,1642538815,84.9
