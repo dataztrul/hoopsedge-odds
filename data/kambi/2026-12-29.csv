@@ -593,3 +593,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T20:13:47+00:00,1027960394,sweden/basketligan,Borås Basket,Högsbo Basket,2026-12-30T18:04:00+00:00,total,171.5,1.62,2.16,1642560649,100.0
 2026-12-29T20:18:59+00:00,1028405554,eurocup,GeVi Napoli,BC Neptūnas,2026-12-30T19:00:00+00:00,moneyline,,1.07,7.0,1642561418,100.0
 2026-12-29T20:18:59+00:00,1028405554,eurocup,GeVi Napoli,BC Neptūnas,2026-12-30T19:00:00+00:00,spread,-14.5,1.83,1.93,1642561418,100.0
+2026-12-29T20:34:43+00:00,1028646340,germany/bbl,Baskets Bonn,Phoenix Hagen,2026-12-30T19:00:00+00:00,moneyline,,1.13,5.1,1642538865,100.0
+2026-12-29T20:34:43+00:00,1028646340,germany/bbl,Baskets Bonn,Phoenix Hagen,2026-12-30T19:00:00+00:00,spread,-12.5,1.89,1.81,1642538865,100.0
+2026-12-29T20:34:43+00:00,1028646340,germany/bbl,Baskets Bonn,Phoenix Hagen,2026-12-30T19:00:00+00:00,total,168.5,1.71,2.02,1642538865,100.0
