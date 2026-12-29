@@ -70,3 +70,13 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T05:35:29+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,moneyline,,1.29,3.25,1642538836,100.0
 2026-12-29T05:35:29+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,spread,-7.5,1.87,1.83,1642538836,100.0
 2026-12-29T05:35:29+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,total,168.5,1.83,1.87,1642538836,100.0
+2026-12-29T05:50:39+00:00,1028405465,eurocup,KK Cedevita Olimpija,Aris,2026-12-30T17:30:00+00:00,moneyline,,2.8,1.4,,40.3
+2026-12-29T05:50:39+00:00,1028405465,eurocup,KK Cedevita Olimpija,Aris,2026-12-30T17:30:00+00:00,spread,5.5,1.85,1.92,,40.3
+2026-12-29T05:50:39+00:00,1028405465,eurocup,KK Cedevita Olimpija,Aris,2026-12-30T17:30:00+00:00,total,163.5,1.83,1.87,,40.3
+2026-12-29T05:50:39+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,moneyline,,1.18,4.2,1642538836,100.0
+2026-12-29T05:50:39+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,spread,-8.5,1.68,2.06,1642538836,100.0
+2026-12-29T05:50:39+00:00,1028300962,denmark/basketligaen,Randers Cimbria,Holbaek-Stenhus,2026-12-30T17:30:00+00:00,spread,-23.5,1.81,1.89,1642536377,100.0
+2026-12-29T05:50:39+00:00,1028300962,denmark/basketligaen,Randers Cimbria,Holbaek-Stenhus,2026-12-30T17:30:00+00:00,total,171.5,1.82,1.88,1642536377,100.0
+2026-12-29T05:50:39+00:00,1028312531,finland/korisliiga,Kauhajoki,Salon Vilpas,2026-12-30T16:30:00+00:00,total,164.5,1.91,1.8,1642535665,100.0
+2026-12-29T05:50:39+00:00,1028312533,finland/korisliiga,Korihait,Kipina,2026-12-30T16:30:00+00:00,moneyline,,1.35,3.1,1642535666,100.0
+2026-12-29T05:50:39+00:00,1028312533,finland/korisliiga,Korihait,Kipina,2026-12-30T16:30:00+00:00,spread,-4.5,1.64,2.2,1642535666,100.0
