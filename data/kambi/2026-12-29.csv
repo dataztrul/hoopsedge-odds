@@ -623,3 +623,12 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T22:37:34+00:00,1028635494,italy/serie_a2,Banco di Sardegna Sassari,Fortitudo Lavoropiù Bologna,2026-12-30T19:30:00+00:00,moneyline,,2.04,1.65,1642628619,83.3
 2026-12-29T22:37:34+00:00,1028635494,italy/serie_a2,Banco di Sardegna Sassari,Fortitudo Lavoropiù Bologna,2026-12-30T19:30:00+00:00,spread,1.5,1.88,1.77,1642628619,83.3
 2026-12-29T22:37:34+00:00,1028635494,italy/serie_a2,Banco di Sardegna Sassari,Fortitudo Lavoropiù Bologna,2026-12-30T19:30:00+00:00,total,152.5,1.85,1.79,1642628619,83.3
+2026-12-29T22:52:56+00:00,1029005716,brazil/nbb,Corinthians-SP,Caxias do Sul,2026-12-29T23:00:00+00:00,moneyline,,1.11,5.5,,41.5
+2026-12-29T22:52:56+00:00,1029005716,brazil/nbb,Corinthians-SP,Caxias do Sul,2026-12-29T23:00:00+00:00,spread,-12.5,1.87,1.83,,41.5
+2026-12-29T22:52:56+00:00,1029005716,brazil/nbb,Corinthians-SP,Caxias do Sul,2026-12-29T23:00:00+00:00,total,150.5,1.91,1.8,,41.5
+2026-12-29T22:52:56+00:00,1029005712,brazil/nbb,Mogi das Cruzes,Brasília Basquete,2026-12-29T23:00:00+00:00,spread,-16.5,1.88,1.83,,42.8
+2026-12-29T22:52:56+00:00,1029005712,brazil/nbb,Mogi das Cruzes,Brasília Basquete,2026-12-29T23:00:00+00:00,total,161.5,1.85,1.85,,42.8
+2026-12-29T22:52:56+00:00,1029005720,brazil/nbb,AERC Osasco,Associacao Bauru Basketball Team,2026-12-29T23:00:00+00:00,spread,8.5,1.84,1.86,,37.7
+2026-12-29T22:52:56+00:00,1028635494,italy/serie_a2,Banco di Sardegna Sassari,Fortitudo Lavoropiù Bologna,2026-12-30T19:30:00+00:00,moneyline,,2.25,1.53,1642628619,83.3
+2026-12-29T22:52:56+00:00,1028635494,italy/serie_a2,Banco di Sardegna Sassari,Fortitudo Lavoropiù Bologna,2026-12-30T19:30:00+00:00,spread,1.5,2.05,1.63,1642628619,83.3
+2026-12-29T22:52:56+00:00,1028635492,italy/serie_a2,Libertas Livorno,Real Sebastiani Rieti,2026-12-30T19:45:00+00:00,total,148.5,1.78,1.87,1642628618,100.0
