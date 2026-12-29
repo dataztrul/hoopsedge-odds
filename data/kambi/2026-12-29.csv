@@ -3,3 +3,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T02:32:16+00:00,1029005722,brazil/nbb,CA Paulistano,União Corinthians,2026-12-29T14:00:00+00:00,moneyline,,1.88,1.82,,51.7
 2026-12-29T02:32:16+00:00,1029005722,brazil/nbb,CA Paulistano,União Corinthians,2026-12-29T14:00:00+00:00,spread,-1.5,2.02,1.7,,51.7
 2026-12-29T02:32:16+00:00,1029005722,brazil/nbb,CA Paulistano,União Corinthians,2026-12-29T14:00:00+00:00,total,148.5,1.87,1.83,,51.7
+2026-12-29T03:02:48+00:00,1028803943,united_kingdom/super_league_basketball,Caledonia Gladiators,Cheshire Phoenix,2026-12-29T19:30:00+00:00,moneyline,,2.5,1.47,1642529996,100.0
+2026-12-29T03:02:48+00:00,1028803943,united_kingdom/super_league_basketball,Caledonia Gladiators,Cheshire Phoenix,2026-12-29T19:30:00+00:00,spread,4.5,1.85,1.85,1642529996,100.0
