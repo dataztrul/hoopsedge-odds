@@ -462,3 +462,13 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T17:41:07+00:00,1030392171,slovakia/extraliga,Lucenec,BK Inter Incheba Bratislava,2026-12-30T17:00:00+00:00,total,162.5,1.87,1.83,1642536373,100.0
 2026-12-29T17:46:19+00:00,1030392171,slovakia/extraliga,Lucenec,BK Inter Incheba Bratislava,2026-12-30T17:00:00+00:00,moneyline,,1.1,5.8,1642536373,100.0
 2026-12-29T17:46:19+00:00,1030392171,slovakia/extraliga,Lucenec,BK Inter Incheba Bratislava,2026-12-30T17:00:00+00:00,spread,-12.5,1.79,1.91,1642536373,100.0
+2026-12-29T17:51:33+00:00,1028562655,euroleague,Partizan Belgrade,Žalgiris Kaunas,2026-12-29T19:45:00+00:00,moneyline,,1.76,2.06,1642504526,100.0
+2026-12-29T17:51:33+00:00,1028562655,euroleague,Partizan Belgrade,Žalgiris Kaunas,2026-12-29T19:45:00+00:00,spread,-1.5,1.88,1.92,1642504526,100.0
+2026-12-29T17:51:33+00:00,1027960366,sweden/basketligan,BC Luleå,Umeå BSKT,2026-12-29T18:04:00+00:00,spread,-17.5,1.84,1.86,1642528313,100.0
+2026-12-29T17:51:33+00:00,1027960366,sweden/basketligan,BC Luleå,Umeå BSKT,2026-12-29T18:04:00+00:00,total,176.5,1.89,1.81,1642528313,100.0
+2026-12-29T17:51:33+00:00,1028405544,eurocup,Budućnost Podgorica,Dolomiti Energia Trento,2026-12-29T18:00:00+00:00,moneyline,,1.22,3.9,1642513776,70.7
+2026-12-29T17:51:33+00:00,1028405544,eurocup,Budućnost Podgorica,Dolomiti Energia Trento,2026-12-29T18:00:00+00:00,spread,-8.5,1.82,1.94,1642513776,70.7
+2026-12-29T17:51:33+00:00,1028405544,eurocup,Budućnost Podgorica,Dolomiti Energia Trento,2026-12-29T18:00:00+00:00,total,176.5,1.82,1.88,1642513776,70.7
+2026-12-29T17:51:33+00:00,1028750606,spain/liga_acb,Unicaja Málaga,Monbus Obradoiro,2026-12-30T20:00:00+00:00,moneyline,,1.19,4.5,,42.8
+2026-12-29T17:51:33+00:00,1028750606,spain/liga_acb,Unicaja Málaga,Monbus Obradoiro,2026-12-30T20:00:00+00:00,spread,-10.5,1.9,1.86,,42.8
+2026-12-29T17:51:33+00:00,1028750606,spain/liga_acb,Unicaja Málaga,Monbus Obradoiro,2026-12-30T20:00:00+00:00,total,174.5,1.81,1.89,,42.8
