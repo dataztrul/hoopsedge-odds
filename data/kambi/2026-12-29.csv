@@ -223,3 +223,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T10:02:01+00:00,1028635508,italy/serie_a2,Rinascita Basket Rimini,Happy Casa Brindisi,2026-12-30T19:30:00+00:00,total,155.5,1.8,1.84,1642628623,90.0
 2026-12-29T10:02:01+00:00,1030382714,united_kingdom/super_league_basketball,Newcastle Eagles,London Lions,2026-12-29T19:30:00+00:00,moneyline,,1.28,3.3,,67.9
 2026-12-29T10:02:01+00:00,1030382714,united_kingdom/super_league_basketball,Newcastle Eagles,London Lions,2026-12-29T19:30:00+00:00,spread,-6.5,1.75,1.96,,67.9
+2026-12-29T10:12:21+00:00,1029005718,brazil/nbb,Cruzeiro Basquete,Flamengo,2026-12-29T22:30:00+00:00,moneyline,,3.2,1.3,,38.3
+2026-12-29T10:12:21+00:00,1029005718,brazil/nbb,Cruzeiro Basquete,Flamengo,2026-12-29T22:30:00+00:00,spread,7.5,1.8,1.9,,38.3
+2026-12-29T10:12:21+00:00,1029005718,brazil/nbb,Cruzeiro Basquete,Flamengo,2026-12-29T22:30:00+00:00,total,166.5,1.85,1.85,,38.3
