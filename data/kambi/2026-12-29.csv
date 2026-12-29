@@ -226,3 +226,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T10:12:21+00:00,1029005718,brazil/nbb,Cruzeiro Basquete,Flamengo,2026-12-29T22:30:00+00:00,moneyline,,3.2,1.3,,38.3
 2026-12-29T10:12:21+00:00,1029005718,brazil/nbb,Cruzeiro Basquete,Flamengo,2026-12-29T22:30:00+00:00,spread,7.5,1.8,1.9,,38.3
 2026-12-29T10:12:21+00:00,1029005718,brazil/nbb,Cruzeiro Basquete,Flamengo,2026-12-29T22:30:00+00:00,total,166.5,1.85,1.85,,38.3
+2026-12-29T10:22:32+00:00,1029005710,brazil/nbb,Minas Tênis Clube,Botafogo,2026-12-29T22:30:00+00:00,spread,-20.5,1.84,1.86,,34.8
+2026-12-29T10:22:32+00:00,1029005710,brazil/nbb,Minas Tênis Clube,Botafogo,2026-12-29T22:30:00+00:00,total,159.5,1.82,1.88,,34.8
