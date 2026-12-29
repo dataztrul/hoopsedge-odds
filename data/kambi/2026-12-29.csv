@@ -134,3 +134,21 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T07:38:58+00:00,1028635504,italy/serie_a2,Cividale,Juvi Cremona,2026-12-30T19:30:00+00:00,total,150.5,1.8,1.84,1642628622,100.0
 2026-12-29T07:38:58+00:00,1030382714,united_kingdom/super_league_basketball,Newcastle Eagles,London Lions,2026-12-29T19:30:00+00:00,moneyline,,1.53,2.35,,67.9
 2026-12-29T07:38:58+00:00,1030382714,united_kingdom/super_league_basketball,Newcastle Eagles,London Lions,2026-12-29T19:30:00+00:00,spread,-1.5,1.62,2.15,,67.9
+2026-12-29T07:49:07+00:00,1028562659,euroleague,ASVEL Lyon-Villeurbanne,Olympiacos BC,2026-12-30T19:00:00+00:00,moneyline,,6.0,1.13,,36.6
+2026-12-29T07:49:07+00:00,1028562659,euroleague,ASVEL Lyon-Villeurbanne,Olympiacos BC,2026-12-30T19:00:00+00:00,spread,12.5,1.92,1.88,,36.6
+2026-12-29T07:49:07+00:00,1028405544,eurocup,Budućnost Podgorica,Dolomiti Energia Trento,2026-12-29T18:00:00+00:00,total,173.5,1.7,2.02,1642513776,70.7
+2026-12-29T07:49:07+00:00,1029457154,iceland/urvalsdeild,Umf Tindastoll,Grindavík,2026-12-29T19:15:00+00:00,moneyline,,1.54,2.3,1642515960,100.0
+2026-12-29T07:49:07+00:00,1029457154,iceland/urvalsdeild,Umf Tindastoll,Grindavík,2026-12-29T19:15:00+00:00,spread,-3.5,1.85,1.85,1642515960,100.0
+2026-12-29T07:49:07+00:00,1029457154,iceland/urvalsdeild,Umf Tindastoll,Grindavík,2026-12-29T19:15:00+00:00,total,177.5,1.85,1.85,1642515960,100.0
+2026-12-29T07:49:07+00:00,1028635496,italy/serie_a2,Basket Mestre,Urania Milano,2026-12-30T19:30:00+00:00,moneyline,,1.4,2.6,1642644373,100.0
+2026-12-29T07:49:07+00:00,1028635496,italy/serie_a2,Basket Mestre,Urania Milano,2026-12-30T19:30:00+00:00,spread,-4.5,1.79,1.85,1642644373,100.0
+2026-12-29T07:49:07+00:00,1028635496,italy/serie_a2,Basket Mestre,Urania Milano,2026-12-30T19:30:00+00:00,total,151.5,1.84,1.8,1642644373,100.0
+2026-12-29T07:49:07+00:00,1028635510,italy/serie_a2,Unieuro Forlì,Reale Mutua Torino,2026-12-30T19:30:00+00:00,moneyline,,1.53,2.25,1642625107,100.0
+2026-12-29T07:49:07+00:00,1028635510,italy/serie_a2,Unieuro Forlì,Reale Mutua Torino,2026-12-30T19:30:00+00:00,spread,-2.5,1.73,1.91,1642625107,100.0
+2026-12-29T07:49:07+00:00,1028635510,italy/serie_a2,Unieuro Forlì,Reale Mutua Torino,2026-12-30T19:30:00+00:00,total,150.5,1.81,1.83,1642625107,100.0
+2026-12-29T07:49:07+00:00,1028635508,italy/serie_a2,Rinascita Basket Rimini,Happy Casa Brindisi,2026-12-30T19:30:00+00:00,moneyline,,1.24,3.4,1642628623,90.0
+2026-12-29T07:49:07+00:00,1028635508,italy/serie_a2,Rinascita Basket Rimini,Happy Casa Brindisi,2026-12-30T19:30:00+00:00,spread,-7.5,1.81,1.83,1642628623,90.0
+2026-12-29T07:49:07+00:00,1028635508,italy/serie_a2,Rinascita Basket Rimini,Happy Casa Brindisi,2026-12-30T19:30:00+00:00,total,154.5,1.8,1.84,1642628623,90.0
+2026-12-29T07:49:07+00:00,1028635492,italy/serie_a2,Libertas Livorno,Real Sebastiani Rieti,2026-12-30T19:45:00+00:00,moneyline,,1.21,3.7,1642628618,100.0
+2026-12-29T07:49:07+00:00,1028635492,italy/serie_a2,Libertas Livorno,Real Sebastiani Rieti,2026-12-30T19:45:00+00:00,spread,-8.5,1.84,1.8,1642628618,100.0
+2026-12-29T07:49:07+00:00,1028635492,italy/serie_a2,Libertas Livorno,Real Sebastiani Rieti,2026-12-30T19:45:00+00:00,total,147.5,1.78,1.86,1642628618,100.0
