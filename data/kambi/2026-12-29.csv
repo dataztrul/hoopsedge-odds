@@ -554,3 +554,15 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T19:05:49+00:00,1029457154,iceland/urvalsdeild,Umf Tindastoll,Grindavík,2026-12-29T19:15:00+00:00,total,179.5,1.89,1.81,1642515960,100.0
 2026-12-29T19:11:01+00:00,1029336307,portugal/lfb__w_,AD Sanjoanense (W),SL Benfica (W),2026-12-29T21:00:00+00:00,spread,27.5,1.9,1.81,1642528348,100.0
 2026-12-29T19:11:01+00:00,1029336307,portugal/lfb__w_,AD Sanjoanense (W),SL Benfica (W),2026-12-29T21:00:00+00:00,total,147.5,1.64,2.12,1642528348,100.0
+2026-12-29T19:16:16+00:00,1029316009,euroleague,Saski Baskonia,Valencia Basket Club,2026-12-29T19:30:00+00:00,moneyline,,2.75,1.45,1642504525,86.4
+2026-12-29T19:16:16+00:00,1029316009,euroleague,Saski Baskonia,Valencia Basket Club,2026-12-29T19:30:00+00:00,spread,5.5,1.84,1.96,1642504525,86.4
+2026-12-29T19:16:16+00:00,1029281499,eurocup,Maxima Roma,BC Šiauliai,2026-12-29T19:30:00+00:00,moneyline,,1.07,6.75,1642515961,100.0
+2026-12-29T19:16:16+00:00,1029281499,eurocup,Maxima Roma,BC Šiauliai,2026-12-29T19:30:00+00:00,spread,-14.5,1.93,1.84,1642515961,100.0
+2026-12-29T19:16:16+00:00,1029281499,eurocup,Maxima Roma,BC Šiauliai,2026-12-29T19:30:00+00:00,total,173.5,1.82,1.88,1642515961,100.0
+2026-12-29T19:16:16+00:00,1028405598,eurocup,BAXI Manresa,Balkan Botevgrad,2026-12-29T19:30:00+00:00,moneyline,,1.09,6.25,1642515962,86.8
+2026-12-29T19:16:16+00:00,1030392680,eurocup,KK Bosna,BC Roma,2026-12-30T18:30:00+00:00,moneyline,,2.12,1.66,1642561410,100.0
+2026-12-29T19:16:16+00:00,1030392680,eurocup,KK Bosna,BC Roma,2026-12-30T18:30:00+00:00,spread,2.5,1.84,1.92,1642561410,100.0
+2026-12-29T19:16:16+00:00,1030392680,eurocup,KK Bosna,BC Roma,2026-12-30T18:30:00+00:00,total,171.5,1.82,1.89,1642561410,100.0
+2026-12-29T19:16:16+00:00,1029741113,turkey/kbsl__w_,Botas Spor (W),Emlak Konut Spor Kulubu (W),2026-12-30T14:00:00+00:00,spread,5.5,1.87,1.84,1642536333,100.0
+2026-12-29T19:16:16+00:00,1028803943,united_kingdom/super_league_basketball,Caledonia Gladiators,Cheshire Phoenix,2026-12-29T19:30:00+00:00,spread,6.5,1.8,1.9,1642529996,100.0
+2026-12-29T19:16:16+00:00,1028803943,united_kingdom/super_league_basketball,Caledonia Gladiators,Cheshire Phoenix,2026-12-29T19:30:00+00:00,total,184.5,1.81,1.89,1642529996,100.0
