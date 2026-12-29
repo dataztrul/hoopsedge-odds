@@ -64,3 +64,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-29T05:20:05+00:00,1029005722,brazil/nbb,CA Paulistano,União Corinthians,2026-12-29T14:00:00+00:00,moneyline,,2.25,1.57,,51.7
 2026-12-29T05:20:05+00:00,1029005722,brazil/nbb,CA Paulistano,União Corinthians,2026-12-29T14:00:00+00:00,spread,2.5,1.91,1.8,,51.7
 2026-12-29T05:20:05+00:00,1029005722,brazil/nbb,CA Paulistano,União Corinthians,2026-12-29T14:00:00+00:00,total,148.5,1.86,1.84,,51.7
+2026-12-29T05:35:29+00:00,1028405491,eurocup,Universitatea Cluj-Napoca,Skyliners Frankfurt,2026-12-30T17:00:00+00:00,moneyline,,1.44,2.63,,49.5
+2026-12-29T05:35:29+00:00,1028405491,eurocup,Universitatea Cluj-Napoca,Skyliners Frankfurt,2026-12-30T17:00:00+00:00,spread,-4.5,1.83,1.94,,49.5
+2026-12-29T05:35:29+00:00,1028405491,eurocup,Universitatea Cluj-Napoca,Skyliners Frankfurt,2026-12-30T17:00:00+00:00,total,177.5,1.81,1.89,,49.5
+2026-12-29T05:35:29+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,moneyline,,1.29,3.25,1642538836,100.0
+2026-12-29T05:35:29+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,spread,-7.5,1.87,1.83,1642538836,100.0
+2026-12-29T05:35:29+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,total,168.5,1.83,1.87,1642538836,100.0
