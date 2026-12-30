@@ -499,3 +499,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-30T19:17:02+00:00,1028435580,portugal/lpb,Sporting,SL Benfica,2026-12-30T19:30:00+00:00,moneyline,,2.7,1.4,1642561422,100.0
 2026-12-30T19:17:02+00:00,1028435580,portugal/lpb,Sporting,SL Benfica,2026-12-30T19:30:00+00:00,spread,5.5,1.81,1.9,1642561422,100.0
 2026-12-30T19:17:02+00:00,1028435580,portugal/lpb,Sporting,SL Benfica,2026-12-30T19:30:00+00:00,total,161.5,1.78,1.92,1642561422,100.0
+2026-12-30T19:22:10+00:00,1028562651,euroleague,Virtus Bologna,Milano,2026-12-30T19:30:00+00:00,moneyline,,1.6,2.33,1642531922,100.0
+2026-12-30T19:22:10+00:00,1028562651,euroleague,Virtus Bologna,Milano,2026-12-30T19:30:00+00:00,spread,-3.5,1.95,1.86,1642531922,100.0
