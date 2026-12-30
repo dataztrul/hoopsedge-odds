@@ -479,3 +479,23 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-30T19:11:53+00:00,1028635502,italy/serie_a2,IVPC Del Fes Avellino,Tramec Cento,2026-12-30T19:30:00+00:00,total,157.5,1.81,1.83,1642628621,79.4
 2026-12-30T19:11:53+00:00,1028635508,italy/serie_a2,Rinascita Basket Rimini,Happy Casa Brindisi,2026-12-30T19:30:00+00:00,moneyline,,1.11,5.1,1642628623,90.0
 2026-12-30T19:11:53+00:00,1028635508,italy/serie_a2,Rinascita Basket Rimini,Happy Casa Brindisi,2026-12-30T19:30:00+00:00,spread,-11.5,1.79,1.85,1642628623,90.0
+2026-12-30T19:17:02+00:00,1030295353,iceland/urvalsdeild,Höttur,Sindri,2026-12-30T19:30:00+00:00,spread,-6.5,1.86,1.84,1642670869,100.0
+2026-12-30T19:17:02+00:00,1030295353,iceland/urvalsdeild,Höttur,Sindri,2026-12-30T19:30:00+00:00,total,183.5,1.88,1.82,1642670869,100.0
+2026-12-30T19:17:02+00:00,1030295354,iceland/urvalsdeild,Keflavík,UMFN Njardvik,2026-12-30T19:30:00+00:00,total,188.5,1.9,1.81,1642669420,98.0
+2026-12-30T19:17:02+00:00,1028635503,italy/serie_a2,Carpegna Prosciutto Basket Pesaro,Giorgio Tesi Group Pistoia,2026-12-30T19:30:00+00:00,moneyline,,2.3,1.5,1642628620,90.0
+2026-12-30T19:17:02+00:00,1028635503,italy/serie_a2,Carpegna Prosciutto Basket Pesaro,Giorgio Tesi Group Pistoia,2026-12-30T19:30:00+00:00,spread,3.5,1.82,1.82,1642628620,90.0
+2026-12-30T19:17:02+00:00,1028635503,italy/serie_a2,Carpegna Prosciutto Basket Pesaro,Giorgio Tesi Group Pistoia,2026-12-30T19:30:00+00:00,total,154.5,1.8,1.85,1642628620,90.0
+2026-12-30T19:17:02+00:00,1028635500,italy/serie_a2,Montecatiniterme Basket,Nouva Pallacanestro Vigevano,2026-12-30T19:30:00+00:00,moneyline,,1.9,1.75,1642644372,70.7
+2026-12-30T19:17:02+00:00,1028635500,italy/serie_a2,Montecatiniterme Basket,Nouva Pallacanestro Vigevano,2026-12-30T19:30:00+00:00,spread,1.5,1.77,1.88,1642644372,70.7
+2026-12-30T19:17:02+00:00,1028635500,italy/serie_a2,Montecatiniterme Basket,Nouva Pallacanestro Vigevano,2026-12-30T19:30:00+00:00,total,152.5,1.8,1.84,1642644372,70.7
+2026-12-30T19:17:02+00:00,1028635496,italy/serie_a2,Basket Mestre,Urania Milano,2026-12-30T19:30:00+00:00,moneyline,,1.33,2.88,1642644373,100.0
+2026-12-30T19:17:02+00:00,1028635496,italy/serie_a2,Basket Mestre,Urania Milano,2026-12-30T19:30:00+00:00,total,151.5,1.83,1.81,1642644373,100.0
+2026-12-30T19:17:02+00:00,1028635494,italy/serie_a2,Banco di Sardegna Sassari,Fortitudo Lavoropiù Bologna,2026-12-30T19:30:00+00:00,moneyline,,2.23,1.54,1642628619,83.3
+2026-12-30T19:17:02+00:00,1028635494,italy/serie_a2,Banco di Sardegna Sassari,Fortitudo Lavoropiù Bologna,2026-12-30T19:30:00+00:00,spread,3.5,1.77,1.88,1642628619,83.3
+2026-12-30T19:17:02+00:00,1028635494,italy/serie_a2,Banco di Sardegna Sassari,Fortitudo Lavoropiù Bologna,2026-12-30T19:30:00+00:00,total,152.5,1.86,1.79,1642628619,83.3
+2026-12-30T19:17:02+00:00,1028635510,italy/serie_a2,Unieuro Forlì,Reale Mutua Torino,2026-12-30T19:30:00+00:00,spread,-3.5,1.89,1.76,1642625107,100.0
+2026-12-30T19:17:02+00:00,1028635510,italy/serie_a2,Unieuro Forlì,Reale Mutua Torino,2026-12-30T19:30:00+00:00,total,153.5,1.86,1.79,1642625107,100.0
+2026-12-30T19:17:02+00:00,1028635504,italy/serie_a2,Cividale,Juvi Cremona,2026-12-30T19:30:00+00:00,spread,-5.5,1.79,1.85,1642628622,100.0
+2026-12-30T19:17:02+00:00,1028435580,portugal/lpb,Sporting,SL Benfica,2026-12-30T19:30:00+00:00,moneyline,,2.7,1.4,1642561422,100.0
+2026-12-30T19:17:02+00:00,1028435580,portugal/lpb,Sporting,SL Benfica,2026-12-30T19:30:00+00:00,spread,5.5,1.81,1.9,1642561422,100.0
+2026-12-30T19:17:02+00:00,1028435580,portugal/lpb,Sporting,SL Benfica,2026-12-30T19:30:00+00:00,total,161.5,1.78,1.92,1642561422,100.0
