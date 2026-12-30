@@ -357,3 +357,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-30T17:06:59+00:00,1027960392,sweden/basketligan,Köping Stars,Sloga Uppsala,2026-12-30T18:04:00+00:00,spread,-7.5,1.92,1.78,1642560650,100.0
 2026-12-30T17:06:59+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,moneyline,,1.18,4.2,1642538836,100.0
 2026-12-30T17:06:59+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,spread,-8.5,1.68,2.06,1642538836,100.0
+2026-12-30T17:12:10+00:00,1028562658,euroleague,Anadolu Efes,FC Barcelona,2026-12-30T17:30:00+00:00,moneyline,,1.72,2.12,1642530046,100.0
+2026-12-30T17:12:10+00:00,1028562658,euroleague,Anadolu Efes,FC Barcelona,2026-12-30T17:30:00+00:00,spread,-2.5,1.96,1.85,1642530046,100.0
+2026-12-30T17:12:10+00:00,1027960392,sweden/basketligan,Köping Stars,Sloga Uppsala,2026-12-30T18:04:00+00:00,moneyline,,1.24,3.6,1642560650,100.0
+2026-12-30T17:12:10+00:00,1027960392,sweden/basketligan,Köping Stars,Sloga Uppsala,2026-12-30T18:04:00+00:00,spread,-8.5,1.88,1.83,1642560650,100.0
+2026-12-30T17:12:10+00:00,1028405465,eurocup,KK Cedevita Olimpija,Aris,2026-12-30T17:30:00+00:00,moneyline,,3.6,1.25,1642538835,100.0
+2026-12-30T17:12:10+00:00,1028405465,eurocup,KK Cedevita Olimpija,Aris,2026-12-30T17:30:00+00:00,spread,8.5,1.78,1.98,1642538835,100.0
