@@ -157,3 +157,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-30T11:06:57+00:00,1028312531,finland/korisliiga,Kauhajoki,Salon Vilpas,2026-12-30T16:30:00+00:00,moneyline,,2.17,1.66,1642535665,100.0
 2026-12-30T11:06:57+00:00,1028312531,finland/korisliiga,Kauhajoki,Salon Vilpas,2026-12-30T16:30:00+00:00,spread,1.5,2.0,1.77,1642535665,100.0
 2026-12-30T11:12:08+00:00,1028635510,italy/serie_a2,Unieuro Forlì,Reale Mutua Torino,2026-12-30T19:30:00+00:00,total,151.5,1.7,1.95,1642625107,100.0
+2026-12-30T11:22:32+00:00,1028562651,euroleague,Virtus Bologna,Milano,2026-12-30T19:30:00+00:00,moneyline,,1.6,2.33,1642531922,100.0
+2026-12-30T11:22:32+00:00,1028562651,euroleague,Virtus Bologna,Milano,2026-12-30T19:30:00+00:00,spread,-3.5,1.95,1.85,1642531922,100.0
