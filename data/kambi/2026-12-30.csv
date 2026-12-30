@@ -292,3 +292,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-30T16:19:50+00:00,1028312533,finland/korisliiga,Korihait,Kipina,2026-12-30T16:30:00+00:00,spread,-6.5,1.85,1.91,1642535666,100.0
 2026-12-30T16:19:50+00:00,1028312533,finland/korisliiga,Korihait,Kipina,2026-12-30T16:30:00+00:00,total,181.5,1.87,1.83,1642535666,100.0
 2026-12-30T16:19:50+00:00,1028304646,poland/plk,Górnik Zamek Książ Wałbrzych,Zastal Zielona Góra,2026-12-30T16:30:00+00:00,total,168.5,1.9,1.8,1642538815,84.9
+2026-12-30T16:30:26+00:00,1028562659,euroleague,ASVEL Lyon-Villeurbanne,Olympiacos BC,2026-12-30T19:00:00+00:00,spread,11.5,1.89,1.91,1642531921,95.0
+2026-12-30T16:30:26+00:00,1028562659,euroleague,ASVEL Lyon-Villeurbanne,Olympiacos BC,2026-12-30T19:00:00+00:00,total,169.5,1.89,1.91,1642531921,95.0
+2026-12-30T16:30:26+00:00,1028312539,finland/korisliiga,Bisons Loimaa,Tapiolan Honka,2026-12-30T16:36:00+00:00,spread,-0.5,1.83,1.93,1642536353,82.0
+2026-12-30T16:30:26+00:00,1030295353,iceland/urvalsdeild,Höttur,Sindri,2026-12-30T19:30:00+00:00,moneyline,,1.35,2.9,1642670869,100.0
+2026-12-30T16:30:26+00:00,1030295353,iceland/urvalsdeild,Höttur,Sindri,2026-12-30T19:30:00+00:00,spread,-5.5,1.76,1.95,1642670869,100.0
