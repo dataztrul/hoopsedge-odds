@@ -344,3 +344,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-30T16:56:37+00:00,1028280734,czech_republic/nbl,Ústí nad Labem,NH Ostrava,2026-12-30T17:00:00+00:00,spread,-1.5,1.61,2.18,1642535684,100.0
 2026-12-30T16:56:37+00:00,1030392171,slovakia/extraliga,Lucenec,BK Inter Incheba Bratislava,2026-12-30T17:02:00+00:00,moneyline,,1.12,5.2,1642536373,100.0
 2026-12-30T16:56:37+00:00,1030392171,slovakia/extraliga,Lucenec,BK Inter Incheba Bratislava,2026-12-30T17:02:00+00:00,spread,-12.5,1.92,1.78,1642536373,100.0
+2026-12-30T17:01:48+00:00,1028562659,euroleague,ASVEL Lyon-Villeurbanne,Olympiacos BC,2026-12-30T19:00:00+00:00,spread,11.5,1.9,1.9,1642531921,95.0
+2026-12-30T17:01:48+00:00,1028562659,euroleague,ASVEL Lyon-Villeurbanne,Olympiacos BC,2026-12-30T19:00:00+00:00,total,170.5,1.86,1.94,1642531921,95.0
+2026-12-30T17:01:48+00:00,1028405606,eurocup,Ulm Basketball,BC Lietkabelis,2026-12-30T18:00:00+00:00,moneyline,,1.38,2.85,1642536386,100.0
+2026-12-30T17:01:48+00:00,1028405606,eurocup,Ulm Basketball,BC Lietkabelis,2026-12-30T18:00:00+00:00,spread,-5.5,1.87,1.89,1642536386,100.0
+2026-12-30T17:01:48+00:00,1028293018,austria/obl,Oberwart Gunners,SKN St. Pölten,2026-12-30T18:00:00+00:00,moneyline,,1.02,14.0,1642536385,100.0
+2026-12-30T17:01:48+00:00,1028293018,austria/obl,Oberwart Gunners,SKN St. Pölten,2026-12-30T18:00:00+00:00,spread,-21.5,1.85,1.85,1642536385,100.0
+2026-12-30T17:01:48+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,moneyline,,1.23,3.7,1642538836,100.0
+2026-12-30T17:01:48+00:00,1029190937,denmark/basketligaen,Gladsaxe,BK Vejen,2026-12-30T17:30:00+00:00,spread,-8.5,1.83,1.87,1642538836,100.0
