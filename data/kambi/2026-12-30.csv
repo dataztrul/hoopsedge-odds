@@ -67,3 +67,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-30T06:02:35+00:00,1028280742,czech_republic/nbl,Sokol Pisek,Basket Brno,2026-12-30T17:00:00+00:00,moneyline,,1.42,2.65,1642536372,81.8
 2026-12-30T06:02:35+00:00,1028280742,czech_republic/nbl,Sokol Pisek,Basket Brno,2026-12-30T17:00:00+00:00,spread,-5.5,1.9,1.8,1642536372,81.8
 2026-12-30T06:02:35+00:00,1028280742,czech_republic/nbl,Sokol Pisek,Basket Brno,2026-12-30T17:00:00+00:00,total,180.5,1.89,1.81,1642536372,81.8
+2026-12-30T06:12:47+00:00,1028562659,euroleague,ASVEL Lyon-Villeurbanne,Olympiacos BC,2026-12-30T19:00:00+00:00,moneyline,,5.2,1.16,1642531921,95.0
+2026-12-30T06:12:47+00:00,1028562659,euroleague,ASVEL Lyon-Villeurbanne,Olympiacos BC,2026-12-30T19:00:00+00:00,spread,11.5,1.9,1.9,1642531921,95.0
