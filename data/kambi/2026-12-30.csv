@@ -467,3 +467,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2026-12-30T18:45:54+00:00,1028646340,germany/bbl,Baskets Bonn,Phoenix Hagen,2026-12-30T19:00:00+00:00,total,170.5,1.87,1.83,1642538865,100.0
 2026-12-30T18:45:54+00:00,1028635496,italy/serie_a2,Basket Mestre,Urania Milano,2026-12-30T19:30:00+00:00,moneyline,,1.33,2.9,1642644373,100.0
 2026-12-30T18:45:54+00:00,1028635496,italy/serie_a2,Basket Mestre,Urania Milano,2026-12-30T19:30:00+00:00,spread,-5.5,1.78,1.87,1642644373,100.0
+2026-12-30T18:51:02+00:00,1028405453,eurocup,Hapoel Jerusalem,Le Mans BC,2026-12-30T19:00:00+00:00,moneyline,,1.16,4.7,1642538866,100.0
+2026-12-30T18:51:02+00:00,1028405453,eurocup,Hapoel Jerusalem,Le Mans BC,2026-12-30T19:00:00+00:00,spread,-10.5,1.88,1.88,1642538866,100.0
+2026-12-30T18:51:02+00:00,1028646335,germany/bbl,SC Rasta Vechta,EWE Baskets Oldenburg,2026-12-30T19:00:00+00:00,spread,-7.5,1.91,1.8,1642560664,100.0
+2026-12-30T18:51:02+00:00,1028646335,germany/bbl,SC Rasta Vechta,EWE Baskets Oldenburg,2026-12-30T19:00:00+00:00,total,169.5,1.87,1.83,1642560664,100.0
