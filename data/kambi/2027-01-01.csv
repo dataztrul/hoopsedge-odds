@@ -226,3 +226,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-01T17:37:24+00:00,1029082814,israel/super_league,Maccabi Rishon Le Zion,Hapoel Jerusalem,2027-01-02T17:15:00+00:00,moneyline,,3.45,1.26,1642610951,97.5
 2027-01-01T17:37:24+00:00,1029082814,israel/super_league,Maccabi Rishon Le Zion,Hapoel Jerusalem,2027-01-02T17:15:00+00:00,spread,7.5,1.88,1.82,1642610951,97.5
 2027-01-01T17:37:24+00:00,1029082814,israel/super_league,Maccabi Rishon Le Zion,Hapoel Jerusalem,2027-01-02T17:15:00+00:00,total,158.5,1.83,1.87,1642610951,97.5
+2027-01-01T17:52:35+00:00,1028646391,germany/bbl,MHP RIESEN Ludwigsburg,SC Rasta Vechta,2027-01-02T17:30:00+00:00,moneyline,,1.45,2.55,1642623901,100.0
+2027-01-01T17:52:35+00:00,1028646391,germany/bbl,MHP RIESEN Ludwigsburg,SC Rasta Vechta,2027-01-02T17:30:00+00:00,spread,-4.5,1.82,1.88,1642623901,100.0
+2027-01-01T17:52:35+00:00,1030365350,germany/pro_a,BG Göttingen,PS Karlsruhe Lions,2027-01-02T17:30:00+00:00,moneyline,,1.28,3.3,1642623908,100.0
+2027-01-01T17:52:35+00:00,1030365350,germany/pro_a,BG Göttingen,PS Karlsruhe Lions,2027-01-02T17:30:00+00:00,spread,-6.5,1.76,1.95,1642623908,100.0
