@@ -75,3 +75,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-01T08:26:11+00:00,1030420067,germany/bbl,Hamburg Towers,Bamberg Baskets,2027-01-02T17:30:00+00:00,moneyline,,2.07,1.67,,45.8
 2027-01-01T08:26:11+00:00,1030420067,germany/bbl,Hamburg Towers,Bamberg Baskets,2027-01-02T17:30:00+00:00,spread,2.5,1.8,1.9,,45.8
 2027-01-01T08:26:11+00:00,1030420067,germany/bbl,Hamburg Towers,Bamberg Baskets,2027-01-02T17:30:00+00:00,total,176.5,1.89,1.81,,45.8
+2027-01-01T09:22:22+00:00,1028312518,finland/korisliiga,Kipina,KTP-Basket,2027-01-02T13:00:00+00:00,moneyline,,2.43,1.53,1642575658,100.0
+2027-01-01T09:22:22+00:00,1028312518,finland/korisliiga,Kipina,KTP-Basket,2027-01-02T13:00:00+00:00,spread,3.5,1.92,1.84,1642575658,100.0
+2027-01-01T09:22:22+00:00,1028312518,finland/korisliiga,Kipina,KTP-Basket,2027-01-02T13:00:00+00:00,total,182.5,1.87,1.83,1642575658,100.0
