@@ -261,3 +261,14 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-01T20:56:00+00:00,1028927733,aba_league,FMP Beograd,BC Slovan Bratislava,2027-01-02T19:00:00+00:00,spread,1.5,2.0,1.73,1642625046,100.0
 2027-01-01T22:59:04+00:00,1030365348,germany/pro_a,Kirchheim Knights,Giessen 46ers,2027-01-02T17:00:00+00:00,moneyline,,1.23,3.7,1642607269,100.0
 2027-01-01T22:59:04+00:00,1030365348,germany/pro_a,Kirchheim Knights,Giessen 46ers,2027-01-02T17:00:00+00:00,spread,-6.5,1.63,2.14,1642607269,100.0
+2027-01-01T23:29:45+00:00,1030420067,germany/bbl,Hamburg Towers,Bamberg Baskets,2027-01-02T17:30:00+00:00,moneyline,,1.87,1.83,1642625018,89.3
+2027-01-01T23:29:45+00:00,1030420067,germany/bbl,Hamburg Towers,Bamberg Baskets,2027-01-02T17:30:00+00:00,spread,0.5,1.87,1.83,1642625018,89.3
+2027-01-01T23:29:45+00:00,1029153124,greece/gbl,AEK B.C.,AS Karditsas,2027-01-03T11:00:00+00:00,moneyline,,1.46,2.63,1642645383,80.0
+2027-01-01T23:29:45+00:00,1029153124,greece/gbl,AEK B.C.,AS Karditsas,2027-01-03T11:00:00+00:00,spread,-4.5,1.84,1.84,1642645383,80.0
+2027-01-01T23:29:45+00:00,1029153124,greece/gbl,AEK B.C.,AS Karditsas,2027-01-03T11:00:00+00:00,total,151.5,1.82,1.88,1642645383,80.0
+2027-01-01T23:29:45+00:00,1028635239,italy/lega_a,GeVi Napoli,Virtus Bologna,2027-01-03T11:00:00+00:00,moneyline,,2.18,1.65,,38.7
+2027-01-01T23:29:45+00:00,1028635239,italy/lega_a,GeVi Napoli,Virtus Bologna,2027-01-03T11:00:00+00:00,spread,2.5,1.89,1.87,,38.7
+2027-01-01T23:29:45+00:00,1028635239,italy/lega_a,GeVi Napoli,Virtus Bologna,2027-01-03T11:00:00+00:00,total,181.5,1.87,1.83,,38.7
+2027-01-01T23:29:45+00:00,1028750499,spain/liga_acb,Força Lleida CE,Club Basquet Girona 2014,2027-01-03T11:00:00+00:00,moneyline,,1.89,1.87,1642644413,71.7
+2027-01-01T23:29:45+00:00,1028750499,spain/liga_acb,Força Lleida CE,Club Basquet Girona 2014,2027-01-03T11:00:00+00:00,spread,0.5,1.89,1.87,1642644413,71.7
+2027-01-01T23:29:45+00:00,1028750499,spain/liga_acb,Força Lleida CE,Club Basquet Girona 2014,2027-01-03T11:00:00+00:00,total,184.5,1.89,1.81,1642644413,71.7
