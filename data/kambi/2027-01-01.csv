@@ -44,3 +44,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-01T05:22:14+00:00,1029659320,israel/liga_leumit,Elitzur Shomron,Hapoel Haifa BC,2027-01-01T10:30:00+00:00,total,168.5,1.98,1.73,1642564815,100.0
 2027-01-01T05:33:04+00:00,1028927664,aba_league,Borac Čačak,Budućnost Podgorica,2027-01-02T17:00:00+00:00,moneyline,,6.75,1.07,1642607271,89.1
 2027-01-01T05:33:04+00:00,1028927664,aba_league,Borac Čačak,Budućnost Podgorica,2027-01-02T17:00:00+00:00,spread,12.5,2.05,1.68,1642607271,89.1
+2027-01-01T05:43:10+00:00,1028304638,poland/plk,Polski Cukier Start Lublin,Legia Warszawa,2027-01-01T16:30:00+00:00,moneyline,,1.76,1.95,1642669485,94.4
+2027-01-01T05:43:10+00:00,1028304638,poland/plk,Polski Cukier Start Lublin,Legia Warszawa,2027-01-01T16:30:00+00:00,spread,-1.5,1.9,1.81,1642669485,94.4
+2027-01-01T05:43:10+00:00,1028304638,poland/plk,Polski Cukier Start Lublin,Legia Warszawa,2027-01-01T16:30:00+00:00,total,169.5,1.84,1.86,1642669485,94.4
+2027-01-01T05:43:10+00:00,1028660264,turkey/super_league,Tofaş,Bursaspor,2027-01-02T17:30:00+00:00,moneyline,,1.34,2.95,1642666210,100.0
+2027-01-01T05:43:10+00:00,1028660264,turkey/super_league,Tofaş,Bursaspor,2027-01-02T17:30:00+00:00,spread,-6.5,1.87,1.83,1642666210,100.0
+2027-01-01T05:43:10+00:00,1028660264,turkey/super_league,Tofaş,Bursaspor,2027-01-02T17:30:00+00:00,total,167.5,1.87,1.83,1642666210,100.0
