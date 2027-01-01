@@ -239,3 +239,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-01T18:53:44+00:00,1028304670,poland/plk,Arriva Polski Cukier Toruń,Dziki Warszawa,2027-01-02T14:00:00+00:00,spread,5.5,1.84,1.85,,69.8
 2027-01-01T19:09:07+00:00,1030365344,germany/pro_a,Paderborn Baskets,Nuremberg Falcons BC,2027-01-02T18:30:00+00:00,moneyline,,1.42,2.65,1642623919,100.0
 2027-01-01T19:09:07+00:00,1030365344,germany/pro_a,Paderborn Baskets,Nuremberg Falcons BC,2027-01-02T18:30:00+00:00,spread,-4.5,1.8,1.91,1642623919,100.0
+2027-01-01T19:24:17+00:00,1030165154,turkey/tbl,Ankaragucu Mamak,Harem Spor Kulübü,2027-01-02T13:00:00+00:00,moneyline,,2.85,1.37,1642675760,93.3
+2027-01-01T19:24:17+00:00,1030165154,turkey/tbl,Ankaragucu Mamak,Harem Spor Kulübü,2027-01-02T13:00:00+00:00,spread,5.5,1.88,1.82,1642675760,93.3
+2027-01-01T19:24:17+00:00,1030165153,turkey/tbl,OGM Ormanspor,Demir İnşaat Büyükçekmece,2027-01-02T13:00:00+00:00,moneyline,,1.36,2.88,1642694206,85.3
+2027-01-01T19:24:17+00:00,1030165153,turkey/tbl,OGM Ormanspor,Demir İnşaat Büyükçekmece,2027-01-02T13:00:00+00:00,spread,-5.5,1.8,1.9,1642694206,85.3
+2027-01-01T19:24:17+00:00,1030165153,turkey/tbl,OGM Ormanspor,Demir İnşaat Büyükçekmece,2027-01-02T13:00:00+00:00,total,156.5,1.9,1.81,1642694206,85.3
