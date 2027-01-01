@@ -186,3 +186,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-01T14:41:33+00:00,1028304670,poland/plk,Arriva Polski Cukier Toruń,Dziki Warszawa,2027-01-02T14:00:00+00:00,total,174.5,1.84,1.86,,69.8
 2027-01-01T15:07:28+00:00,1028304670,poland/plk,Arriva Polski Cukier Toruń,Dziki Warszawa,2027-01-02T14:00:00+00:00,moneyline,,2.8,1.38,,69.8
 2027-01-01T15:07:28+00:00,1028304670,poland/plk,Arriva Polski Cukier Toruń,Dziki Warszawa,2027-01-02T14:00:00+00:00,spread,5.5,1.85,1.86,,69.8
+2027-01-01T15:33:27+00:00,1028635234,italy/lega_a,Dolomiti Energia Trento,Tezenis Verona,2027-01-02T19:00:00+00:00,moneyline,,1.71,2.08,,61.6
+2027-01-01T15:33:27+00:00,1028635234,italy/lega_a,Dolomiti Energia Trento,Tezenis Verona,2027-01-02T19:00:00+00:00,spread,-2.5,1.94,1.82,,61.6
+2027-01-01T15:33:27+00:00,1028635234,italy/lega_a,Dolomiti Energia Trento,Tezenis Verona,2027-01-02T19:00:00+00:00,total,176.5,1.85,1.85,,61.6
