@@ -78,3 +78,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-01T09:22:22+00:00,1028312518,finland/korisliiga,Kipina,KTP-Basket,2027-01-02T13:00:00+00:00,moneyline,,2.43,1.53,1642575658,100.0
 2027-01-01T09:22:22+00:00,1028312518,finland/korisliiga,Kipina,KTP-Basket,2027-01-02T13:00:00+00:00,spread,3.5,1.92,1.84,1642575658,100.0
 2027-01-01T09:22:22+00:00,1028312518,finland/korisliiga,Kipina,KTP-Basket,2027-01-02T13:00:00+00:00,total,182.5,1.87,1.83,1642575658,100.0
+2027-01-01T09:27:30+00:00,1028293021,austria/obl,WBC Raiffeisen Wels,Pirlo Kufstein Towers,2027-01-02T16:30:00+00:00,moneyline,,1.1,5.75,1642749243,76.7
+2027-01-01T09:27:30+00:00,1028293021,austria/obl,WBC Raiffeisen Wels,Pirlo Kufstein Towers,2027-01-02T16:30:00+00:00,spread,-13.5,1.88,1.82,1642749243,76.7
+2027-01-01T09:27:30+00:00,1028293021,austria/obl,WBC Raiffeisen Wels,Pirlo Kufstein Towers,2027-01-02T16:30:00+00:00,total,170.5,1.85,1.85,1642749243,76.7
+2027-01-01T09:27:30+00:00,1028750491,spain/liga_acb,Monbus Obradoiro,Valencia Basket Club,2027-01-02T17:00:00+00:00,moneyline,,3.85,1.24,,37.8
+2027-01-01T09:27:30+00:00,1028750491,spain/liga_acb,Monbus Obradoiro,Valencia Basket Club,2027-01-02T17:00:00+00:00,spread,8.5,1.93,1.83,,37.8
+2027-01-01T09:27:30+00:00,1028750491,spain/liga_acb,Monbus Obradoiro,Valencia Basket Club,2027-01-02T17:00:00+00:00,total,185.5,1.81,1.89,,37.8
