@@ -156,3 +156,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-01T12:08:07+00:00,1028304668,poland/plk,Górnik Zamek Książ Wałbrzych,Energa Icon Sea Czarni Słupsk,2027-01-02T11:30:00+00:00,spread,-10.5,1.78,1.93,,66.5
 2027-01-01T12:08:07+00:00,1028304668,poland/plk,Górnik Zamek Książ Wałbrzych,Energa Icon Sea Czarni Słupsk,2027-01-02T11:30:00+00:00,total,166.5,1.85,1.85,,66.5
 2027-01-01T12:49:09+00:00,1028304668,poland/plk,Górnik Zamek Książ Wałbrzych,Energa Icon Sea Czarni Słupsk,2027-01-02T11:30:00+00:00,total,167.5,1.83,1.87,,66.5
+2027-01-01T13:09:28+00:00,1030165153,turkey/tbl,OGM Ormanspor,Demir İnşaat Büyükçekmece,2027-01-02T13:00:00+00:00,moneyline,,1.58,2.23,1642694206,85.3
+2027-01-01T13:09:28+00:00,1030165153,turkey/tbl,OGM Ormanspor,Demir İnşaat Büyükçekmece,2027-01-02T13:00:00+00:00,spread,-2.5,1.8,1.91,1642694206,85.3
+2027-01-01T13:09:28+00:00,1030165153,turkey/tbl,OGM Ormanspor,Demir İnşaat Büyükçekmece,2027-01-02T13:00:00+00:00,total,158.5,1.87,1.83,1642694206,85.3
