@@ -259,3 +259,12 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T12:15:35+00:00,1028697534,spain/leb_oro,Oviedo CB,CDE Albacete Basket,2027-01-03T11:30:00+00:00,total,159.5,1.79,1.85,1642644424,100.0
 2027-01-02T12:15:35+00:00,1028660270,turkey/super_league,Fenerbahce SK,Galatasaray S.K.,2027-01-02T12:30:00+00:00,spread,-9.5,1.85,1.85,1642668504,100.0
 2027-01-02T12:15:35+00:00,1028660270,turkey/super_league,Fenerbahce SK,Galatasaray S.K.,2027-01-02T12:30:00+00:00,total,166.5,1.85,1.85,1642668504,100.0
+2027-01-02T12:20:50+00:00,1028635239,italy/lega_a,GeVi Napoli,Virtus Bologna,2027-01-03T11:00:00+00:00,moneyline,,2.18,1.65,1642644416,100.0
+2027-01-02T12:20:50+00:00,1028635239,italy/lega_a,GeVi Napoli,Virtus Bologna,2027-01-03T11:00:00+00:00,spread,2.5,1.89,1.87,1642644416,100.0
+2027-01-02T12:20:50+00:00,1028635239,italy/lega_a,GeVi Napoli,Virtus Bologna,2027-01-03T11:00:00+00:00,total,181.5,1.87,1.83,1642644416,100.0
+2027-01-02T12:20:50+00:00,1028635237,italy/lega_a,Umana Reyer Venezia,APU Old Wild West Udine,2027-01-03T17:00:00+00:00,moneyline,,1.35,3.1,1642655887,100.0
+2027-01-02T12:20:50+00:00,1028635237,italy/lega_a,Umana Reyer Venezia,APU Old Wild West Udine,2027-01-03T17:00:00+00:00,spread,-6.5,1.9,1.86,1642655887,100.0
+2027-01-02T12:20:50+00:00,1028635237,italy/lega_a,Umana Reyer Venezia,APU Old Wild West Udine,2027-01-03T17:00:00+00:00,total,167.5,1.82,1.88,1642655887,100.0
+2027-01-02T12:20:50+00:00,1030165160,turkey/tbl,Gaziantep Basketbol,Keçiören Belediyesi,2027-01-03T12:00:00+00:00,moneyline,,1.12,5.3,1642694213,84.8
+2027-01-02T12:20:50+00:00,1030165160,turkey/tbl,Gaziantep Basketbol,Keçiören Belediyesi,2027-01-03T12:00:00+00:00,spread,-12.5,1.89,1.81,1642694213,84.8
+2027-01-02T12:20:50+00:00,1030165160,turkey/tbl,Gaziantep Basketbol,Keçiören Belediyesi,2027-01-03T12:00:00+00:00,total,162.5,1.91,1.8,1642694213,84.8
