@@ -474,3 +474,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T16:08:50+00:00,1028302850,norway/blno,Gimle BBK,Ammerud Basket,2027-01-02T17:00:00+00:00,moneyline,,1.08,6.5,1642623893,100.0
 2027-01-02T16:08:50+00:00,1028302850,norway/blno,Gimle BBK,Ammerud Basket,2027-01-02T17:00:00+00:00,spread,-14.5,1.8,1.91,1642623893,100.0
 2027-01-02T16:08:50+00:00,1028302850,norway/blno,Gimle BBK,Ammerud Basket,2027-01-02T17:00:00+00:00,total,184.5,1.86,1.84,1642623893,100.0
+2027-01-02T16:14:19+00:00,1028293024,austria/obl,Allianz Swans Gmunden,Basketclubs Vienna,2027-01-02T16:30:00+00:00,spread,-19.5,1.91,1.8,,43.9
+2027-01-02T16:14:19+00:00,1028293024,austria/obl,Allianz Swans Gmunden,Basketclubs Vienna,2027-01-02T16:30:00+00:00,total,167.5,1.9,1.81,,43.9
