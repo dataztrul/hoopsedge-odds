@@ -356,3 +356,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T13:56:10+00:00,1030165155,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Cedi Osman Basketbol,2027-01-03T13:30:00+00:00,moneyline,,1.16,4.5,1642669459,76.2
 2027-01-02T13:56:10+00:00,1030165155,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Cedi Osman Basketbol,2027-01-03T13:30:00+00:00,spread,-10.5,1.86,1.84,1642669459,76.2
 2027-01-02T13:56:10+00:00,1030165155,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Cedi Osman Basketbol,2027-01-03T13:30:00+00:00,total,164.5,1.83,1.87,1642669459,76.2
+2027-01-02T14:01:25+00:00,1028312592,finland/korisliiga,Kouvot,Korihait,2027-01-02T14:08:00+00:00,moneyline,,2.43,1.53,1642605959,100.0
+2027-01-02T14:01:25+00:00,1028312592,finland/korisliiga,Kouvot,Korihait,2027-01-02T14:08:00+00:00,spread,3.5,1.93,1.83,1642605959,100.0
