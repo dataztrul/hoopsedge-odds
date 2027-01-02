@@ -84,3 +84,17 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T05:18:44+00:00,1028635507,italy/serie_a2,Reale Mutua Torino,IVPC Del Fes Avellino,2027-01-03T17:00:00+00:00,moneyline,,2.2,1.55,1642748476,100.0
 2027-01-02T05:18:44+00:00,1028635507,italy/serie_a2,Reale Mutua Torino,IVPC Del Fes Avellino,2027-01-03T17:00:00+00:00,spread,2.5,1.87,1.78,1642748476,100.0
 2027-01-02T05:18:44+00:00,1028635507,italy/serie_a2,Reale Mutua Torino,IVPC Del Fes Avellino,2027-01-03T17:00:00+00:00,total,149.5,1.85,1.79,1642748476,100.0
+2027-01-02T05:28:56+00:00,1028635237,italy/lega_a,Umana Reyer Venezia,APU Old Wild West Udine,2027-01-03T17:00:00+00:00,moneyline,,1.35,3.1,,41.4
+2027-01-02T05:28:56+00:00,1028635237,italy/lega_a,Umana Reyer Venezia,APU Old Wild West Udine,2027-01-03T17:00:00+00:00,spread,-6.5,1.9,1.86,,41.4
+2027-01-02T05:28:56+00:00,1028635237,italy/lega_a,Umana Reyer Venezia,APU Old Wild West Udine,2027-01-03T17:00:00+00:00,total,167.5,1.82,1.88,,41.4
+2027-01-02T05:28:56+00:00,1028635495,italy/serie_a2,Giorgio Tesi Group Pistoia,Unieuro Forlì,2027-01-03T17:00:00+00:00,moneyline,,1.36,2.75,1642748479,100.0
+2027-01-02T05:28:56+00:00,1028635495,italy/serie_a2,Giorgio Tesi Group Pistoia,Unieuro Forlì,2027-01-03T17:00:00+00:00,spread,-5.5,1.82,1.82,1642748479,100.0
+2027-01-02T05:28:56+00:00,1028635495,italy/serie_a2,Giorgio Tesi Group Pistoia,Unieuro Forlì,2027-01-03T17:00:00+00:00,total,154.5,1.84,1.8,1642748479,100.0
+2027-01-02T05:28:56+00:00,1028635507,italy/serie_a2,Reale Mutua Torino,IVPC Del Fes Avellino,2027-01-03T17:00:00+00:00,moneyline,,2.0,1.67,1642748476,100.0
+2027-01-02T05:28:56+00:00,1028635507,italy/serie_a2,Reale Mutua Torino,IVPC Del Fes Avellino,2027-01-03T17:00:00+00:00,spread,1.5,1.85,1.79,1642748476,100.0
+2027-01-02T05:28:56+00:00,1028635505,italy/serie_a2,Virtus Ruvo di Puglia,Rinascita Basket Rimini,2027-01-03T17:00:00+00:00,moneyline,,4.6,1.13,1642748709,87.9
+2027-01-02T05:28:56+00:00,1028635505,italy/serie_a2,Virtus Ruvo di Puglia,Rinascita Basket Rimini,2027-01-03T17:00:00+00:00,spread,10.5,1.84,1.8,1642748709,87.9
+2027-01-02T05:28:56+00:00,1028635505,italy/serie_a2,Virtus Ruvo di Puglia,Rinascita Basket Rimini,2027-01-03T17:00:00+00:00,total,158.5,1.82,1.82,1642748709,87.9
+2027-01-02T05:28:56+00:00,1028750480,spain/liga_acb,Casademont Zaragoza,BAXI Manresa,2027-01-03T17:00:00+00:00,moneyline,,1.44,2.7,,50.9
+2027-01-02T05:28:56+00:00,1028750480,spain/liga_acb,Casademont Zaragoza,BAXI Manresa,2027-01-03T17:00:00+00:00,spread,-5.5,1.92,1.84,,50.9
+2027-01-02T05:28:56+00:00,1028750480,spain/liga_acb,Casademont Zaragoza,BAXI Manresa,2027-01-03T17:00:00+00:00,total,183.5,1.87,1.83,,50.9
