@@ -111,3 +111,5 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T07:22:16+00:00,1029153056,greece/gbl,Panathinaikos,Olympiacos BC,2027-01-03T19:00:00+00:00,total,160.5,1.89,1.81,1642663329,95.0
 2027-01-02T07:53:08+00:00,1028660257,turkey/super_league,Esenler Erokspor,Yukatel Merkezefendi Belediyesi Denizli Basket,2027-01-02T10:00:00+00:00,total,170.5,1.96,1.75,1642666212,100.0
 2027-01-02T07:53:08+00:00,1028660270,turkey/super_league,Fenerbahce SK,Galatasaray S.K.,2027-01-02T12:30:00+00:00,total,160.5,1.6,2.2,1642668504,100.0
+2027-01-02T08:03:21+00:00,1028312590,finland/korisliiga,Kauhajoki,Bisons Loimaa,2027-01-02T16:00:00+00:00,moneyline,,1.13,5.5,1642610916,100.0
+2027-01-02T08:03:21+00:00,1028312590,finland/korisliiga,Kauhajoki,Bisons Loimaa,2027-01-02T16:00:00+00:00,spread,-12.5,1.93,1.83,1642610916,100.0
