@@ -439,3 +439,11 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T15:21:26+00:00,1028646329,germany/bbl,Rostock Seawolves,Baskets Bonn,2027-01-02T19:00:00+00:00,spread,-3.5,1.86,1.84,1642628563,100.0
 2027-01-02T15:26:41+00:00,1028312590,finland/korisliiga,Kauhajoki,Bisons Loimaa,2027-01-02T16:00:00+00:00,moneyline,,1.3,3.35,1642610916,100.0
 2027-01-02T15:26:41+00:00,1028312590,finland/korisliiga,Kauhajoki,Bisons Loimaa,2027-01-02T16:00:00+00:00,spread,-7.5,1.94,1.82,1642610916,100.0
+2027-01-02T15:31:56+00:00,1028293052,austria/obl,Xion Dukes Klosterneuburg,UBSC Graz,2027-01-02T16:30:00+00:00,moneyline,,1.19,4.2,1642748702,100.0
+2027-01-02T15:31:56+00:00,1028293052,austria/obl,Xion Dukes Klosterneuburg,UBSC Graz,2027-01-02T16:30:00+00:00,spread,-9.5,1.79,1.92,1642748702,100.0
+2027-01-02T15:31:56+00:00,1030286057,portugal/proliga,Galitos Barreiro,S.C. Lusitânia EXPERT,2027-01-03T15:00:00+00:00,moneyline,,1.38,2.75,1642645442,92.9
+2027-01-02T15:31:56+00:00,1030286057,portugal/proliga,Galitos Barreiro,S.C. Lusitânia EXPERT,2027-01-03T15:00:00+00:00,spread,-5.5,1.87,1.83,1642645442,92.9
+2027-01-02T15:31:56+00:00,1030286057,portugal/proliga,Galitos Barreiro,S.C. Lusitânia EXPERT,2027-01-03T15:00:00+00:00,total,152.5,1.92,1.78,1642645442,92.9
+2027-01-02T15:31:56+00:00,1028660268,turkey/super_league,Trabzonspor BK,Cayirova Belediyesi,2027-01-03T15:00:00+00:00,moneyline,,1.68,2.06,1642663375,100.0
+2027-01-02T15:31:56+00:00,1028660268,turkey/super_league,Trabzonspor BK,Cayirova Belediyesi,2027-01-03T15:00:00+00:00,spread,-1.5,1.79,1.91,1642663375,100.0
+2027-01-02T15:31:56+00:00,1028660268,turkey/super_league,Trabzonspor BK,Cayirova Belediyesi,2027-01-03T15:00:00+00:00,total,167.5,1.87,1.83,1642663375,100.0
