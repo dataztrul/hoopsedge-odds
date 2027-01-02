@@ -505,3 +505,15 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T16:40:32+00:00,1028293010,austria/obl,Arkadia Traiskirchen Lions,SKN St. Pölten,2027-01-02T17:00:00+00:00,spread,-20.5,1.6,2.18,1642748474,100.0
 2027-01-02T16:40:32+00:00,1028280732,czech_republic/nbl,Hradec Kralove,BK Opava,2027-01-02T17:00:00+00:00,moneyline,,1.8,1.91,1642607268,100.0
 2027-01-02T16:40:32+00:00,1028280732,czech_republic/nbl,Hradec Kralove,BK Opava,2027-01-02T17:00:00+00:00,spread,-0.5,1.8,1.91,1642607268,100.0
+2027-01-02T16:45:59+00:00,1028927664,aba_league,Borac Čačak,Budućnost Podgorica,2027-01-02T17:00:00+00:00,moneyline,,8.0,1.04,1642607271,89.1
+2027-01-02T16:45:59+00:00,1028927664,aba_league,Borac Čačak,Budućnost Podgorica,2027-01-02T17:00:00+00:00,spread,15.5,1.86,1.84,1642607271,89.1
+2027-01-02T16:45:59+00:00,1028927664,aba_league,Borac Čačak,Budućnost Podgorica,2027-01-02T17:00:00+00:00,total,168.5,1.86,1.84,1642607271,89.1
+2027-01-02T16:45:59+00:00,1028293010,austria/obl,Arkadia Traiskirchen Lions,SKN St. Pölten,2027-01-02T17:00:00+00:00,moneyline,,1.01,21.0,1642748474,100.0
+2027-01-02T16:45:59+00:00,1028293010,austria/obl,Arkadia Traiskirchen Lions,SKN St. Pölten,2027-01-02T17:00:00+00:00,spread,-23.5,1.77,1.94,1642748474,100.0
+2027-01-02T16:45:59+00:00,1028293010,austria/obl,Arkadia Traiskirchen Lions,SKN St. Pölten,2027-01-02T17:00:00+00:00,total,170.5,1.91,1.79,1642748474,100.0
+2027-01-02T16:45:59+00:00,1028312583,finland/korisliiga,Helsinki Seagulls,Tampereen Pyrintö,2027-01-02T17:00:00+00:00,moneyline,,1.42,2.8,1642623898,100.0
+2027-01-02T16:45:59+00:00,1028312583,finland/korisliiga,Helsinki Seagulls,Tampereen Pyrintö,2027-01-02T17:00:00+00:00,spread,-5.5,1.93,1.83,1642623898,100.0
+2027-01-02T16:45:59+00:00,1028312583,finland/korisliiga,Helsinki Seagulls,Tampereen Pyrintö,2027-01-02T17:00:00+00:00,total,159.5,1.83,1.87,1642623898,100.0
+2027-01-02T16:45:59+00:00,1030276340,slovakia/extraliga,BC Prievidza,MBK Handlová,2027-01-02T17:00:00+00:00,moneyline,,1.23,3.7,1642623891,100.0
+2027-01-02T16:45:59+00:00,1030276340,slovakia/extraliga,BC Prievidza,MBK Handlová,2027-01-02T17:00:00+00:00,spread,-8.5,1.82,1.88,1642623891,100.0
+2027-01-02T16:45:59+00:00,1030276340,slovakia/extraliga,BC Prievidza,MBK Handlová,2027-01-02T17:00:00+00:00,total,162.5,1.86,1.84,1642623891,100.0
