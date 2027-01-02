@@ -367,3 +367,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T14:28:30+00:00,1028927733,aba_league,FMP Beograd,BC Slovan Bratislava,2027-01-02T19:00:00+00:00,moneyline,,2.14,1.63,1642625046,100.0
 2027-01-02T14:28:30+00:00,1028927733,aba_league,FMP Beograd,BC Slovan Bratislava,2027-01-02T19:00:00+00:00,spread,2.5,1.84,1.87,1642625046,100.0
 2027-01-02T14:28:30+00:00,1028927733,aba_league,FMP Beograd,BC Slovan Bratislava,2027-01-02T19:00:00+00:00,total,155.5,1.86,1.84,1642625046,100.0
+2027-01-02T14:33:44+00:00,1028280728,czech_republic/nbl,BK Pardubice,USK Praha,2027-01-02T15:00:00+00:00,moneyline,,1.1,5.6,1642606032,86.8
+2027-01-02T14:33:44+00:00,1028280728,czech_republic/nbl,BK Pardubice,USK Praha,2027-01-02T15:00:00+00:00,spread,-13.5,1.89,1.81,1642606032,86.8
+2027-01-02T14:33:44+00:00,1028280724,czech_republic/nbl,BK Olomoucko,Basket Brno,2027-01-03T16:00:00+00:00,moneyline,,4.4,1.17,1642666140,76.9
+2027-01-02T14:33:44+00:00,1028280724,czech_republic/nbl,BK Olomoucko,Basket Brno,2027-01-03T16:00:00+00:00,spread,10.5,1.81,1.89,1642666140,76.9
+2027-01-02T14:33:44+00:00,1028280724,czech_republic/nbl,BK Olomoucko,Basket Brno,2027-01-03T16:00:00+00:00,total,160.5,1.83,1.87,1642666140,76.9
