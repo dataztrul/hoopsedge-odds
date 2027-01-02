@@ -326,3 +326,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T13:24:24+00:00,1030165156,turkey/tbl,Kahramanmaras Istiklal,Goztepe SK,2027-01-02T13:30:00+00:00,spread,-3.5,1.8,1.9,1642675756,100.0
 2027-01-02T13:24:24+00:00,1030165156,turkey/tbl,Kahramanmaras Istiklal,Goztepe SK,2027-01-02T13:30:00+00:00,total,161.5,1.87,1.83,1642675756,100.0
 2027-01-02T13:29:39+00:00,1030323596,germany/pro_a,VfL SparkassenStars Bochum,RheinStars Köln,2027-01-02T18:00:00+00:00,total,164.5,2.1,1.65,1642610962,86.7
+2027-01-02T13:35:07+00:00,1030165155,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Cedi Osman Basketbol,2027-01-03T13:30:00+00:00,moneyline,,1.34,3.0,1642669459,76.2
+2027-01-02T13:35:07+00:00,1030165155,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Cedi Osman Basketbol,2027-01-03T13:30:00+00:00,spread,-6.5,1.87,1.83,1642669459,76.2
+2027-01-02T13:35:07+00:00,1030165155,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Cedi Osman Basketbol,2027-01-03T13:30:00+00:00,total,164.5,1.88,1.82,1642669459,76.2
+2027-01-02T13:35:07+00:00,1030165161,turkey/tbl,Fenerbache Koleji,Balikesir Buyuksehir Belediyespor,2027-01-03T13:30:00+00:00,moneyline,,1.7,2.02,1642675759,76.0
+2027-01-02T13:35:07+00:00,1030165161,turkey/tbl,Fenerbache Koleji,Balikesir Buyuksehir Belediyespor,2027-01-03T13:30:00+00:00,spread,-1.5,1.82,1.89,1642675759,76.0
+2027-01-02T13:35:07+00:00,1030165161,turkey/tbl,Fenerbache Koleji,Balikesir Buyuksehir Belediyespor,2027-01-03T13:30:00+00:00,total,156.5,1.87,1.83,1642675759,76.0
