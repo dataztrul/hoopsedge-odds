@@ -221,3 +221,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T11:28:09+00:00,1030072376,aba_league,Mega Bemax,Universitatea Cluj-Napoca,2027-01-03T11:00:00+00:00,moneyline,,2.88,1.37,1642668572,84.8
 2027-01-02T11:28:09+00:00,1030072376,aba_league,Mega Bemax,Universitatea Cluj-Napoca,2027-01-03T11:00:00+00:00,spread,5.5,1.89,1.81,1642668572,84.8
 2027-01-02T11:28:09+00:00,1030072376,aba_league,Mega Bemax,Universitatea Cluj-Napoca,2027-01-03T11:00:00+00:00,total,179.5,1.85,1.85,1642668572,84.8
+2027-01-02T11:33:23+00:00,1028660270,turkey/super_league,Fenerbahce SK,Galatasaray S.K.,2027-01-02T12:30:00+00:00,moneyline,,1.22,3.8,1642668504,100.0
+2027-01-02T11:33:23+00:00,1028660270,turkey/super_league,Fenerbahce SK,Galatasaray S.K.,2027-01-02T12:30:00+00:00,spread,-8.5,1.8,1.9,1642668504,100.0
+2027-01-02T11:33:23+00:00,1028660270,turkey/super_league,Fenerbahce SK,Galatasaray S.K.,2027-01-02T12:30:00+00:00,total,165.5,1.86,1.84,1642668504,100.0
