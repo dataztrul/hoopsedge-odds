@@ -103,3 +103,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T05:39:09+00:00,1028635499,italy/serie_a2,Real Sebastiani Rieti,Tramec Cento,2027-01-03T17:00:00+00:00,total,154.5,1.84,1.8,1642748478,79.4
 2027-01-02T05:39:09+00:00,1028635491,italy/serie_a2,Urania Milano,Carpegna Prosciutto Basket Pesaro,2027-01-03T17:00:00+00:00,moneyline,,1.6,2.12,1642748710,90.0
 2027-01-02T05:39:09+00:00,1028635491,italy/serie_a2,Urania Milano,Carpegna Prosciutto Basket Pesaro,2027-01-03T17:00:00+00:00,spread,-1.5,1.71,1.95,1642748710,90.0
+2027-01-02T07:11:50+00:00,1030430856,spain/liga_acb,FC Barcelona,Saski Baskonia,2027-01-03T18:00:00+00:00,moneyline,,1.53,2.45,,48.6
+2027-01-02T07:11:50+00:00,1030430856,spain/liga_acb,FC Barcelona,Saski Baskonia,2027-01-03T18:00:00+00:00,spread,-3.5,1.83,1.93,,48.6
+2027-01-02T07:11:50+00:00,1030430856,spain/liga_acb,FC Barcelona,Saski Baskonia,2027-01-03T18:00:00+00:00,total,182.5,1.89,1.81,,48.6
