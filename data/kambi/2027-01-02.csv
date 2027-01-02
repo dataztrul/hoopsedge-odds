@@ -562,3 +562,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T17:22:56+00:00,1028803964,united_kingdom/super_league_basketball,London Lions,Sheffield Sharks,2027-01-02T18:00:00+00:00,moneyline,,1.22,3.8,1642623914,100.0
 2027-01-02T17:22:56+00:00,1028803964,united_kingdom/super_league_basketball,London Lions,Sheffield Sharks,2027-01-02T18:00:00+00:00,spread,-6.5,1.63,2.15,1642623914,100.0
 2027-01-02T17:22:56+00:00,1028803964,united_kingdom/super_league_basketball,London Lions,Sheffield Sharks,2027-01-02T18:00:00+00:00,total,156.5,1.92,1.78,1642623914,100.0
+2027-01-02T17:28:11+00:00,1028495848,spain/liga_femenina__w_,ADB Araski (W),Celta Baloncesto (W),2027-01-03T17:00:00+00:00,moneyline,,1.81,1.89,1642663316,87.5
+2027-01-02T17:28:11+00:00,1028495848,spain/liga_femenina__w_,ADB Araski (W),Celta Baloncesto (W),2027-01-03T17:00:00+00:00,spread,0.5,1.81,1.89,1642663316,87.5
+2027-01-02T17:28:11+00:00,1028495848,spain/liga_femenina__w_,ADB Araski (W),Celta Baloncesto (W),2027-01-03T17:00:00+00:00,total,144.5,1.86,1.84,1642663316,87.5
