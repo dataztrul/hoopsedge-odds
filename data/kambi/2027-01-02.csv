@@ -631,3 +631,33 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T21:09:02+00:00,1028562662,euroleague,Žalgiris Kaunas,Paris Basket,2027-01-07T18:00:00+00:00,spread,-4.5,1.85,1.96,,0.0
 2027-01-02T21:09:02+00:00,1028562662,euroleague,Žalgiris Kaunas,Paris Basket,2027-01-07T18:00:00+00:00,total,181.5,1.89,1.91,,0.0
 2027-01-02T21:09:02+00:00,1028646325,germany/bbl,Science City Jena,Alba Berlin,2027-01-03T17:00:00+00:00,total,169.5,1.72,2.0,1642663322,72.6
+2027-01-02T21:24:17+00:00,1028562656,euroleague,FC Barcelona,Besiktas,2027-01-06T19:30:00+00:00,moneyline,,1.3,3.4,,0.0
+2027-01-02T21:24:17+00:00,1028562656,euroleague,FC Barcelona,Besiktas,2027-01-06T19:30:00+00:00,spread,-7.5,1.89,1.91,,0.0
+2027-01-02T21:24:17+00:00,1028562656,euroleague,FC Barcelona,Besiktas,2027-01-06T19:30:00+00:00,total,178.5,1.94,1.87,,0.0
+2027-01-02T21:24:17+00:00,1028562652,euroleague,Maccabi Tel Aviv,Panathinaikos,2027-01-07T17:20:00+00:00,spread,7.5,1.86,1.94,,0.0
+2027-01-02T21:24:17+00:00,1028562652,euroleague,Maccabi Tel Aviv,Panathinaikos,2027-01-07T17:20:00+00:00,total,169.5,1.89,1.91,,0.0
+2027-01-02T21:24:17+00:00,1028562660,euroleague,Anadolu Efes,Fenerbahce SK,2027-01-07T17:30:00+00:00,moneyline,,2.08,1.74,,0.0
+2027-01-02T21:24:17+00:00,1028562660,euroleague,Anadolu Efes,Fenerbahce SK,2027-01-07T17:30:00+00:00,spread,1.5,1.93,1.87,,0.0
+2027-01-02T21:24:17+00:00,1028562662,euroleague,Žalgiris Kaunas,Paris Basket,2027-01-07T18:00:00+00:00,total,181.5,1.88,1.92,,0.0
+2027-01-02T21:24:17+00:00,1028562999,euroleague,Valencia Basket Club,Partizan Belgrade,2027-01-07T19:30:00+00:00,moneyline,,1.3,3.55,,0.0
+2027-01-02T21:24:17+00:00,1028562999,euroleague,Valencia Basket Club,Partizan Belgrade,2027-01-07T19:30:00+00:00,spread,-7.5,1.88,1.92,,0.0
+2027-01-02T21:24:17+00:00,1028562999,euroleague,Valencia Basket Club,Partizan Belgrade,2027-01-07T19:30:00+00:00,total,172.5,1.89,1.91,,0.0
+2027-01-02T21:24:17+00:00,1028562996,euroleague,Milano,Hapoel Tel Aviv,2027-01-07T19:30:00+00:00,moneyline,,1.58,2.38,,0.0
+2027-01-02T21:24:17+00:00,1028562996,euroleague,Milano,Hapoel Tel Aviv,2027-01-07T19:30:00+00:00,spread,-3.5,1.93,1.87,,0.0
+2027-01-02T21:24:17+00:00,1028562996,euroleague,Milano,Hapoel Tel Aviv,2027-01-07T19:30:00+00:00,total,169.5,1.91,1.89,,0.0
+2027-01-02T21:24:17+00:00,1028562976,euroleague,Real Madrid Baloncesto,Olympiacos BC,2027-01-07T19:45:00+00:00,moneyline,,2.02,1.8,,0.0
+2027-01-02T21:24:17+00:00,1028562976,euroleague,Real Madrid Baloncesto,Olympiacos BC,2027-01-07T19:45:00+00:00,spread,1.5,1.88,1.92,,0.0
+2027-01-02T21:24:17+00:00,1028562976,euroleague,Real Madrid Baloncesto,Olympiacos BC,2027-01-07T19:45:00+00:00,total,179.5,1.87,1.93,,0.0
+2027-01-02T21:24:17+00:00,1028563006,euroleague,BC Dubai,FC Bayern München,2027-01-08T16:00:00+00:00,moneyline,,1.13,5.8,,0.0
+2027-01-02T21:24:17+00:00,1028563006,euroleague,BC Dubai,FC Bayern München,2027-01-08T16:00:00+00:00,spread,-12.5,1.9,1.9,,0.0
+2027-01-02T21:24:17+00:00,1028563006,euroleague,BC Dubai,FC Bayern München,2027-01-08T16:00:00+00:00,total,176.5,1.93,1.87,,0.0
+2027-01-02T21:24:17+00:00,1028563008,euroleague,KK Crvena Zvezda Belgrade,ASVEL Lyon-Villeurbanne,2027-01-08T19:00:00+00:00,moneyline,,1.13,6.0,,0.0
+2027-01-02T21:24:17+00:00,1028563008,euroleague,KK Crvena Zvezda Belgrade,ASVEL Lyon-Villeurbanne,2027-01-08T19:00:00+00:00,spread,-12.5,1.85,1.95,,0.0
+2027-01-02T21:24:17+00:00,1028563008,euroleague,KK Crvena Zvezda Belgrade,ASVEL Lyon-Villeurbanne,2027-01-08T19:00:00+00:00,total,176.5,1.87,1.93,,0.0
+2027-01-02T21:24:17+00:00,1029316015,euroleague,Saski Baskonia,Virtus Bologna,2027-01-08T19:30:00+00:00,moneyline,,2.04,1.78,,0.0
+2027-01-02T21:24:17+00:00,1029316015,euroleague,Saski Baskonia,Virtus Bologna,2027-01-08T19:30:00+00:00,spread,1.5,1.9,1.9,,0.0
+2027-01-02T21:24:17+00:00,1029316015,euroleague,Saski Baskonia,Virtus Bologna,2027-01-08T19:30:00+00:00,total,176.5,1.87,1.93,,0.0
+2027-01-02T21:24:17+00:00,1028300979,denmark/basketligaen,Bakken Bears,Team Fog Næstved,2027-01-03T13:00:00+00:00,moneyline,,1.19,4.1,1642645402,95.5
+2027-01-02T21:24:17+00:00,1028300979,denmark/basketligaen,Bakken Bears,Team Fog Næstved,2027-01-03T13:00:00+00:00,spread,-7.5,1.6,2.18,1642645402,95.5
+2027-01-02T21:24:17+00:00,1028300972,denmark/basketligaen,EBAA,Randers Cimbria,2027-01-03T15:30:00+00:00,spread,17.5,1.89,1.81,,67.6
+2027-01-02T21:24:17+00:00,1028300972,denmark/basketligaen,EBAA,Randers Cimbria,2027-01-03T15:30:00+00:00,total,173.5,1.66,2.1,,67.6
