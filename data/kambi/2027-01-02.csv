@@ -193,3 +193,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T10:45:50+00:00,1028660260,turkey/super_league,Aliaga Petkim Spor,Besiktas,2027-01-03T10:00:00+00:00,moneyline,,2.65,1.42,1642668503,100.0
 2027-01-02T10:45:50+00:00,1028660260,turkey/super_league,Aliaga Petkim Spor,Besiktas,2027-01-03T10:00:00+00:00,spread,5.5,1.8,1.9,1642668503,100.0
 2027-01-02T10:45:50+00:00,1028660260,turkey/super_league,Aliaga Petkim Spor,Besiktas,2027-01-03T10:00:00+00:00,total,168.5,1.88,1.82,1642668503,100.0
+2027-01-02T10:51:03+00:00,1028495820,spain/liga_femenina__w_,Valencia BC (W),Spar Citylift Girona (W),2027-01-03T11:00:00+00:00,moneyline,,1.28,3.3,1642644413,100.0
+2027-01-02T10:51:03+00:00,1028495820,spain/liga_femenina__w_,Valencia BC (W),Spar Citylift Girona (W),2027-01-03T11:00:00+00:00,spread,-7.5,1.89,1.81,1642644413,100.0
+2027-01-02T10:51:03+00:00,1028495820,spain/liga_femenina__w_,Valencia BC (W),Spar Citylift Girona (W),2027-01-03T11:00:00+00:00,total,151.5,1.87,1.83,1642644413,100.0
