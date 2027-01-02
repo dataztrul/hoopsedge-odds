@@ -28,3 +28,10 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T03:05:27+00:00,1028312586,finland/korisliiga,Tapiolan Honka,Lahti Basketball,2027-01-03T15:00:00+00:00,total,181.5,1.87,1.84,1642655832,82.0
 2027-01-02T03:20:39+00:00,1028300974,denmark/basketligaen,Vaerlose,Svendborg Rabbits,2027-01-03T15:00:00+00:00,spread,18.5,1.87,1.83,1642655840,100.0
 2027-01-02T03:20:39+00:00,1028312586,finland/korisliiga,Tapiolan Honka,Lahti Basketball,2027-01-03T15:00:00+00:00,total,180.5,1.9,1.81,1642655832,82.0
+2027-01-02T03:35:51+00:00,1028300972,denmark/basketligaen,EBAA,Randers Cimbria,2027-01-03T15:30:00+00:00,moneyline,,8.5,1.03,,67.6
+2027-01-02T03:35:51+00:00,1028300972,denmark/basketligaen,EBAA,Randers Cimbria,2027-01-03T15:30:00+00:00,spread,17.5,1.84,1.86,,67.6
+2027-01-02T03:35:51+00:00,1028300972,denmark/basketligaen,EBAA,Randers Cimbria,2027-01-03T15:30:00+00:00,total,173.5,1.85,1.85,,67.6
+2027-01-02T03:35:51+00:00,1029153048,greece/gbl,Doxa Lefkadas,Maroussi,2027-01-03T15:00:00+00:00,moneyline,,2.02,1.76,1642645468,100.0
+2027-01-02T03:35:51+00:00,1029153048,greece/gbl,Doxa Lefkadas,Maroussi,2027-01-03T15:00:00+00:00,spread,1.5,1.84,1.84,1642645468,100.0
+2027-01-02T03:35:51+00:00,1029153048,greece/gbl,Doxa Lefkadas,Maroussi,2027-01-03T15:00:00+00:00,total,161.5,1.88,1.82,1642645468,100.0
+2027-01-02T03:35:51+00:00,1028803956,united_kingdom/super_league_basketball,Manchester Basketball,Leicester Riders,2027-01-03T15:00:00+00:00,total,169.5,1.65,2.1,1642645458,100.0
