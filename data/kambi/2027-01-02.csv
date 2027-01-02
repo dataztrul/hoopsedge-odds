@@ -174,3 +174,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T10:03:52+00:00,1029590536,france/elite,Nancy SLUC,Bourg-en-Bresse,2027-01-03T16:00:00+00:00,moneyline,,1.95,1.81,,40.3
 2027-01-02T10:03:52+00:00,1029590536,france/elite,Nancy SLUC,Bourg-en-Bresse,2027-01-03T16:00:00+00:00,spread,1.5,1.82,1.95,,40.3
 2027-01-02T10:03:52+00:00,1029590536,france/elite,Nancy SLUC,Bourg-en-Bresse,2027-01-03T16:00:00+00:00,total,169.5,1.84,1.86,,40.3
+2027-01-02T10:19:30+00:00,1029590536,france/elite,Nancy SLUC,Bourg-en-Bresse,2027-01-03T16:00:00+00:00,moneyline,,1.95,1.81,1642645909,88.5
+2027-01-02T10:19:30+00:00,1029590536,france/elite,Nancy SLUC,Bourg-en-Bresse,2027-01-03T16:00:00+00:00,spread,1.5,1.82,1.95,1642645909,88.5
+2027-01-02T10:19:30+00:00,1029590536,france/elite,Nancy SLUC,Bourg-en-Bresse,2027-01-03T16:00:00+00:00,total,169.5,1.84,1.86,1642645909,88.5
