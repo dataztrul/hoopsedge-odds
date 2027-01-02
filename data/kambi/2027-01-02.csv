@@ -399,3 +399,18 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T14:54:55+00:00,1030365347,germany/pro_a,Crailsheim Merlins,Medi Bayreuth,2027-01-03T14:30:00+00:00,total,162.5,1.85,1.85,1642645871,100.0
 2027-01-02T15:00:10+00:00,1028302894,norway/blno,TNT Towers,Fyllingen BBK,2027-01-02T15:06:00+00:00,spread,42.5,1.81,1.9,1642607231,100.0
 2027-01-02T15:00:10+00:00,1028302894,norway/blno,TNT Towers,Fyllingen BBK,2027-01-02T15:06:00+00:00,total,185.5,1.76,1.95,1642607231,100.0
+2027-01-02T15:05:26+00:00,1029190947,denmark/basketligaen,Copenhagen Basketball,Gladsaxe,2027-01-02T16:00:00+00:00,total,169.5,1.77,1.94,1642610920,100.0
+2027-01-02T15:05:26+00:00,1028646391,germany/bbl,MHP RIESEN Ludwigsburg,SC Rasta Vechta,2027-01-02T17:30:00+00:00,moneyline,,1.45,2.55,1642623901,100.0
+2027-01-02T15:05:26+00:00,1028646391,germany/bbl,MHP RIESEN Ludwigsburg,SC Rasta Vechta,2027-01-02T17:30:00+00:00,spread,-4.5,1.82,1.88,1642623901,100.0
+2027-01-02T15:05:26+00:00,1030365346,germany/pro_a,ETB Miners Essen,Artland Dragons,2027-01-03T15:00:00+00:00,moneyline,,1.81,1.9,1642645897,100.0
+2027-01-02T15:05:26+00:00,1030365346,germany/pro_a,ETB Miners Essen,Artland Dragons,2027-01-03T15:00:00+00:00,spread,0.5,1.81,1.9,1642645897,100.0
+2027-01-02T15:05:26+00:00,1030365346,germany/pro_a,ETB Miners Essen,Artland Dragons,2027-01-03T15:00:00+00:00,total,167.5,1.83,1.87,1642645897,100.0
+2027-01-02T15:05:26+00:00,1030365351,germany/pro_a,Eisbären Bremerhaven,Walter Tigers Tübingen,2027-01-03T15:00:00+00:00,moneyline,,1.9,1.81,1642645896,100.0
+2027-01-02T15:05:26+00:00,1030365351,germany/pro_a,Eisbären Bremerhaven,Walter Tigers Tübingen,2027-01-03T15:00:00+00:00,spread,0.5,1.9,1.81,1642645896,100.0
+2027-01-02T15:05:26+00:00,1030365351,germany/pro_a,Eisbären Bremerhaven,Walter Tigers Tübingen,2027-01-03T15:00:00+00:00,total,160.5,1.78,1.92,1642645896,100.0
+2027-01-02T15:05:26+00:00,1028302850,norway/blno,Gimle BBK,Ammerud Basket,2027-01-02T17:00:00+00:00,total,182.5,1.71,2.02,1642623893,100.0
+2027-01-02T15:05:26+00:00,1028750501,spain/liga_acb,Rio Breogán,UCAM Murcia,2027-01-03T11:00:00+00:00,moneyline,,2.55,1.49,,40.8
+2027-01-02T15:05:26+00:00,1028750501,spain/liga_acb,Rio Breogán,UCAM Murcia,2027-01-03T11:00:00+00:00,spread,3.5,2.0,1.78,,40.8
+2027-01-02T15:05:26+00:00,1030165162,turkey/tbl,Darüşşafaka,TED Ankara Kolejliler,2027-01-03T15:00:00+00:00,moneyline,,1.41,2.7,1642670920,100.0
+2027-01-02T15:05:26+00:00,1030165162,turkey/tbl,Darüşşafaka,TED Ankara Kolejliler,2027-01-03T15:00:00+00:00,spread,-4.5,1.77,1.94,1642670920,100.0
+2027-01-02T15:05:26+00:00,1030165162,turkey/tbl,Darüşşafaka,TED Ankara Kolejliler,2027-01-03T15:00:00+00:00,total,161.5,1.88,1.82,1642670920,100.0
