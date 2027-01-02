@@ -565,3 +565,6 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T17:28:11+00:00,1028495848,spain/liga_femenina__w_,ADB Araski (W),Celta Baloncesto (W),2027-01-03T17:00:00+00:00,moneyline,,1.81,1.89,1642663316,87.5
 2027-01-02T17:28:11+00:00,1028495848,spain/liga_femenina__w_,ADB Araski (W),Celta Baloncesto (W),2027-01-03T17:00:00+00:00,spread,0.5,1.81,1.89,1642663316,87.5
 2027-01-02T17:28:11+00:00,1028495848,spain/liga_femenina__w_,ADB Araski (W),Celta Baloncesto (W),2027-01-03T17:00:00+00:00,total,144.5,1.86,1.84,1642663316,87.5
+2027-01-02T17:33:27+00:00,1028495803,spain/liga_femenina__w_,Movistar Estudiantes (W),Hozono Global Jairis (W),2027-01-03T17:30:00+00:00,moneyline,,4.1,1.19,1642666167,89.5
+2027-01-02T17:33:27+00:00,1028495803,spain/liga_femenina__w_,Movistar Estudiantes (W),Hozono Global Jairis (W),2027-01-03T17:30:00+00:00,spread,9.5,1.84,1.86,1642666167,89.5
+2027-01-02T17:33:27+00:00,1028495803,spain/liga_femenina__w_,Movistar Estudiantes (W),Hozono Global Jairis (W),2027-01-03T17:30:00+00:00,total,144.5,1.83,1.87,1642666167,89.5
