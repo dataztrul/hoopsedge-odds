@@ -332,3 +332,7 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T13:35:07+00:00,1030165161,turkey/tbl,Fenerbache Koleji,Balikesir Buyuksehir Belediyespor,2027-01-03T13:30:00+00:00,moneyline,,1.7,2.02,1642675759,76.0
 2027-01-02T13:35:07+00:00,1030165161,turkey/tbl,Fenerbache Koleji,Balikesir Buyuksehir Belediyespor,2027-01-03T13:30:00+00:00,spread,-1.5,1.82,1.89,1642675759,76.0
 2027-01-02T13:35:07+00:00,1030165161,turkey/tbl,Fenerbache Koleji,Balikesir Buyuksehir Belediyespor,2027-01-03T13:30:00+00:00,total,156.5,1.87,1.83,1642675759,76.0
+2027-01-02T13:40:23+00:00,1028646308,germany/bbl,FC Bayern München,Ulm Basketball,2027-01-02T14:00:00+00:00,total,167.5,1.73,1.98,1642605962,94.4
+2027-01-02T13:40:23+00:00,1030165155,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Cedi Osman Basketbol,2027-01-03T13:30:00+00:00,moneyline,,1.27,3.4,1642669459,76.2
+2027-01-02T13:40:23+00:00,1030165155,turkey/tbl,Konya Buyuksehir Belediye Spor Kulubu,Cedi Osman Basketbol,2027-01-03T13:30:00+00:00,spread,-7.5,1.83,1.87,1642669459,76.2
+2027-01-02T13:40:23+00:00,1030165161,turkey/tbl,Fenerbache Koleji,Balikesir Buyuksehir Belediyespor,2027-01-03T13:30:00+00:00,total,156.5,1.68,2.06,1642675759,76.0
