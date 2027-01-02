@@ -37,3 +37,9 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T03:35:51+00:00,1028803956,united_kingdom/super_league_basketball,Manchester Basketball,Leicester Riders,2027-01-03T15:00:00+00:00,total,169.5,1.65,2.1,1642645458,100.0
 2027-01-02T03:51:19+00:00,1029153048,greece/gbl,Doxa Lefkadas,Maroussi,2027-01-03T15:00:00+00:00,moneyline,,1.87,1.89,1642645468,100.0
 2027-01-02T03:51:19+00:00,1029153048,greece/gbl,Doxa Lefkadas,Maroussi,2027-01-03T15:00:00+00:00,spread,0.5,1.83,1.85,1642645468,100.0
+2027-01-02T04:06:31+00:00,1028635497,italy/serie_a2,Fortitudo Lavoropiù Bologna,Basket Mestre,2027-01-03T16:00:00+00:00,moneyline,,1.24,3.4,1642748708,100.0
+2027-01-02T04:06:31+00:00,1028635497,italy/serie_a2,Fortitudo Lavoropiù Bologna,Basket Mestre,2027-01-03T16:00:00+00:00,spread,-7.5,1.78,1.86,1642748708,100.0
+2027-01-02T04:06:31+00:00,1028635497,italy/serie_a2,Fortitudo Lavoropiù Bologna,Basket Mestre,2027-01-03T16:00:00+00:00,total,151.5,1.84,1.8,1642748708,100.0
+2027-01-02T04:06:31+00:00,1028803955,united_kingdom/super_league_basketball,Caledonia Gladiators,Bristol Flyers,2027-01-03T16:00:00+00:00,moneyline,,2.02,1.71,1642666146,100.0
+2027-01-02T04:06:31+00:00,1028803955,united_kingdom/super_league_basketball,Caledonia Gladiators,Bristol Flyers,2027-01-03T16:00:00+00:00,spread,1.5,1.87,1.83,1642666146,100.0
+2027-01-02T04:06:31+00:00,1028803955,united_kingdom/super_league_basketball,Caledonia Gladiators,Bristol Flyers,2027-01-03T16:00:00+00:00,total,165.5,1.85,1.85,1642666146,100.0
