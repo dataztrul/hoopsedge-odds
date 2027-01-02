@@ -476,3 +476,19 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T16:08:50+00:00,1028302850,norway/blno,Gimle BBK,Ammerud Basket,2027-01-02T17:00:00+00:00,total,184.5,1.86,1.84,1642623893,100.0
 2027-01-02T16:14:19+00:00,1028293024,austria/obl,Allianz Swans Gmunden,Basketclubs Vienna,2027-01-02T16:30:00+00:00,spread,-19.5,1.91,1.8,,43.9
 2027-01-02T16:14:19+00:00,1028293024,austria/obl,Allianz Swans Gmunden,Basketclubs Vienna,2027-01-02T16:30:00+00:00,total,167.5,1.9,1.81,,43.9
+2027-01-02T16:19:34+00:00,1028293052,austria/obl,Xion Dukes Klosterneuburg,UBSC Graz,2027-01-02T16:30:00+00:00,moneyline,,1.15,4.7,1642748702,100.0
+2027-01-02T16:19:34+00:00,1028293052,austria/obl,Xion Dukes Klosterneuburg,UBSC Graz,2027-01-02T16:30:00+00:00,spread,-10.5,1.76,1.95,1642748702,100.0
+2027-01-02T16:19:34+00:00,1028293052,austria/obl,Xion Dukes Klosterneuburg,UBSC Graz,2027-01-02T16:30:00+00:00,total,168.5,1.85,1.85,1642748702,100.0
+2027-01-02T16:19:34+00:00,1028293021,austria/obl,WBC Raiffeisen Wels,Pirlo Kufstein Towers,2027-01-02T16:30:00+00:00,moneyline,,1.07,6.5,1642749243,76.7
+2027-01-02T16:19:34+00:00,1028293021,austria/obl,WBC Raiffeisen Wels,Pirlo Kufstein Towers,2027-01-02T16:30:00+00:00,spread,-15.5,1.95,1.76,1642749243,76.7
+2027-01-02T16:19:34+00:00,1028293021,austria/obl,WBC Raiffeisen Wels,Pirlo Kufstein Towers,2027-01-02T16:30:00+00:00,total,172.5,1.91,1.79,1642749243,76.7
+2027-01-02T16:19:34+00:00,1028312583,finland/korisliiga,Helsinki Seagulls,Tampereen Pyrintö,2027-01-02T17:00:00+00:00,moneyline,,1.42,2.75,1642623898,100.0
+2027-01-02T16:19:34+00:00,1028312583,finland/korisliiga,Helsinki Seagulls,Tampereen Pyrintö,2027-01-02T17:00:00+00:00,spread,-5.5,1.93,1.84,1642623898,100.0
+2027-01-02T16:19:34+00:00,1029694302,germany/pro_a,Orange Academy,SBB Baskets Wolmirstedt,2027-01-03T16:00:00+00:00,moneyline,,2.95,1.35,1642655853,100.0
+2027-01-02T16:19:34+00:00,1029694302,germany/pro_a,Orange Academy,SBB Baskets Wolmirstedt,2027-01-03T16:00:00+00:00,spread,7.5,1.68,2.06,1642655853,100.0
+2027-01-02T16:19:34+00:00,1029957317,portugal/lfb__w_,GDR Andre Resende (W),CDEF Franco (W),2027-01-03T16:00:00+00:00,moneyline,,1.65,2.1,1642748456,85.5
+2027-01-02T16:19:34+00:00,1029957317,portugal/lfb__w_,GDR Andre Resende (W),CDEF Franco (W),2027-01-03T16:00:00+00:00,spread,-2.5,1.89,1.81,1642748456,85.5
+2027-01-02T16:19:34+00:00,1029957317,portugal/lfb__w_,GDR Andre Resende (W),CDEF Franco (W),2027-01-03T16:00:00+00:00,total,146.5,1.85,1.85,1642748456,85.5
+2027-01-02T16:19:34+00:00,1028750496,spain/liga_acb,Unicaja Málaga,Bilbao Basket,2027-01-02T18:30:00+00:00,total,174.5,1.83,1.87,1642625029,100.0
+2027-01-02T16:19:34+00:00,1028750494,spain/liga_acb,Real Madrid Baloncesto,La Laguna Tenerife,2027-01-02T20:00:00+00:00,moneyline,,1.17,4.7,1642625052,100.0
+2027-01-02T16:19:34+00:00,1028750494,spain/liga_acb,Real Madrid Baloncesto,La Laguna Tenerife,2027-01-02T20:00:00+00:00,spread,-11.5,1.92,1.84,1642625052,100.0
