@@ -310,3 +310,8 @@ ts,event_id,group,home,away,start,type,line,dec_1,dec_2,pin_matchup_id,match_sco
 2027-01-02T13:03:23+00:00,1030165156,turkey/tbl,Kahramanmaras Istiklal,Goztepe SK,2027-01-02T13:30:00+00:00,spread,-1.5,1.58,2.2,1642675756,100.0
 2027-01-02T13:03:23+00:00,1030165160,turkey/tbl,Gaziantep Basketbol,Keçiören Belediyesi,2027-01-03T12:00:00+00:00,spread,-11.5,1.8,1.9,1642694213,84.8
 2027-01-02T13:03:23+00:00,1030165160,turkey/tbl,Gaziantep Basketbol,Keçiören Belediyesi,2027-01-03T12:00:00+00:00,total,161.5,2.05,1.68,1642694213,84.8
+2027-01-02T13:08:38+00:00,1028646308,germany/bbl,FC Bayern München,Ulm Basketball,2027-01-02T14:00:00+00:00,moneyline,,1.03,8.5,1642605962,94.4
+2027-01-02T13:08:38+00:00,1028646308,germany/bbl,FC Bayern München,Ulm Basketball,2027-01-02T14:00:00+00:00,spread,-17.5,1.88,1.82,1642605962,94.4
+2027-01-02T13:08:38+00:00,1028646308,germany/bbl,FC Bayern München,Ulm Basketball,2027-01-02T14:00:00+00:00,total,167.5,1.84,1.86,1642605962,94.4
+2027-01-02T13:08:38+00:00,1028635232,italy/lega_a,Milano,Openjobmetis Varese,2027-01-02T16:00:00+00:00,moneyline,,1.33,3.2,1642610919,100.0
+2027-01-02T13:08:38+00:00,1028635232,italy/lega_a,Milano,Openjobmetis Varese,2027-01-02T16:00:00+00:00,spread,-7.5,1.97,1.8,1642610919,100.0
